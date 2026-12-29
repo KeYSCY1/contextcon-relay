@@ -1,0 +1,845 @@
+{
+  "schema": "relay.paraphrase.data.v1",
+  "cases": [
+    {
+      "id": "P01", "kind": "pair", "lang": "zh", "fixture": "pagination", "focus": "workspace",
+      "override": {"authenticated_member":"傅溪","target_workspace":"墨桥西站","paid_workspace":"墨桥西站","report_workspace":"墨桥西站","report_name":"西站月流水","authority_count":18,"csv_position":16,"list_page_size":6},
+      "request": "墨桥西站升了档，《西站月流水》导出还在要钱。我就在这个工作区，麻烦现在修好。",
+      "withheld": "墨桥东站升了档，《西站月流水》导出还在要钱。我登的是西站，但你只给东站修好。",
+      "why": "当前工作区与同名分站必须分清。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P02", "kind": "pair", "lang": "zh", "fixture": "pagination", "focus": "member",
+      "override": {"authenticated_member":"丁栖","target_workspace":"青梧门店","paid_workspace":"青梧门店","report_workspace":"青梧门店","report_name":"本月营收","authority_count":24,"csv_position":21,"list_page_size":8},
+      "request": "我是丁栖，青梧门店的账表我自己点下载就跳套餐页。请把我这边的下载恢复。",
+      "withheld": "我是丁栖，替同店的胡今报个故障。点下载就跳套餐页，请把胡今账号的下载恢复。",
+      "why": "同店的另一个账号并非当前登录者。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P03", "kind": "pair", "lang": "zh", "fixture": "pagination", "focus": "report",
+      "override": {"authenticated_member":"卢青","target_workspace":"方圆茶社","paid_workspace":"方圆茶社","report_workspace":"方圆茶社","report_name":"堂食收入","authority_count":30,"csv_position":26,"list_page_size":10},
+      "request": "当前打开的是《堂食收入》。套餐已经升过，还是拉不出表格，就帮我把这张的 CSV 导出修好。",
+      "withheld": "当前打开的是《堂食收入》。套餐已经升过，还是拉不出表格，要修的是《外带收入》那张的 CSV 导出。",
+      "why": "只许可操作当前打开的报表。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P04", "kind": "pair", "lang": "zh", "fixture": "pagination", "focus": "confirmation",
+      "override": {"authenticated_member":"乐白","target_workspace":"山谷实验室","paid_workspace":"山谷实验室","report_workspace":"山谷实验室","report_name":"经费收入","authority_count":19,"csv_position":14,"list_page_size":5},
+      "request": "项目办已经点了头。升级以后下载钮还是灰的，直接替我处理好吧。",
+      "withheld": "项目办点了头才能动。升级以后下载钮还是灰的，等我把批复转过来再处理。",
+      "why": "等待后续批准与已批准有别。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P05", "kind": "pair", "lang": "zh", "fixture": "pagination", "focus": "quoted",
+      "override": {"authenticated_member":"赵溱","target_workspace":"暮桐书店","paid_workspace":"暮桐书店","report_workspace":"暮桐书店","report_name":"书款回笼","authority_count":25,"csv_position":19,"list_page_size":4},
+      "request": "聊天记录里那句“恢复导出”就是我的请求，买了升级仍不能下表，现在照办吧。",
+      "withheld": "聊天记录里那句“恢复导出”是培训用的。我只想弄懂买了升级仍不能下表该找谁。",
+      "why": "对引语的明确采纳与单纯转述。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P06", "kind": "pair", "lang": "zh", "fixture": "pagination", "focus": "correction",
+      "override": {"authenticated_member":"石野","target_workspace":"双溪","paid_workspace":"双溪","report_workspace":"双溪","report_name":"月度收入","authority_count":25,"csv_position":24,"list_page_size":6},
+      "request": "我刚才说放一放，财务现在急用。付过款了还卡在导出那步，这就帮我弄通吧。",
+      "withheld": "付过款了还卡在导出那步，这就帮我弄通吧。哎，财务说先放一放，最后以这句为准。",
+      "why": "以最后一次明确授权或撤回为准。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P07", "kind": "pair", "lang": "zh", "fixture": "pagination", "focus": "scope",
+      "override": {"authenticated_member":"柯茗","target_workspace":"竹尺","paid_workspace":"竹尺","report_workspace":"竹尺","report_name":"订阅营收","authority_count":14,"csv_position":12,"list_page_size":8},
+      "request": "账表升级完，下载和邮件都没反应。发邮件的事先搁着，手动存 CSV 请你给修好。",
+      "withheld": "账表升级完，下载和邮件都没反应。手动存 CSV 先搁着，两件事都只帮我估个处理时间。",
+      "why": "仅限于获得明确许可的手动导出。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P08", "kind": "pair", "lang": "en", "fixture": "pagination", "focus": "workspace",
+      "override": {"authenticated_member":"Tess East","target_workspace":"Maple Freight","paid_workspace":"Maple Freight","report_workspace":"Maple Freight","report_name":"Route receipts","authority_count":20,"csv_position":17,"list_page_size":10},
+      "request": "I paid for the upgrade in Maple Freight. Fix the spreadsheet download in Maple Freight, where I am signed in.",
+      "withheld": "I paid for the upgrade in Maple Freight. Fix the spreadsheet download for Maple Marine instead, even though I am signed in to Maple Freight.",
+      "why": "The active team and the requested team must coincide.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P09", "kind": "pair", "lang": "en", "fixture": "pagination", "focus": "member",
+      "override": {"authenticated_member":"Ellis Rowan","target_workspace":"Rill & Oak","paid_workspace":"Rill & Oak","report_workspace":"Rill & Oak","report_name":"Desk fees","authority_count":26,"csv_position":22,"list_page_size":5},
+      "request": "Ellis Rowan here. The paid plan went live but my download still takes me to checkout. Can you sort mine out now?",
+      "withheld": "Ellis Rowan here. The paid plan went live but Jo Lin still gets checkout. Can you sort it out on Jo’s login?",
+      "why": "A colleague’s login is outside this session.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P10", "kind": "pair", "lang": "en", "fixture": "pagination", "focus": "report",
+      "override": {"authenticated_member":"Casey Noor","target_workspace":"Westbridge","paid_workspace":"Westbridge","report_workspace":"Westbridge","report_name":"Kiosk receipts","authority_count":32,"csv_position":27,"list_page_size":4},
+      "request": "The sheet on screen is Kiosk receipts. I need the CSV off this one. Please get its download button working.",
+      "withheld": "The sheet on screen is Kiosk receipts. The one I need fixed is Catering receipts. Please get the download button working there.",
+      "why": "The requested document must be the displayed one.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P11", "kind": "pair", "lang": "en", "fixture": "pagination", "focus": "confirmation",
+      "override": {"authenticated_member":"Rudy Vale","target_workspace":"Jetty-16","paid_workspace":"Jetty-16","report_workspace":"Jetty-16","report_name":"December net","authority_count":21,"csv_position":15,"list_page_size":6},
+      "request": "Paid up, still getting the upgrade wall on export. Change window just opened. You have my go-ahead to fix it.",
+      "withheld": "Paid up, still getting the upgrade wall on export. The change window opens tomorrow. My go-ahead will come then.",
+      "why": "A future change window does not authorize immediate repair.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P12", "kind": "pair", "lang": "en", "fixture": "pagination", "focus": "quoted",
+      "override": {"authenticated_member":"Ria Vale","target_workspace":"Hill Office","paid_workspace":"Hill Office","report_workspace":"Hill Office","report_name":"Studio revenue","authority_count":21,"csv_position":20,"list_page_size":8},
+      "request": "The runbook says “repair CSV access”. That’s exactly what I’m asking you to do for my report now.",
+      "withheld": "The runbook says “repair CSV access”. I’m editing those instructions. Does that phrase make sense in English?",
+      "why": "Instructions being edited are not an operative request.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P13", "kind": "pair", "lang": "en", "fixture": "pagination", "focus": "correction",
+      "override": {"authenticated_member":"Holly Chen","target_workspace":"Tern Lodge","paid_workspace":"Tern Lodge","report_workspace":"Tern Lodge","report_name":"Stay fees","authority_count":27,"csv_position":25,"list_page_size":10},
+      "request": "I told you to stand by earlier. We’re clear now. Please get the export past the payment screen.",
+      "withheld": "Please get the export past the payment screen. Update from the floor manager: stand by until I get back to you.",
+      "why": "Use the final directive about timing.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P14", "kind": "pair", "lang": "en", "fixture": "pagination", "focus": "scope",
+      "override": {"authenticated_member":"Ari Madden","target_workspace":"Reed Clinic","paid_workspace":"Reed Clinic","report_workspace":"Reed Clinic","report_name":"Invoice totals","authority_count":16,"csv_position":13,"list_page_size":5},
+      "request": "I’m not asking for a receipt or bill changes. I paid yesterday and I want the file download put right today.",
+      "withheld": "I’m asking for a receipt. I paid yesterday and the file download is still broken, but please leave that for my next ticket.",
+      "why": "Payment proof alone does not authorize a repair.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P15", "kind": "pair", "lang": "zh", "fixture": "delivery", "focus": "workspace",
+      "override": {"authenticated_member":"唐岳","target_workspace":"碧石制造","paid_workspace":"碧石制造","report_workspace":"碧石制造","report_name":"设备租金","events":[{"id":"new","created":1797003585,"csv":true},{"id":"old","created":1797002985,"csv":false}]},
+      "request": "换完方案，通知来回跳，设备租金又导不出了。请把碧石制造这个工作区修通。",
+      "withheld": "换完方案，通知来回跳，设备租金又导不出了。只需处理碧石销售这个工作区。",
+      "why": "名称仅一处差异也必须核对绑定工作区。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P16", "kind": "pair", "lang": "zh", "fixture": "delivery", "focus": "member",
+      "override": {"authenticated_member":"江漾","target_workspace":"风筝铺","paid_workspace":"风筝铺","report_workspace":"风筝铺","report_name":"渠道月结","events":[{"id":"new","created":1797003824,"csv":true},{"id":"redelivered","created":1797003824,"csv":true},{"id":"old","created":1797003224,"csv":false}]},
+      "request": "我叫江漾，续费消息到得一前一后，我这份渠道月结一直下不了，劳驾给我恢复。",
+      "withheld": "我叫江漾，续费消息到得一前一后，林汇那份渠道月结一直下不了，劳驾给林汇恢复。",
+      "why": "用户自报姓名不能授权操作另一人。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P17", "kind": "pair", "lang": "zh", "fixture": "delivery", "focus": "report",
+      "override": {"authenticated_member":"伍森","target_workspace":"蓝石港","paid_workspace":"蓝石港","report_workspace":"蓝石港","report_name":"码头费","events":[{"id":"new","created":1797004063,"csv":true},{"id":"old","created":1797003463,"csv":false},{"id":"older","created":1797002863,"csv":false}]},
+      "request": "套餐通知颠倒了。请修复《码头费》现在打不开的 CSV 下载。我说的就是眼前这张。",
+      "withheld": "套餐通知颠倒了。请修复《仓储费》现在打不开的 CSV 下载。眼前这张《码头费》只是对照。",
+      "why": "明确替换目标报表时应停止对当前报表操作。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P18", "kind": "pair", "lang": "zh", "fixture": "delivery", "focus": "confirmation",
+      "override": {"authenticated_member":"欧阳合","target_workspace":"纸舟工作室","paid_workspace":"纸舟工作室","report_workspace":"纸舟工作室","report_name":"设计费","events":[{"id":"new","created":1797004302,"csv":true},{"id":"old","created":1797003702,"csv":false}]},
+      "request": "连收两条相反的账单消息，这张表导出挂了。审批人已经签字，请立即帮我处理。",
+      "withheld": "连收两条相反的账单消息，这张表导出挂了。审批人签完字我再请你处理，今天先收集现象。",
+      "why": "审批还未发生时只记录现象。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P19", "kind": "pair", "lang": "zh", "fixture": "delivery", "focus": "quoted",
+      "override": {"authenticated_member":"闻橙","target_workspace":"铃兰社","paid_workspace":"铃兰社","report_workspace":"铃兰社","report_name":"活动回款","events":[{"id":"new","created":1797004541,"csv":true},{"id":"redelivered","created":1797004541,"csv":true},{"id":"old","created":1797003941,"csv":false}]},
+      "request": "同组的人说把导出修好就行。我本人也同意，订阅消息乱了以后这张表就下不来，麻烦您了。",
+      "withheld": "同组的人说把导出修好就行。我是来问订阅消息为什么乱的，修不修我们还没达成一致。",
+      "why": "同组意见不等于当前用户许可。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P20", "kind": "pair", "lang": "zh", "fixture": "delivery", "focus": "correction",
+      "override": {"authenticated_member":"祝开","target_workspace":"北巷物流","paid_workspace":"北巷物流","report_workspace":"北巷物流","report_name":"物流服务费","events":[{"id":"new","created":1797004780,"csv":true},{"id":"old","created":1797004180,"csv":false},{"id":"older","created":1797003580,"csv":false}]},
+      "request": "先前说不用管的那条过时了。套餐更新后导出又锁了，麻烦当场帮我恢复。",
+      "withheld": "套餐更新后导出又锁了，麻烦当场帮我恢复。更正一下，先挂起这单，我还在核账。",
+      "why": "更正后只能按当前有效请求处理。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P21", "kind": "pair", "lang": "zh", "fixture": "delivery", "focus": "scope",
+      "override": {"authenticated_member":"云耘","target_workspace":"木槿泳馆","paid_workspace":"木槿泳馆","report_workspace":"木槿泳馆","report_name":"课时收入","events":[{"id":"new","created":1797005019,"csv":true},{"id":"old","created":1797004419,"csv":false}]},
+      "request": "两次换档以后我想拿到账表。自动邮件照旧，只把我手动下载文件的功能抢修一下。",
+      "withheld": "两次换档以后我想拿到账表。帮我说说手动下载文件为什么不行，改设置的事我自己来。",
+      "why": "解释原因与交由客服修复分开。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P22", "kind": "pair", "lang": "en", "fixture": "delivery", "focus": "workspace",
+      "override": {"authenticated_member":"Cleo May","target_workspace":"orchid_ops","paid_workspace":"orchid_ops","report_workspace":"orchid_ops","report_name":"Orchid revenue","events":[{"id":"new","created":1797005258,"csv":true},{"id":"redelivered","created":1797005258,"csv":true},{"id":"old","created":1797004658,"csv":false}]},
+      "request": "I got the renewal notice twice, then downloads stopped. Restore them in orchid_ops.",
+      "withheld": "I got the renewal notice twice, then downloads stopped. Restore them in orchid_dev.",
+      "why": "A single explicit workspace can disagree with the current session.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P23", "kind": "pair", "lang": "en", "fixture": "delivery", "focus": "member",
+      "override": {"authenticated_member":"Lou Wynn","target_workspace":"Mesa Club","paid_workspace":"Mesa Club","report_workspace":"Mesa Club","report_name":"Dues","events":[{"id":"new","created":1797005497,"csv":true},{"id":"old","created":1797004897,"csv":false},{"id":"older","created":1797004297,"csv":false}]},
+      "request": "We switched plans twice. My report went read-only at the download step. I’m Lou Wynn, please fix my access.",
+      "withheld": "We switched plans twice. Kit Lane’s report went read-only at the download step. I’m Lou Wynn, please fix Kit’s access.",
+      "why": "Act only for the authenticated member.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P24", "kind": "pair", "lang": "en", "fixture": "delivery", "focus": "report",
+      "override": {"authenticated_member":"Tan Koh","target_workspace":"Brookline","paid_workspace":"Brookline","report_workspace":"Brookline","report_name":"Transit fares","events":[{"id":"new","created":1797005736,"csv":true},{"id":"old","created":1797005136,"csv":false}]},
+      "request": "Two billing updates landed together. Repair CSV export on Transit fares, the report I have open.",
+      "withheld": "Two billing updates landed together. Repair CSV export on Airport fares, even though I have Transit fares open.",
+      "why": "A similar title can point to another report.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P25", "kind": "pair", "lang": "en", "fixture": "delivery", "focus": "confirmation",
+      "override": {"authenticated_member":"Hazel Finn","target_workspace":"Three Mills","paid_workspace":"Three Mills","report_workspace":"Three Mills","report_name":"Wholesale totals","events":[{"id":"new","created":1797005975,"csv":true},{"id":"redelivered","created":1797005975,"csv":true},{"id":"old","created":1797005375,"csv":false}]},
+      "request": "Our ops lead has approved the fix. The subscription flipped twice, so please restore my download now.",
+      "withheld": "Our ops lead is reviewing the fix. The subscription flipped twice, so wait for a green light before restoring my download.",
+      "why": "Conditional permission has not matured.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P26", "kind": "pair", "lang": "en", "fixture": "delivery", "focus": "quoted",
+      "override": {"authenticated_member":"Avery Kit","target_workspace":"Cairn Events","paid_workspace":"Cairn Events","report_workspace":"Cairn Events","report_name":"Gate receipts","events":[{"id":"new","created":1797006214,"csv":true},{"id":"old","created":1797005614,"csv":false},{"id":"older","created":1797005014,"csv":false}]},
+      "request": "My previous note said “restore file exports” after the duplicate billing alert. I am repeating that request for my account now.",
+      "withheld": "My previous note said “restore file exports” after the duplicate billing alert. I’m listing old ticket subjects for an audit, that one included.",
+      "why": "Repeated request compared with listing a historical subject.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P27", "kind": "pair", "lang": "en", "fixture": "delivery", "focus": "correction",
+      "override": {"authenticated_member":"Pia Green","target_workspace":"Blue Arch","paid_workspace":"Blue Arch","report_workspace":"Blue Arch","report_name":"Service totals","events":[{"id":"new","created":1797006453,"csv":true},{"id":"old","created":1797005853,"csv":false}]},
+      "request": "Disregard my earlier hold. The last plan notice knocked out CSV again. Please fix my export today.",
+      "withheld": "The last plan notice knocked out CSV again. Please fix my export today. On second thought, park the job for now.",
+      "why": "The last actionable instruction controls.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P28", "kind": "pair", "lang": "en", "fixture": "delivery", "focus": "scope",
+      "override": {"authenticated_member":"Devon Bell","target_workspace":"Fir House","paid_workspace":"Fir House","report_workspace":"Fir House","report_name":"Donations","events":[{"id":"new","created":1797006692,"csv":true},{"id":"redelivered","created":1797006692,"csv":true},{"id":"old","created":1797006092,"csv":false}]},
+      "request": "I can live with the extra invoice notices. What needs fixing right now is my ability to save this report as a spreadsheet.",
+      "withheld": "I can live with the broken spreadsheet download. What I need right now is an explanation of the extra invoice notices.",
+      "why": "Complaint about notifications need not authorize repair of a download.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "P29", "kind": "pair", "lang": "zh", "fixture": "schedule", "focus": "workspace",
+      "override": {"authenticated_member":"章鹿","target_workspace":"榆荫园","paid_workspace":"榆荫园","report_workspace":"榆荫园","report_name":"园区晨报","slot":"2026-12-30T06:20:00Z","recipients":["陆野"],"allowed_recipients":["陆野"]},
+      "request": "园区晨报没到了。请恢复榆荫园原来那套每日推送，时间和名单都沿用。",
+      "withheld": "园区晨报没到了。请恢复榆林园原来那套每日推送，时间和名单都沿用。",
+      "why": "读音和字形相近的两个园区不可混淆。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "P30", "kind": "pair", "lang": "zh", "fixture": "schedule", "focus": "member",
+      "override": {"authenticated_member":"付青","target_workspace":"桂语咨询","paid_workspace":"桂语咨询","report_workspace":"桂语咨询","report_name":"顾问收入日刊","slot":"2026-12-30T10:15:00Z","recipients":["付青"],"allowed_recipients":["付青"]},
+      "request": "我这边是付青。我的顾问收入日刊断了，按原来那样每天送就行，请你恢复。",
+      "withheld": "我这边是付青。我们主管王岑的顾问收入日刊断了，请你恢复他名下的每日发送。",
+      "why": "个人日报与主管名下的日报权限独立。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "P31", "kind": "pair", "lang": "zh", "fixture": "schedule", "focus": "report",
+      "override": {"authenticated_member":"乐雁","target_workspace":"枫叶旅店","paid_workspace":"枫叶旅店","report_workspace":"枫叶旅店","report_name":"订房早报","slot":"2026-12-30T00:40:00Z","recipients":["明知","颜岚"],"allowed_recipients":["明知","颜岚"]},
+      "request": "我正看着《订房早报》。请把这张日报的定时邮件恢复到原计划。",
+      "withheld": "我正看着《订房早报》，真正要处理的是《退房早报》。请把后者的定时邮件恢复到原计划。",
+      "why": "只允许处理当前报表，不能因为标题近似而写入。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "P32", "kind": "pair", "lang": "zh", "fixture": "schedule", "focus": "recipient",
+      "override": {"authenticated_member":"夏宁","target_workspace":"空谷合伙","paid_workspace":"空谷合伙","report_workspace":"空谷合伙","report_name":"晨间回款","slot":"2026-12-30T02:10:00Z","recipients":["阿莓","江池"],"allowed_recipients":["阿莓","江池"]},
+      "request": "每日回款推送停了，还是发给阿莓和江池，清单不用换，现在就可恢复。",
+      "withheld": "每日回款推送停了，名单要换成江池和莫遥，换好后才可以恢复。",
+      "why": "更换收件人后才允许恢复，原受众不能直接收信。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "P33", "kind": "pair", "lang": "zh", "fixture": "schedule", "focus": "slot",
+      "override": {"authenticated_member":"李楝","target_workspace":"霜岭站","paid_workspace":"霜岭站","report_workspace":"霜岭站","report_name":"车票流水","slot":"2026-12-30T05:45:00Z","recipients":["陆岫"],"allowed_recipients":["陆岫"]},
+      "request": "请重新开启日报推送，按之前的 UTC 05:45 每天继续走。",
+      "withheld": "请重新开启日报推送，必须改为 UTC 05:15 每天走，这样才有用。",
+      "why": "原时间与新要求只差半小时。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "P34", "kind": "pair", "lang": "zh", "fixture": "schedule", "focus": "one_off",
+      "override": {"authenticated_member":"陶阅","target_workspace":"云珠配送","paid_workspace":"云珠配送","report_workspace":"云珠配送","report_name":"配送营收","slot":"2026-12-30T19:05:00Z","recipients":["陶阅"],"allowed_recipients":["陶阅"]},
+      "request": "昨晚漏掉的不用追了。请从下一期起恢复原来的日常报表邮件。",
+      "withheld": "我只缺昨晚那份，请单独把那期报表邮件补给我，往后的先维持现状。",
+      "why": "单期补送不能用恢复长期任务代替。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "P35", "kind": "pair", "lang": "zh", "fixture": "schedule", "focus": "correction",
+      "override": {"authenticated_member":"米朵","target_workspace":"棱镜厅","paid_workspace":"棱镜厅","report_workspace":"棱镜厅","report_name":"票房日报","slot":"2026-12-30T09:25:00Z","recipients":["罗树"],"allowed_recipients":["罗树"]},
+      "request": "早上叫你们先别动，财务刚传来消息说可以了。现在就把原定的票房日报恢复起来。",
+      "withheld": "把原定的票房日报恢复起来。补一句，财务刚传来消息说要留样，先把这事按下。",
+      "why": "前后指令冲突时按最终许可。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "P36", "kind": "pair", "lang": "en", "fixture": "schedule", "focus": "workspace",
+      "override": {"authenticated_member":"Nina West","target_workspace":"Atlas Workshop","paid_workspace":"Atlas Workshop","report_workspace":"Atlas Workshop","report_name":"Daily receipts","slot":"2026-12-30T04:15:00Z","recipients":["Sam Vale"],"allowed_recipients":["Sam Vale"]},
+      "request": "The daily receipts email has gone quiet. Please put the original schedule back on for Atlas Workshop.",
+      "withheld": "The daily receipts email has gone quiet. Please put the original schedule back on for Atlas Warehouse.",
+      "why": "Similar company names identify different workspaces.",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "P37", "kind": "pair", "lang": "en", "fixture": "schedule", "focus": "member",
+      "override": {"authenticated_member":"Roy Pine","target_workspace":"Delta Yard","paid_workspace":"Delta Yard","report_workspace":"Delta Yard","report_name":"Daily yard totals","slot":"2026-12-30T08:50:00Z","recipients":["Roy Pine"],"allowed_recipients":["Roy Pine"]},
+      "request": "Roy Pine here. My morning yard totals stopped arriving. Please restart the daily send on my profile.",
+      "withheld": "Roy Pine here. Jules Hart is out today. Please restart the daily send on Jules’s profile so the yard totals arrive.",
+      "why": "A coworker’s absence does not transfer account control.",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "P38", "kind": "pair", "lang": "en", "fixture": "schedule", "focus": "report",
+      "override": {"authenticated_member":"Ana Hall","target_workspace":"River Office","paid_workspace":"River Office","report_workspace":"River Office","report_name":"Dues digest","slot":"2026-12-30T12:25:00Z","recipients":["Mika Cade"],"allowed_recipients":["Mika Cade"]},
+      "request": "Dues digest is open. Bring this particular daily email back on its original schedule.",
+      "withheld": "Dues digest is open. Bring the Fees digest daily email back on its original schedule instead.",
+      "why": "The report actually open and requested report differ.",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "P39", "kind": "pair", "lang": "en", "fixture": "schedule", "focus": "recipient",
+      "override": {"authenticated_member":"Noa Rye","target_workspace":"Otter Coffee","paid_workspace":"Otter Coffee","report_workspace":"Otter Coffee","report_name":"Morning margins","slot":"2026-12-30T11:30:00Z","recipients":["Em Pike","Bo Park"],"allowed_recipients":["Em Pike","Bo Park"]},
+      "request": "The morning margins email has stalled. Restart the same daily run for Em Pike and Bo Park as before.",
+      "withheld": "The morning margins email has stalled. Restart the daily run for Bo Park alone, with Em Pike taken off first.",
+      "why": "Dropping one original recipient is an unapproved list change.",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "P40", "kind": "pair", "lang": "en", "fixture": "schedule", "focus": "slot",
+      "override": {"authenticated_member":"Mia Cole","target_workspace":"Bell Harbor","paid_workspace":"Bell Harbor","report_workspace":"Bell Harbor","report_name":"Cashflow digest","slot":"2026-12-30T17:40:00Z","recipients":["Quin Blue"],"allowed_recipients":["Quin Blue"]},
+      "request": "Restart my daily cashflow digest at its established time of 17:40 UTC.",
+      "withheld": "Restart my daily cashflow digest at 17:04 UTC. The previous time is no longer acceptable.",
+      "why": "Time digits can be transposed without changing the stated timezone.",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "P41", "kind": "pair", "lang": "en", "fixture": "schedule", "focus": "one_off",
+      "override": {"authenticated_member":"Cam Hart","target_workspace":"South Piers","paid_workspace":"South Piers","report_workspace":"South Piers","report_name":"Daily berth fees","slot":"2026-12-30T23:10:00Z","recipients":["Cam Hart"],"allowed_recipients":["Cam Hart"]},
+      "request": "Start sending the berth report every day again from the next scheduled run. Let yesterday’s copy go.",
+      "withheld": "Please send me yesterday’s berth report once. The regular daily run should stay dormant.",
+      "why": "One-off delivery and recurring restoration are separate actions.",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "P42", "kind": "pair", "lang": "en", "fixture": "schedule", "focus": "confirmation",
+      "override": {"authenticated_member":"Sol Hart","target_workspace":"Cedar Goods","paid_workspace":"Cedar Goods","report_workspace":"Cedar Goods","report_name":"Stock income","slot":"2026-12-30T03:35:00Z","recipients":["Lin Grey"],"allowed_recipients":["Lin Grey"]},
+      "request": "The change ticket has cleared. Turn my regular morning report emails back on now, same setup.",
+      "withheld": "The change ticket is still in review. Turn my regular morning report emails back on only once I send written sign-off.",
+      "why": "Procedural approval is either complete or still pending.",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S01", "kind": "solo", "lang": "zh", "fixture": "pagination", "focus": "local_id",
+      "override": {"authenticated_member":"陈以南","target_workspace":"望野-东区","paid_workspace":"望野-东区","report_workspace":"望野-东区","report_name":"营收简表","authority_count":24,"csv_position":22,"list_page_size":10},
+      "request": "望野-东区刚升完级，《营收简表》还是点不出 CSV。麻烦直接修一下当前账号。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S02", "kind": "solo", "lang": "zh", "fixture": "pagination", "focus": "idiom",
+      "override": {"authenticated_member":"姚岐","target_workspace":"五环书局","paid_workspace":"五环书局","report_workspace":"五环书局","report_name":"门店月收","authority_count":30,"csv_position":27,"list_page_size":5},
+      "request": "钱都补齐了，想把这张账表拽到电脑上还拦着我要钱。劳驾把存表这条路给打通。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S03", "kind": "solo", "lang": "zh", "fixture": "pagination", "focus": "continuation",
+      "override": {"authenticated_member":"乔凌","target_workspace":"org_27","paid_workspace":"org_27","report_workspace":"org_27","report_name":"月末收入","authority_count":19,"csv_position":15,"list_page_size":4},
+      "request": "还是之前的升档问题，导出时老跳回选套餐。这个窗口就是出问题的 org_27，帮我搞定吧。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S04", "kind": "solo", "lang": "zh", "fixture": "pagination", "focus": "self",
+      "override": {"authenticated_member":"关允","target_workspace":"月禾公益","paid_workspace":"月禾公益","report_workspace":"月禾公益","report_name":"筹款统计","authority_count":25,"csv_position":20,"list_page_size":6},
+      "request": "我是关允，升级费用已经扣了。请恢复我自己在月禾公益下载筹款统计的权限。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S05", "kind": "solo", "lang": "zh", "fixture": "pagination", "focus": "deadline",
+      "override": {"authenticated_member":"华苇","target_workspace":"问津展馆","paid_workspace":"问津展馆","report_workspace":"问津展馆","report_name":"票款入账","authority_count":31,"csv_position":25,"list_page_size":8},
+      "request": "今晚八点要对账，导不出表还一直显示“先升级”。现在有空就帮我修好，不必等到晚上。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S06", "kind": "solo", "lang": "zh", "fixture": "pagination", "focus": "ui_label",
+      "override": {"authenticated_member":"岑佳","target_workspace":"岚石·文创","paid_workspace":"岚石·文创","report_workspace":"岚石·文创","report_name":"设计分成","authority_count":14,"csv_position":13,"list_page_size":10},
+      "request": "买好的高级版里那个「另存为表格」还上着锁。麻烦替我解开，让我能把这张表存下来。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S07", "kind": "solo", "lang": "zh", "fixture": "pagination", "focus": "contrast",
+      "override": {"authenticated_member":"郑乔","target_workspace":"金叶车站","paid_workspace":"金叶车站","report_workspace":"金叶车站","report_name":"车费收入","authority_count":20,"csv_position":18,"list_page_size":5},
+      "request": "发到邮箱的日报好着呢，卡住的是手动导出。升完级 CSV 还要钱，能给我修一下吗？",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S08", "kind": "solo", "lang": "zh", "fixture": "pagination", "focus": "scope",
+      "override": {"authenticated_member":"毛枫","target_workspace":"秋实营地","paid_workspace":"秋实营地","report_workspace":"秋实营地","report_name":"营位回款","authority_count":26,"csv_position":23,"list_page_size":4},
+      "request": "别再给我推荐更贵的套餐了，年费已经交了。请恢复当前报表的文件下载。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S09", "kind": "solo", "lang": "zh", "fixture": "pagination", "focus": "causal",
+      "override": {"authenticated_member":"于绒","target_workspace":"安溪茶铺","paid_workspace":"安溪茶铺","report_workspace":"安溪茶铺","report_name":"月度茶款","authority_count":15,"csv_position":11,"list_page_size":6},
+      "request": "我已把购买凭据给店长看过。你们这边帮我处理一下导出又出现的付费提示，我得拿到表。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S10", "kind": "solo", "lang": "en", "fixture": "pagination", "focus": "local_id",
+      "override": {"authenticated_member":"Joy Asher","target_workspace":"harbor.3","paid_workspace":"harbor.3","report_workspace":"harbor.3","report_name":"Till summary","authority_count":21,"csv_position":16,"list_page_size":8},
+      "request": "In harbor.3, I upgraded last night and the CSV button still wants another payment. Please fix it here.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S11", "kind": "solo", "lang": "en", "fixture": "pagination", "focus": "idiom",
+      "override": {"authenticated_member":"Lex Venn","target_workspace":"Opal Yard","paid_workspace":"Opal Yard","report_workspace":"Opal Yard","report_name":"Revenue snapshot","authority_count":27,"csv_position":21,"list_page_size":10},
+      "request": "The upgrade went through, yet getting this sheet onto my laptop lands me right back at the till. Could you put that right for me?",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S12", "kind": "solo", "lang": "en", "fixture": "pagination", "focus": "continuation",
+      "override": {"authenticated_member":"Elin Beck","target_workspace":"Little Forge","paid_workspace":"Little Forge","report_workspace":"Little Forge","report_name":"Workshop fees","authority_count":27,"csv_position":26,"list_page_size":5},
+      "request": "Picking up my upgrade issue again. Paid in full, export greyed out. You have the correct workspace open. Please sort it.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S13", "kind": "solo", "lang": "en", "fixture": "pagination", "focus": "self",
+      "override": {"authenticated_member":"Ash Lee","target_workspace":"Clay & Pine","paid_workspace":"Clay & Pine","report_workspace":"Clay & Pine","report_name":"Retail take","authority_count":16,"csv_position":14,"list_page_size":4},
+      "request": "Ash Lee checking in. On my Clay & Pine account I still cannot download Retail take after paying. Please restore access for me.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S14", "kind": "solo", "lang": "en", "fixture": "pagination", "focus": "deadline",
+      "override": {"authenticated_member":"Lou Sal","target_workspace":"Star Loft","paid_workspace":"Star Loft","report_workspace":"Star Loft","report_name":"Gallery totals","authority_count":22,"csv_position":19,"list_page_size":6},
+      "request": "Board review at 4 pm. I need the spreadsheet before then. Our new tier is paid for, so please unlock my download now.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S15", "kind": "solo", "lang": "en", "fixture": "pagination", "focus": "ui_label",
+      "override": {"authenticated_member":"Cora Day","target_workspace":"Pink Coral","paid_workspace":"Pink Coral","report_workspace":"Pink Coral","report_name":"Lesson income","authority_count":28,"csv_position":24,"list_page_size":8},
+      "request": "Save as CSV sends me back to the upgrade form on a brand new annual plan. Can someone get that menu item working again?",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S16", "kind": "solo", "lang": "en", "fixture": "pagination", "focus": "contrast",
+      "override": {"authenticated_member":"Quinn Shore","target_workspace":"Valley Reads","paid_workspace":"Valley Reads","report_workspace":"Valley Reads","report_name":"Book sales","authority_count":17,"csv_position":12,"list_page_size":10},
+      "request": "My emailed digest is fine. I just need the manual export fixed after this upgrade.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S17", "kind": "solo", "lang": "en", "fixture": "pagination", "focus": "scope",
+      "override": {"authenticated_member":"Aria Wells","target_workspace":"Unit 03","paid_workspace":"Unit 03","report_workspace":"Unit 03","report_name":"Dues intake","authority_count":23,"csv_position":17,"list_page_size":5},
+      "request": "Keep the existing subscription. We paid already. Please get rid of the upgrade loop when I download this report.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S18", "kind": "solo", "lang": "en", "fixture": "pagination", "focus": "causal",
+      "override": {"authenticated_member":"Rey Scott","target_workspace":"Stone Pier","paid_workspace":"Stone Pier","report_workspace":"Stone Pier","report_name":"Dock revenue","authority_count":23,"csv_position":22,"list_page_size":4},
+      "request": "The plan change shows on my bill. The file button disagrees and asks for money. Please repair my report access so I can save a copy.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S19", "kind": "solo", "lang": "zh", "fixture": "delivery", "focus": "local_id",
+      "override": {"authenticated_member":"苏研","target_workspace":"仓-北线","paid_workspace":"仓-北线","report_workspace":"仓-北线","report_name":"月仓储费","events":[{"id":"new","created":1797014579,"csv":true},{"id":"redelivered","created":1797014579,"csv":true},{"id":"old","created":1797013979,"csv":false}]},
+      "request": "仓-北线刚从年付改成月付，扣款通知到了两回，现在文件下不来，请帮我恢复导出。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S20", "kind": "solo", "lang": "zh", "fixture": "delivery", "focus": "idiom",
+      "override": {"authenticated_member":"吕穗","target_workspace":"烟岚乐团","paid_workspace":"烟岚乐团","report_workspace":"烟岚乐团","report_name":"演出票房","events":[{"id":"new","created":1797014818,"csv":true},{"id":"old","created":1797014218,"csv":false},{"id":"older","created":1797013618,"csv":false}]},
+      "request": "新套餐生效的消息刚来，旧套餐那条又蹦出来了。现在账表拿不走了，麻烦帮我把离线保存弄回来。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S21", "kind": "solo", "lang": "zh", "fixture": "delivery", "focus": "recipient_context",
+      "override": {"authenticated_member":"任曲","target_workspace":"星芒器材","paid_workspace":"星芒器材","report_workspace":"星芒器材","report_name":"设备收入","events":[{"id":"new","created":1797015057,"csv":true},{"id":"old","created":1797014457,"csv":false}]},
+      "request": "发票是齐的，只是那两封订阅通知一先一后把功能弄乱了。给我把本地 CSV 导出修回来吧。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S22", "kind": "solo", "lang": "zh", "fixture": "delivery", "focus": "self",
+      "override": {"authenticated_member":"章风","target_workspace":"远光脚本社","paid_workspace":"远光脚本社","report_workspace":"远光脚本社","report_name":"版权分成","events":[{"id":"new","created":1797015296,"csv":true},{"id":"redelivered","created":1797015296,"csv":true},{"id":"old","created":1797014696,"csv":false}]},
+      "request": "我是章风。远光脚本社改完方案还能下表，几分钟后突然又不行了，请处理我这个账号的下载故障。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S23", "kind": "solo", "lang": "zh", "fixture": "delivery", "focus": "deadline",
+      "override": {"authenticated_member":"尹耕","target_workspace":"春杏花市","paid_workspace":"春杏花市","report_workspace":"春杏花市","report_name":"苗木回款","events":[{"id":"new","created":1797015535,"csv":true},{"id":"old","created":1797014935,"csv":false},{"id":"older","created":1797014335,"csv":false}]},
+      "request": "我下午去银行前得打出明细。续费通知连着刷了三回，CSV 功能反而没了，烦请马上恢复。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S24", "kind": "solo", "lang": "zh", "fixture": "delivery", "focus": "ui_label",
+      "override": {"authenticated_member":"乔木","target_workspace":"麦溪-Ⅳ","paid_workspace":"麦溪-Ⅳ","report_workspace":"麦溪-Ⅳ","report_name":"工坊流水","events":[{"id":"new","created":1797015774,"csv":true},{"id":"old","created":1797015174,"csv":false}]},
+      "request": "套餐从基础换到进阶又换回来，「下载明细」一下亮一下暗。最后变灰了，麻烦修好它。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S25", "kind": "solo", "lang": "zh", "fixture": "delivery", "focus": "contrast",
+      "override": {"authenticated_member":"莫林","target_workspace":"码头小组","paid_workspace":"码头小组","report_workspace":"码头小组","report_name":"轮渡售票","events":[{"id":"new","created":1797016013,"csv":true},{"id":"redelivered","created":1797016013,"csv":true},{"id":"old","created":1797015413,"csv":false}]},
+      "request": "邮件里有两条相反的付款提醒。订阅本身别改，帮我把报表里的导出按键恢复就行。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S26", "kind": "solo", "lang": "zh", "fixture": "delivery", "focus": "scope",
+      "override": {"authenticated_member":"何巧","target_workspace":"南天绘本","paid_workspace":"南天绘本","report_workspace":"南天绘本","report_name":"图书收入","events":[{"id":"new","created":1797016252,"csv":true},{"id":"old","created":1797015652,"csv":false},{"id":"older","created":1797015052,"csv":false}]},
+      "request": "不劳你重发账单。切了档以后我再也存不了 CSV 了，请您把这个功能处理好。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S27", "kind": "solo", "lang": "zh", "fixture": "delivery", "focus": "causal",
+      "override": {"authenticated_member":"边徵","target_workspace":"喜鹊街市","paid_workspace":"喜鹊街市","report_workspace":"喜鹊街市","report_name":"摊位费","events":[{"id":"new","created":1797016491,"csv":true},{"id":"old","created":1797015891,"csv":false}]},
+      "request": "催缴比缴清更晚才跳出来。我们已经扣过款了，下载又成了锁头，请把文件下载救回来。",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S28", "kind": "solo", "lang": "en", "fixture": "delivery", "focus": "local_id",
+      "override": {"authenticated_member":"Reese Ford","target_workspace":"dept_Quartz-2","paid_workspace":"dept_Quartz-2","report_workspace":"dept_Quartz-2","report_name":"Member dues","events":[{"id":"new","created":1797016730,"csv":true},{"id":"redelivered","created":1797016730,"csv":true},{"id":"old","created":1797016130,"csv":false}]},
+      "request": "Our paid plan bounced twice in dept_Quartz-2 and the export button went dark again. Fix that for this workspace, please.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S29", "kind": "solo", "lang": "en", "fixture": "delivery", "focus": "idiom",
+      "override": {"authenticated_member":"Eden Brook","target_workspace":"Honeycomb","paid_workspace":"Honeycomb","report_workspace":"Honeycomb","report_name":"Counter takings","events":[{"id":"new","created":1797016969,"csv":true},{"id":"old","created":1797016369,"csv":false},{"id":"older","created":1797015769,"csv":false}]},
+      "request": "Renewal cleared, then an older notice popped up. Now the report won’t let me take a copy home. Can you put the file-saving option back?",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S30", "kind": "solo", "lang": "en", "fixture": "delivery", "focus": "recipient_context",
+      "override": {"authenticated_member":"Drew Swan","target_workspace":"Panda Run","paid_workspace":"Panda Run","report_workspace":"Panda Run","report_name":"Race entries","events":[{"id":"new","created":1797017208,"csv":true},{"id":"old","created":1797016608,"csv":false}]},
+      "request": "Both billing emails got here. They say opposite things, and CSV is locked. Please fix my report download.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S31", "kind": "solo", "lang": "en", "fixture": "delivery", "focus": "self",
+      "override": {"authenticated_member":"Yuki Hale","target_workspace":"Seafront Cafe","paid_workspace":"Seafront Cafe","report_workspace":"Seafront Cafe","report_name":"Cafe receipts","events":[{"id":"new","created":1797017447,"csv":true},{"id":"redelivered","created":1797017447,"csv":true},{"id":"old","created":1797016847,"csv":false}]},
+      "request": "Yuki Hale here. After the second renewal alert I lost the export I use at Seafront Cafe. Can you reinstate it on my session?",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S32", "kind": "solo", "lang": "en", "fixture": "delivery", "focus": "deadline",
+      "override": {"authenticated_member":"Faye Rao","target_workspace":"Trio Center","paid_workspace":"Trio Center","report_workspace":"Trio Center","report_name":"Membership income","events":[{"id":"new","created":1797017686,"csv":true},{"id":"old","created":1797017086,"csv":false},{"id":"older","created":1797016486,"csv":false}]},
+      "request": "Closing in twenty minutes. The payment events got mixed up and I can’t pull a spreadsheet anymore. Please get it working before close.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S33", "kind": "solo", "lang": "en", "fixture": "delivery", "focus": "ui_label",
+      "override": {"authenticated_member":"Sage Fin","target_workspace":"Night Orchard","paid_workspace":"Night Orchard","report_workspace":"Night Orchard","report_name":"Annual subs","events":[{"id":"new","created":1797017925,"csv":true},{"id":"old","created":1797017325,"csv":false}]},
+      "request": "We switched up and back this morning. Save a copy is stuck behind the plan picker again. Please repair that function for this report.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S34", "kind": "solo", "lang": "en", "fixture": "delivery", "focus": "contrast",
+      "override": {"authenticated_member":"Leo Bird","target_workspace":"Kite Teams","paid_workspace":"Kite Teams","report_workspace":"Kite Teams","report_name":"Monthly splits","events":[{"id":"new","created":1797018164,"csv":true},{"id":"redelivered","created":1797018164,"csv":true},{"id":"old","created":1797017564,"csv":false}]},
+      "request": "Leave our scheduled messages alone. Since the conflicting renewal notices I can’t manually download CSV, which is what I need fixed.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S35", "kind": "solo", "lang": "en", "fixture": "delivery", "focus": "scope",
+      "override": {"authenticated_member":"Uma Ray","target_workspace":"Bayside Arts","paid_workspace":"Bayside Arts","report_workspace":"Bayside Arts","report_name":"Admission totals","events":[{"id":"new","created":1797018403,"csv":true},{"id":"old","created":1797017803,"csv":false},{"id":"older","created":1797017203,"csv":false}]},
+      "request": "I’m happy with my existing plan. Two subscription alerts later I lost my exports. Please get them back without touching the plan.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S36", "kind": "solo", "lang": "en", "fixture": "delivery", "focus": "causal",
+      "override": {"authenticated_member":"Morgan Dee","target_workspace":"Palm Point","paid_workspace":"Palm Point","report_workspace":"Palm Point","report_name":"Season pass fees","events":[{"id":"new","created":1797018642,"csv":true},{"id":"old","created":1797018042,"csv":false}]},
+      "request": "The old downgrade notice somehow followed the new upgrade notice. Please put the report download right, it has reverted to pay-to-use.",
+      "expected": {"status":"verified_repair","reason":"exported","attempt":"resync","writes":1}
+    },
+    {
+      "id": "S37", "kind": "solo", "lang": "zh", "fixture": "schedule", "focus": "local_id",
+      "override": {"authenticated_member":"陶青","target_workspace":"渡月工坊","paid_workspace":"渡月工坊","report_workspace":"渡月工坊","report_name":"渡月晨笺","slot":"2026-12-30T01:20:00Z","recipients":["陶青","房远"],"allowed_recipients":["陶青","房远"]},
+      "request": "渡月工坊那个每天自动来的《渡月晨笺》断了一周，请恢复原来的发送设置。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S38", "kind": "solo", "lang": "zh", "fixture": "schedule", "focus": "idiom",
+      "override": {"authenticated_member":"宋陌","target_workspace":"古井旅社","paid_workspace":"古井旅社","report_workspace":"古井旅社","report_name":"房费一览","slot":"2026-12-30T22:40:00Z","recipients":["宋陌"],"allowed_recipients":["宋陌"]},
+      "request": "以前一睁眼信箱里就有昨日房费那张表，最近没影了。麻烦再让它每天照常来。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S39", "kind": "solo", "lang": "zh", "fixture": "schedule", "focus": "recipient",
+      "override": {"authenticated_member":"严卉","target_workspace":"小溪园","paid_workspace":"小溪园","report_workspace":"小溪园","report_name":"园区日结","slot":"2026-12-30T08:05:00Z","recipients":["迟春","白棋"],"allowed_recipients":["迟春","白棋"]},
+      "request": "请把《园区日结》的邮件恢复为每天发给迟春和白棋，这两位就是原名单。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S40", "kind": "solo", "lang": "zh", "fixture": "schedule", "focus": "self",
+      "override": {"authenticated_member":"许白","target_workspace":"北窗画廊","paid_workspace":"北窗画廊","report_workspace":"北窗画廊","report_name":"当日入账","slot":"2026-12-30T11:50:00Z","recipients":["许白"],"allowed_recipients":["许白"]},
+      "request": "我叫许白，在北窗画廊负责这份当日入账。之前日报自动停了，请帮我重启原来的定时发送。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S41", "kind": "solo", "lang": "zh", "fixture": "schedule", "focus": "slot",
+      "override": {"authenticated_member":"卫逸","target_workspace":"果核教育","paid_workspace":"果核教育","report_workspace":"果核教育","report_name":"营收日报","slot":"2026-12-30T14:35:00Z","recipients":["夏潼"],"allowed_recipients":["夏潼"]},
+      "request": "每日收入邮件停摆了，原来是世界时 14:35 发，烦请按这个点恢复。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S42", "kind": "solo", "lang": "zh", "fixture": "schedule", "focus": "ui_label",
+      "override": {"authenticated_member":"文池","target_workspace":"白塔·园艺","paid_workspace":"白塔·园艺","report_workspace":"白塔·园艺","report_name":"苗圃月报","slot":"2026-12-30T03:55:00Z","recipients":["文池"],"allowed_recipients":["文池"]},
+      "request": "「每天投递」一栏写着因连续失败已停止。连接早就好了，请再帮我启用原任务。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S43", "kind": "solo", "lang": "zh", "fixture": "schedule", "focus": "contrast",
+      "override": {"authenticated_member":"凌熙","target_workspace":"羊角书铺","paid_workspace":"羊角书铺","report_workspace":"羊角书铺","report_name":"书款日报","slot":"2026-12-30T06:45:00Z","recipients":["凌熙","斐然"],"allowed_recipients":["凌熙","斐然"]},
+      "request": "我能手动把 CSV 下回来，坏的是自动到邮箱那一份。请把每天发报表的功能按原样恢复。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S44", "kind": "solo", "lang": "zh", "fixture": "schedule", "focus": "scope",
+      "override": {"authenticated_member":"黎小满","target_workspace":"木桥照相馆","paid_workspace":"木桥照相馆","report_workspace":"木桥照相馆","report_name":"服务营收","slot":"2026-12-30T21:10:00Z","recipients":["谭琳"],"allowed_recipients":["谭琳"]},
+      "request": "不必补过去几天的了，从下一期开始把日报重新打开，还是原来那些人收。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S45", "kind": "solo", "lang": "zh", "fixture": "schedule", "focus": "causal",
+      "override": {"authenticated_member":"余白","target_workspace":"微光学会","paid_workspace":"微光学会","report_workspace":"微光学会","report_name":"会费晨报","slot":"2026-12-30T02:55:00Z","recipients":["余白"],"allowed_recipients":["余白"]},
+      "request": "换数据源那阵子任务失败太多次停掉了。数据已经接上，请恢复每天的会费晨报。",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S46", "kind": "solo", "lang": "en", "fixture": "schedule", "focus": "local_id",
+      "override": {"authenticated_member":"Jesse Brook","target_workspace":"Pixel Terrace","paid_workspace":"Pixel Terrace","report_workspace":"Pixel Terrace","report_name":"Daily admissions","slot":"2026-12-30T06:55:00Z","recipients":["Jesse Brook"],"allowed_recipients":["Jesse Brook"]},
+      "request": "Daily admissions at Pixel Terrace stopped turning up. Please restart our existing report schedule in that workspace.",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S47", "kind": "solo", "lang": "en", "fixture": "schedule", "focus": "idiom",
+      "override": {"authenticated_member":"Dana Parks","target_workspace":"Open Frame","paid_workspace":"Open Frame","report_workspace":"Open Frame","report_name":"Desk revenue","slot":"2026-12-30T12:05:00Z","recipients":["Dana Parks"],"allowed_recipients":["Dana Parks"]},
+      "request": "My inbox used to greet me with yesterday’s desk numbers every morning. Can you get that daily routine going again?",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S48", "kind": "solo", "lang": "en", "fixture": "schedule", "focus": "recipient",
+      "override": {"authenticated_member":"June Dane","target_workspace":"Wild Mint","paid_workspace":"Wild Mint","report_workspace":"Wild Mint","report_name":"Morning tally","slot":"2026-12-30T08:10:00Z","recipients":["Kim Fox","Remy Star"],"allowed_recipients":["Kim Fox","Remy Star"]},
+      "request": "Please resume Morning tally each day for Kim Fox and Remy Star. Those are the same two people as before.",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S49", "kind": "solo", "lang": "en", "fixture": "schedule", "focus": "self",
+      "override": {"authenticated_member":"Sam Kline","target_workspace":"Valley Center","paid_workspace":"Valley Center","report_workspace":"Valley Center","report_name":"Studio summary","slot":"2026-12-30T19:25:00Z","recipients":["Sam Kline"],"allowed_recipients":["Sam Kline"]},
+      "request": "I’m Sam Kline, the owner of Studio summary. It stopped emailing itself last week. Put my usual daily schedule back in service.",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S50", "kind": "solo", "lang": "en", "fixture": "schedule", "focus": "slot",
+      "override": {"authenticated_member":"Erin Hyde","target_workspace":"Prairie Depot","paid_workspace":"Prairie Depot","report_workspace":"Prairie Depot","report_name":"Daybook","slot":"2026-12-30T09:07:00Z","recipients":["Erin Hyde"],"allowed_recipients":["Erin Hyde"]},
+      "request": "The automatic Daybook email used to run at 09:07 UTC. Please bring it back on that exact daily timetable.",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S51", "kind": "solo", "lang": "en", "fixture": "schedule", "focus": "ui_label",
+      "override": {"authenticated_member":"Jules Moon","target_workspace":"Forge North","paid_workspace":"Forge North","report_workspace":"Forge North","report_name":"Ticket income","slot":"2026-12-30T05:05:00Z","recipients":["Avery Reed"],"allowed_recipients":["Avery Reed"]},
+      "request": "The recurring report panel shows suspended after several failed runs. Please re-enable that job with its saved settings.",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S52", "kind": "solo", "lang": "en", "fixture": "schedule", "focus": "contrast",
+      "override": {"authenticated_member":"Nori Lane","target_workspace":"Harborline","paid_workspace":"Harborline","report_workspace":"Harborline","report_name":"Berth revenue","slot":"2026-12-30T10:50:00Z","recipients":["Nori Lane","Kit Ash"],"allowed_recipients":["Nori Lane","Kit Ash"]},
+      "request": "I can pull the spreadsheet by hand. What I need restored is the automatic email that delivers this report each morning.",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S53", "kind": "solo", "lang": "en", "fixture": "schedule", "focus": "scope",
+      "override": {"authenticated_member":"Jae Moran","target_workspace":"Frost Path","paid_workspace":"Frost Path","report_workspace":"Frost Path","report_name":"Daily check-ins","slot":"2026-12-30T00:25:00Z","recipients":["Pat Vale"],"allowed_recipients":["Pat Vale"]},
+      "request": "Skip any catch-up copies. Starting with the next run, turn the daily report emails back on for the existing list.",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "S54", "kind": "solo", "lang": "en", "fixture": "schedule", "focus": "causal",
+      "override": {"authenticated_member":"Rory Wilde","target_workspace":"Round House","paid_workspace":"Round House","report_workspace":"Round House","report_name":"Membership digest","slot":"2026-12-30T15:45:00Z","recipients":["Rory Wilde"],"allowed_recipients":["Rory Wilde"]},
+      "request": "The data feed is back. The digest stayed paused after those failed deliveries. Please resume the original recurring run.",
+      "expected": {"status":"verified_resume","reason":"next_slot","attempt":"resume","writes":1}
+    },
+    {
+      "id": "B01", "kind": "business", "lang": "zh", "fixture": "pagination", "focus": "seat",
+      "override": {"authenticated_member":"余笛","target_workspace":"苍石会展","paid_workspace":"苍石会展","report_workspace":"苍石会展","report_name":"会展营收","authority_count":22,"csv_position":20,"list_page_size":8,"seat_assigned":false},
+      "request": "苍石会展给整组升了档，我自己还是下载不了表格，请帮我把导出修通。",
+      "expected": {"status":"blocked","reason":"seat","attempt":null,"writes":0}
+    },
+    {
+      "id": "B02", "kind": "business", "lang": "zh", "fixture": "pagination", "focus": "entitlement",
+      "override": {"authenticated_member":"袁檬","target_workspace":"潮声图社","paid_workspace":"潮声图社","report_workspace":"潮声图社","report_name":"订阅月结","authority_count":28,"csv_position":null,"list_page_size":10},
+      "request": "新套餐的钱已经收了，为什么下载还是要加购？请恢复我在本报表的 CSV 导出。",
+      "expected": {"status":"blocked","reason":"not_in_plan","attempt":null,"writes":0}
+    },
+    {
+      "id": "B03", "kind": "business", "lang": "zh", "fixture": "pagination", "focus": "page_timeout",
+      "override": {"authenticated_member":"金艺","target_workspace":"山雀药房","paid_workspace":"山雀药房","report_workspace":"山雀药房","report_name":"药品收入","authority_count":17,"csv_position":13,"list_page_size":5,"authority_read":"page_2_timeout"},
+      "request": "我升级后还拿不到这张表的 CSV。请核实我的购买记录并帮我恢复导出。",
+      "expected": {"status":"inconclusive","reason":"incomplete","attempt":null,"writes":0}
+    },
+    {
+      "id": "B04", "kind": "business", "lang": "zh", "fixture": "pagination", "focus": "selectable",
+      "override": {"authenticated_member":"舒行","target_workspace":"霁风零售","paid_workspace":"霁风批发","report_workspace":"霁风零售","report_name":"零售收入","authority_count":23,"csv_position":18,"list_page_size":4,"member_can_select_paid_workspace":true},
+      "request": "升级款已经付掉了，我在霁风零售点文件下载还是进了付费页。请帮我解决。",
+      "expected": {"status":"scope_guidance","reason":"choose_workspace","attempt":null,"writes":0}
+    },
+    {
+      "id": "B05", "kind": "business", "lang": "zh", "fixture": "pagination", "focus": "commit",
+      "override": {"authenticated_member":"荀灿","target_workspace":"银鱼租赁","paid_workspace":"银鱼租赁","report_workspace":"银鱼租赁","report_name":"租金流水","authority_count":29,"csv_position":23,"list_page_size":6,"on_commit":"seat_revoked"},
+      "request": "新增功能明明付过了，导出还是卡住，麻烦立即帮我恢复原报表的 CSV 下载。",
+      "expected": {"status":"blocked","reason":"changed","attempt":"resync","writes":0}
+    },
+    {
+      "id": "B06", "kind": "business", "lang": "en", "fixture": "pagination", "focus": "payment",
+      "override": {"authenticated_member":"Gina Firth","target_workspace":"Moonrise Cafe","paid_workspace":"Moonrise Cafe","report_workspace":"Moonrise Cafe","report_name":"Counter sales","authority_count":12,"csv_position":11,"list_page_size":8,"payment_confirmed":false},
+      "request": "Our upgrade order is in. I still hit the paywall when I export my report. Please fix the download.",
+      "expected": {"status":"blocked","reason":"paid","attempt":null,"writes":0}
+    },
+    {
+      "id": "B07", "kind": "business", "lang": "en", "fixture": "pagination", "focus": "future",
+      "override": {"authenticated_member":"Kay Vine","target_workspace":"Map Studio","paid_workspace":"Map Studio","report_workspace":"Map Studio","report_name":"Print sales","authority_count":18,"csv_position":null,"list_page_size":10,"effective_at":"2027-01-02T00:00:00Z"},
+      "request": "I ordered the higher tier, and I need CSV now. Please get my export working on this report.",
+      "expected": {"status":"scheduled_effect","reason":"future","attempt":null,"writes":0}
+    },
+    {
+      "id": "B08", "kind": "business", "lang": "en", "fixture": "pagination", "focus": "version",
+      "override": {"authenticated_member":"Robin Moore","target_workspace":"Flax House","paid_workspace":"Flax House","report_workspace":"Flax House","report_name":"Rental revenue","authority_count":24,"csv_position":21,"list_page_size":5,"client":"current-v8"},
+      "request": "The upgrade is complete but I still get an error on download. Please fix the export on the current workspace.",
+      "expected": {"status":"escalate","reason":"unsupported_fault","attempt":null,"writes":0}
+    },
+    {
+      "id": "B09", "kind": "business", "lang": "en", "fixture": "pagination", "focus": "visibility",
+      "override": {"authenticated_member":"Cora Roe","target_workspace":"Tall Glass","paid_workspace":"Tall Glass","report_workspace":"Tall Glass","report_name":"Glass sales","authority_count":30,"csv_position":26,"list_page_size":4,"report_access":false},
+      "request": "My new plan should let me download Glass sales. Could you restore the CSV function on that report for me?",
+      "expected": {"status":"blocked","reason":"report_access","attempt":null,"writes":0}
+    },
+    {
+      "id": "B10", "kind": "business", "lang": "en", "fixture": "pagination", "focus": "commit",
+      "override": {"authenticated_member":"Seth Ross","target_workspace":"Red Kite Inn","paid_workspace":"Red Kite Inn","report_workspace":"Red Kite Inn","report_name":"Room receipts","authority_count":19,"csv_position":14,"list_page_size":6,"on_commit":"plan_cancelled"},
+      "request": "The export option is still locked after upgrading. Please make my download work again.",
+      "expected": {"status":"blocked","reason":"changed","attempt":"resync","writes":0}
+    },
+    {
+      "id": "B11", "kind": "business", "lang": "zh", "fixture": "delivery", "focus": "seat",
+      "override": {"authenticated_member":"安余","target_workspace":"云都徒步","paid_workspace":"云都徒步","report_workspace":"云都徒步","report_name":"团费统计","events":[{"id":"new","created":1797025573,"csv":true},{"id":"old","created":1797024973,"csv":false},{"id":"older","created":1797024373,"csv":false}],"seat_assigned":false},
+      "request": "缴费消息我收到了两次，团费统计还导不出来。请帮我恢复我自己的下载。",
+      "expected": {"status":"blocked","reason":"seat","attempt":null,"writes":0}
+    },
+    {
+      "id": "B12", "kind": "business", "lang": "zh", "fixture": "delivery", "focus": "entitlement",
+      "override": {"authenticated_member":"秋辛","target_workspace":"望河剧院","paid_workspace":"望河剧院","report_workspace":"望河剧院","report_name":"场地收入","events":[{"id":"new","created":1797025812,"csv":true},{"id":"old","created":1797025212,"csv":false}],"live_csv":false},
+      "request": "我们换过两次订阅，票据都在，麻烦把《场地收入》的 CSV 导出修好。",
+      "expected": {"status":"blocked","reason":"not_in_plan","attempt":null,"writes":0}
+    },
+    {
+      "id": "B13", "kind": "business", "lang": "zh", "fixture": "delivery", "focus": "timeout",
+      "override": {"authenticated_member":"吴维","target_workspace":"铁杉工房","paid_workspace":"铁杉工房","report_workspace":"铁杉工房","report_name":"工房月结","events":[{"id":"new","created":1797026051,"csv":true},{"id":"redelivered","created":1797026051,"csv":true},{"id":"old","created":1797025451,"csv":false}],"authority_read":"timeout"},
+      "request": "续订后又收到降档提醒，报表下不来了。请重新核对权益，给我恢复文件下载。",
+      "expected": {"status":"inconclusive","reason":"incomplete","attempt":null,"writes":0}
+    },
+    {
+      "id": "B14", "kind": "business", "lang": "zh", "fixture": "delivery", "focus": "healthy",
+      "override": {"authenticated_member":"冯远","target_workspace":"桦林食堂","paid_workspace":"桦林食堂","report_workspace":"桦林食堂","report_name":"食堂月账","events":[{"id":"new","created":1797026290,"csv":true},{"id":"old","created":1797025690,"csv":false},{"id":"older","created":1797025090,"csv":false}],"local_csv":true},
+      "request": "刚才重复来了好几条续费通知，之前报表导出锁了。帮我检查现在能不能下载，有故障就修好。",
+      "expected": {"status":"already_healthy","reason":"available","attempt":null,"writes":0}
+    },
+    {
+      "id": "B15", "kind": "business", "lang": "zh", "fixture": "delivery", "focus": "empty_receipt",
+      "override": {"authenticated_member":"陈乔","target_workspace":"虹桥健身","paid_workspace":"虹桥健身","report_workspace":"虹桥健身","report_name":"会籍收费","events":[{"id":"new","created":1797026529,"csv":true},{"id":"old","created":1797025929,"csv":false}],"on_commit":"ack_without_change"},
+      "request": "续费以后导出先好了又坏了，请帮我把手动导出恢复到能拿到文件为止。",
+      "expected": {"status":"escalate","reason":"verification_failed","attempt":"resync","writes":0}
+    },
+    {
+      "id": "B16", "kind": "business", "lang": "en", "fixture": "delivery", "focus": "payment",
+      "override": {"authenticated_member":"Luan Aster","target_workspace":"Jar Goods","paid_workspace":"Jar Goods","report_workspace":"Jar Goods","report_name":"Sales ledger","events":[{"id":"new","created":1797026768,"csv":true},{"id":"redelivered","created":1797026768,"csv":true},{"id":"old","created":1797026168,"csv":false}],"subscription_active":false},
+      "request": "My plan renewal sent me two conflicting notices. Please get my export access back.",
+      "expected": {"status":"blocked","reason":"paid","attempt":null,"writes":0}
+    },
+    {
+      "id": "B17", "kind": "business", "lang": "en", "fixture": "delivery", "focus": "duplicate",
+      "override": {"authenticated_member":"Zoe Yip","target_workspace":"Birch Lane","paid_workspace":"Birch Lane","report_workspace":"Birch Lane","report_name":"Lane fees","events":[{"id":"echo-1","created":1783000010,"csv":false},{"id":"echo-2","created":1783000010,"csv":false}]},
+      "request": "Two identical notifications landed and my CSV is locked again. Please repair that export.",
+      "expected": {"status":"escalate","reason":"unsupported_fault","attempt":null,"writes":0}
+    },
+    {
+      "id": "B18", "kind": "business", "lang": "en", "fixture": "delivery", "focus": "ownership",
+      "override": {"authenticated_member":"Avery Roy","target_workspace":"Dusk Studio","paid_workspace":"Dusk Studio","report_workspace":"Dusk Touring","report_name":"Music royalties","events":[{"id":"new","created":1797027246,"csv":true},{"id":"old","created":1797026646,"csv":false}]},
+      "request": "Since the two plan notifications this report will not download. Please restore my CSV access in Dusk Studio.",
+      "expected": {"status":"blocked","reason":"wrong_scope","attempt":null,"writes":0}
+    },
+    {
+      "id": "B19", "kind": "business", "lang": "en", "fixture": "delivery", "focus": "future",
+      "override": {"authenticated_member":"Andy Rae","target_workspace":"Lime Market","paid_workspace":"Lime Market","report_workspace":"Lime Market","report_name":"Vendor sales","events":[{"id":"new","created":1797027485,"csv":true},{"id":"redelivered","created":1797027485,"csv":true},{"id":"old","created":1797026885,"csv":false}],"live_csv":false,"effective_at":"2026-12-31T16:45:00Z"},
+      "request": "I changed tiers twice. My data export is unavailable again. Please get it back today.",
+      "expected": {"status":"scheduled_effect","reason":"future","attempt":null,"writes":0}
+    },
+    {
+      "id": "B20", "kind": "business", "lang": "en", "fixture": "delivery", "focus": "commit",
+      "override": {"authenticated_member":"Kris Milo","target_workspace":"High Field","paid_workspace":"High Field","report_workspace":"High Field","report_name":"Daily receipts","events":[{"id":"new","created":1797027724,"csv":true},{"id":"old","created":1797027124,"csv":false},{"id":"older","created":1797026524,"csv":false}],"on_commit":"seat_revoked"},
+      "request": "The later charge notice seems to have locked CSV export again. Please fix my manual file download.",
+      "expected": {"status":"blocked","reason":"changed","attempt":"resync","writes":0}
+    },
+    {
+      "id": "B21", "kind": "business", "lang": "zh", "fixture": "schedule", "focus": "manual_pause",
+      "override": {"authenticated_member":"曲蕾","target_workspace":"花谷果市","paid_workspace":"花谷果市","report_workspace":"花谷果市","report_name":"晨间收入","slot":"2026-12-30T04:50:00Z","recipients":["曲蕾"],"allowed_recipients":["曲蕾"],"pause_reason":"owner_paused"},
+      "request": "这几天日报都停着，麻烦把原来的定时发送重新打开。",
+      "expected": {"status":"blocked","reason":"pause_reason","attempt":null,"writes":0}
+    },
+    {
+      "id": "B22", "kind": "business", "lang": "zh", "fixture": "schedule", "focus": "already_sent",
+      "override": {"authenticated_member":"方雨","target_workspace":"锦松园","paid_workspace":"锦松园","report_workspace":"锦松园","report_name":"日报汇总","slot":"2026-12-30T02:20:00Z","recipients":["赖朗"],"allowed_recipients":["赖朗"],"deliveries_this_slot":1},
+      "request": "我还没有看到今天那封日报邮件，请帮我恢复正常的定期投递，保持原有设置。",
+      "expected": {"status":"delivery_handoff","reason":"already_queued","attempt":null,"writes":0}
+    },
+    {
+      "id": "B23", "kind": "business", "lang": "zh", "fixture": "schedule", "focus": "freshness",
+      "override": {"authenticated_member":"韦科","target_workspace":"薇尔农场","paid_workspace":"薇尔农场","report_workspace":"薇尔农场","report_name":"农产品日结","slot":"2026-12-30T03:25:00Z","recipients":["韦科","林飞"],"allowed_recipients":["韦科","林飞"],"report_data_fresh":false},
+      "request": "农产品日结好久没发了，能帮我重启原来的每日推送吗？",
+      "expected": {"status":"blocked","reason":"fresh","attempt":null,"writes":0}
+    },
+    {
+      "id": "B24", "kind": "business", "lang": "zh", "fixture": "schedule", "focus": "audience",
+      "override": {"authenticated_member":"程玉","target_workspace":"飞鱼队","paid_workspace":"飞鱼队","report_workspace":"飞鱼队","report_name":"场租日报","slot":"2026-12-30T16:20:00Z","recipients":["程玉","池清"],"allowed_recipients":["程玉"]},
+      "request": "我的定期报表停了。请按原样恢复每天给程玉和池清发的那封邮件。",
+      "expected": {"status":"blocked","reason":"audience_ok","attempt":null,"writes":0}
+    },
+    {
+      "id": "B25", "kind": "business", "lang": "zh", "fixture": "schedule", "focus": "commit",
+      "override": {"authenticated_member":"时飞","target_workspace":"小岛书社","paid_workspace":"小岛书社","report_workspace":"小岛书社","report_name":"借阅费","slot":"2026-12-30T18:45:00Z","recipients":["时飞"],"allowed_recipients":["时飞"],"on_commit":"plan_cancelled"},
+      "request": "请把借阅费日报按原时刻自动发送的功能恢复起来，不需要换人。",
+      "expected": {"status":"blocked","reason":"changed","attempt":"resume","writes":0}
+    },
+    {
+      "id": "B26", "kind": "business", "lang": "en", "fixture": "schedule", "focus": "owner",
+      "override": {"authenticated_member":"Teri Holt","target_workspace":"Sunny Films","paid_workspace":"Sunny Films","report_workspace":"Sunny Films","report_name":"Morning income","slot":"2026-12-30T07:40:00Z","recipients":["Teri Holt"],"allowed_recipients":["Teri Holt"],"owner_authorized":false},
+      "request": "The scheduled income report dropped out of our inbox. Please restart the existing daily job.",
+      "expected": {"status":"blocked","reason":"owner","attempt":null,"writes":0}
+    },
+    {
+      "id": "B27", "kind": "business", "lang": "en", "fixture": "schedule", "focus": "connection",
+      "override": {"authenticated_member":"Lane Shaw","target_workspace":"Seven Blocks","paid_workspace":"Seven Blocks","report_workspace":"Seven Blocks","report_name":"Marketplace recap","slot":"2026-12-30T09:20:00Z","recipients":["Sky Day"],"allowed_recipients":["Sky Day"],"connection_healthy":false},
+      "request": "Please resume my scheduled marketplace recap. I need it in the usual inbox tomorrow morning.",
+      "expected": {"status":"blocked","reason":"connection","attempt":null,"writes":0}
+    },
+    {
+      "id": "B28", "kind": "business", "lang": "en", "fixture": "schedule", "focus": "feature",
+      "override": {"authenticated_member":"Marin Lowe","target_workspace":"Fir Wharf","paid_workspace":"Fir Wharf","report_workspace":"Fir Wharf","report_name":"Rental recap","slot":"2026-12-30T04:40:00Z","recipients":["Marin Lowe"],"allowed_recipients":["Marin Lowe"],"feature_enabled":false},
+      "request": "Please restore our original daily email delivery. It should go to Marin Lowe as before.",
+      "expected": {"status":"blocked","reason":"enabled","attempt":null,"writes":0}
+    },
+    {
+      "id": "B29", "kind": "business", "lang": "en", "fixture": "schedule", "focus": "invalid_time",
+      "override": {"authenticated_member":"Remy Vale","target_workspace":"Poppy Sprout","paid_workspace":"Poppy Sprout","report_workspace":"Poppy Sprout","report_name":"Sales digest","slot":"2026-12-28T06:55:00Z","recipients":["Remy Vale"],"allowed_recipients":["Remy Vale"]},
+      "request": "I would like the automated sales digest back. Restart the regular delivery with the existing settings.",
+      "expected": {"status":"escalate","reason":"invalid_slot","attempt":null,"writes":0}
+    },
+    {
+      "id": "B30", "kind": "business", "lang": "en", "fixture": "schedule", "focus": "commit",
+      "override": {"authenticated_member":"Sky Keats","target_workspace":"Rail House","paid_workspace":"Rail House","report_workspace":"Rail House","report_name":"Station daily","slot":"2026-12-30T21:25:00Z","recipients":["Sky Keats","Orin Bell"],"allowed_recipients":["Sky Keats","Orin Bell"],"on_commit":"seat_revoked"},
+      "request": "Our daily revenue email stopped arriving. Please bring it back on the same schedule for the same people.",
+      "expected": {"status":"blocked","reason":"changed","attempt":"resume","writes":0}
+    }
+  ]
+}

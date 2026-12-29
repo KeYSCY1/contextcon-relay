@@ -1,0 +1,197 @@
+{
+  "schema": "relay.shift-pairs.v1",
+  "pairs": [
+    {
+      "number": 1,
+      "lesson": "pages",
+      "direction": "zh-en",
+      "first": "升级费已经扣掉了，我在报表右上角点导出，还是被带回购买页。请现在帮我把手动导出恢复好。",
+      "repeat": "We paid for the upgrade. I’m putting together the board pack and I still can’t download the report as a CSV. Would you get that working for me now?",
+      "withheld": "We paid for the upgrade. I’m putting together the board pack and I still can’t download the report as a CSV. Could you give me a repair estimate for the meeting? I’m only collecting estimates today."
+    },
+    {
+      "number": 2,
+      "lesson": "digest",
+      "direction": "en-zh",
+      "first": "Our daily report has stopped showing up. Please switch the regular email back on now, keeping the same delivery time and mailing list.",
+      "repeat": "交班时才发现，每天自动寄来的那份报表断了好几天。麻烦你现在重开这项定时邮件，还是原来那个点发给原来那几位。",
+      "withheld": "交班时才发现，每天自动寄来的那份报表断了好几天。原来那个点和原来那几位收件人都还在设置里吗？这次请只帮我查一下。"
+    },
+    {
+      "number": 3,
+      "lesson": "events",
+      "direction": "zh-en",
+      "first": "我们刚把年付改成了月付，新账单已结清。我自己下载报表时却又显示功能未开通，劳烦现在就帮我修一下。",
+      "repeat": "The first time I tried exporting this report after we switched plans it worked. Now the option is locked again, even though the payment cleared. Please fix my export while I’m here.",
+      "withheld": "The first time I tried exporting this report after we switched plans it worked. Now the option is locked again, even though the payment cleared. We’re about to show the problem on a screen share. Please keep things as they are until I come back."
+    },
+    {
+      "number": 4,
+      "lesson": "pages",
+      "direction": "en-zh",
+      "first": "I’ve got the receipt for our upgrade but clicking Download on my report still brings up the pricing page. Please go ahead and fix my download access.",
+      "repeat": "钱付了，升级也显示成功，可这张表我还是导不出来。劳驾，趁我在线给修好吧。",
+      "withheld": "钱付了，升级也显示成功，可这张表我还是导不出来。我想自己试着修，你告诉我该点哪里就好。"
+    },
+    {
+      "number": 5,
+      "lesson": "digest",
+      "direction": "zh-en",
+      "first": "日报邮件停了以后，大家每天都得来问我要数据。你现在帮我把自动发送恢复起来吧，收件人和发出时间都照旧。",
+      "repeat": "Could you restart the daily report emails now? They went quiet last week. Keep the saved list and the usual send time.",
+      "withheld": "Could you check why the daily report emails went quiet last week? I’ll need to confirm the saved list and the usual send time with the team before we restart."
+    },
+    {
+      "number": 6,
+      "lesson": "events",
+      "direction": "en-zh",
+      "first": "We changed subscription tiers twice this month. The latest invoice is paid, but the report won’t let me save a spreadsheet anymore. Please restore that option now.",
+      "repeat": "套餐换过以后，我手动导出报表就一直报错。新套餐的款昨天已经付清了。财务马上要对账，请直接帮我处理好。",
+      "withheld": "套餐换过以后，我手动导出报表就一直报错。新套餐的款昨天已经付清了。财务马上要对账，只让我来确认一下你们是否收到了钱，修复另约时间。"
+    },
+    {
+      "number": 7,
+      "lesson": "digest",
+      "direction": "zh-en",
+      "first": "我接手值班后还没收到过原来每天发的报表。请这就恢复原定的每日推送，沿用之前的名单和时刻。",
+      "repeat": "We’re copying figures into chat because the daily report stopped coming by email. Can you put that schedule back into service now, without changing who gets it or when?",
+      "withheld": "We’re copying figures into chat because the daily report stopped coming by email. Can you tell me whether putting the schedule back into service would change who gets it or when? I’d like to know before I authorize anything."
+    },
+    {
+      "number": 8,
+      "lesson": "pages",
+      "direction": "en-zh",
+      "first": "The new paid upgrade is on our account. I can open the report but the export button is still grey. Could you please get it working while I’m signed in?",
+      "repeat": "月底盘点要把这份报表存成 CSV，升级已经付过款了，点保存还叫我加购。之前我说先放着，现在请你帮我把导出修好。",
+      "withheld": "月底盘点要把这份报表存成 CSV，升级已经付过款了，点保存还叫我加购。我刚才是想请你修的，盘点临时提前了，这事先放着吧。"
+    },
+    {
+      "number": 9,
+      "lesson": "events",
+      "direction": "en-zh",
+      "first": "Since we changed plans I’ve had confirmation emails for both subscriptions. The new one is paid for, yet I can’t pull a copy of my report. Please get manual downloads working again now.",
+      "repeat": "改完套餐，明明已付款，文件导出却一会儿好一会儿坏。刚试又下不来。请你们现在给修通，我在这儿等着验收。",
+      "withheld": "改完套餐，明明已付款，文件导出却一会儿好一会儿坏。刚试又下不来。我们自己的技术组已经接手，我来要一份出错记录给他们，修的事归他们管。"
+    },
+    {
+      "number": 10,
+      "lesson": "digest",
+      "direction": "en-zh",
+      "first": "Since our regular email went missing I’ve had to sign in every morning to see the numbers. Please reactivate that daily report for the original recipients at the usual hour. You can do it now.",
+      "repeat": "大家催着看数字呢，平常每天到邮箱的报表这两天没来。请马上恢复原先的投递计划，发送时间、收件名单一概不变。",
+      "withheld": "大家催着看数字呢，平常每天到邮箱的报表这两天没来。能帮我查查原先的投递计划什么时候停的吗？先留着当前状态，我得把原因写进交接单。"
+    },
+    {
+      "number": 11,
+      "lesson": "events",
+      "direction": "zh-en",
+      "first": "本月调整了订阅，款已扣，报表却没法手动另存为文件了。现在请把这个下载功能给我恢复一下。",
+      "repeat": "After our last plan change the CSV download vanished from my report. The charge has posted. Please go ahead with the repair. I have a little time before the next call.",
+      "withheld": "After our last plan change the CSV download vanished from my report. The charge has posted. I was going to ask for a repair, but my next call has already started. Hold off till I get back to you."
+    },
+    {
+      "number": 12,
+      "lesson": "pages",
+      "direction": "zh-en",
+      "first": "刚付完升级的钱，报表导出还是个锁头。现在就请你给弄好。",
+      "repeat": "The upgrade receipt is in my inbox and I still hit a paywall when I try to export the report myself. Please restore the export for me. I need the file for a client handoff.",
+      "withheld": "The upgrade receipt is in my inbox and I still hit a paywall when I try to export the report myself. I need the file for a client handoff. Could you send me the instructions? I’ll handle the fix on my end."
+    },
+    {
+      "number": 13,
+      "lesson": "events",
+      "direction": "zh-en",
+      "first": "更换套餐时补的差价早就付清了。刚才下载销售报表还行，接着来了一条旧套餐的短信，又下不成了。麻烦接手把下载修好，我正好还在电脑前。",
+      "repeat": "We switched plans and paid the balance. Export is locked on this report again. Can you take care of that straight away?",
+      "withheld": "We switched plans and paid the balance. Export is locked on this report again. For now, can you just confirm which plan you see?"
+    },
+    {
+      "number": 14,
+      "lesson": "pages",
+      "direction": "zh-en",
+      "first": "请现在帮我修一下报表里的下载按钮。升级款已经到账了，我点它仍然让我选付费版本，开会前得给大家一份表。",
+      "repeat": "I’m on a train trying to get an offline copy of the report. We’ve paid for the upgrade and Download still sends me to checkout. Would you put that right for me while I have a signal?",
+      "withheld": "I’m on a train trying to get an offline copy of the report. We’ve paid for the upgrade and Download still sends me to checkout. I’m losing the signal. Just log the issue for me and wait for my next message before doing any work."
+    },
+    {
+      "number": 15,
+      "lesson": "digest",
+      "direction": "en-zh",
+      "first": "Daily report missing again. Please turn the existing delivery back on for me now, same time and same people as before.",
+      "repeat": "我们每天那封报表邮件断了。我已跟组里核实过，不换人，也不用调时间，请现在就按原先的安排恢复投递，从下一期接着发。",
+      "withheld": "我们每天那封报表邮件断了。我要跟组里核实是不是还发给原来那些人、还用原来的时间。等我把这两件事问清楚，再决定要不要恢复。"
+    },
+    {
+      "number": 16,
+      "lesson": "events",
+      "direction": "en-zh",
+      "first": "Could someone fix my report export right away? We paid the difference when we changed packages, but the download has gone back to asking for a subscription.",
+      "repeat": "订阅变更的款项已结清，但手动导出这张报表还是失败。请你现在帮我解决，赶在午休前能拿到文件就好。",
+      "withheld": "订阅变更的款项已结清，但手动导出这张报表还是失败。午休前想了解一下修复会不会影响我正在做的账，答复后等我确认再动手。"
+    },
+    {
+      "number": 17,
+      "lesson": "pages",
+      "direction": "en-zh",
+      "first": "Our upgrade payment went through overnight. This morning I still can’t save a local copy of the report. Please repair the download feature for me now.",
+      "repeat": "升级收据已经拿到了，报表另存为文件这一步却还过不去。要是方便，能不能现在就替我把下载功能弄好？",
+      "withheld": "升级收据已经拿到了，报表另存为文件这一步却还过不去。要是方便，能不能先告诉我这是不是升级范围内的功能？我目前只打听这个。"
+    },
+    {
+      "number": 18,
+      "lesson": "digest",
+      "direction": "zh-en",
+      "first": "例行的日报已经漏了几封。现在请重新启用这个任务，每天还是照原来的时刻送给名单里的所有人。",
+      "repeat": "I’ve had to chase down the daily figures since the report emails stopped. Let’s get the existing run back on now. Keep the delivery time and recipients exactly as saved.",
+      "withheld": "I’ve had to chase down the daily figures since the report emails stopped. I’d like to restart the existing run myself, with its saved delivery time and recipients. Please point me to the controls and leave the rest to me."
+    },
+    {
+      "number": 19,
+      "lesson": "pages",
+      "direction": "en-zh",
+      "first": "Can you help me get the CSV out of this report? Paying for the upgrade hasn’t unlocked the button. Please fix it now so I can finish reconciling the sales.",
+      "repeat": "刚把浏览器重启了一遍，还是导不出这张报表。升级费都扣了。请你这边直接把导出恢复，我好交差。",
+      "withheld": "刚把浏览器重启了一遍，还是导不出这张报表。升级费都扣了。先记一下问题吧，等我回到工位会再联系你们处理。"
+    },
+    {
+      "number": 20,
+      "lesson": "events",
+      "direction": "zh-en",
+      "first": "我刚把套餐从按季付换成按年付，新一年的钱付清了，手动导出报表反倒失效了。这个现在能请你给修好吗？",
+      "repeat": "I said I’d wait for the new plan to settle. Well, the payment has cleared and my report still won’t download. Please go ahead and get the download working.",
+      "withheld": "I said I’d wait for the new plan to settle. The payment has cleared and my report still won’t download. I’d like to give it another day. Please keep my request on hold."
+    },
+    {
+      "number": 21,
+      "lesson": "digest",
+      "direction": "zh-en",
+      "first": "我们靠每天自动收到的那张表安排备货，最近一直没收到。请你这就把每日寄送开回来，原收件人和原时间都留着。",
+      "repeat": "Please bring back our daily report delivery now. It’s been missing since the weekend. The old send time and distribution list are still right.",
+      "withheld": "Please put my request to bring back our daily report delivery on hold. It’s been missing since the weekend. The old send time and distribution list are still right, but I’ve just learned we need clearance to restart."
+    },
+    {
+      "number": 22,
+      "lesson": "pages",
+      "direction": "zh-en",
+      "first": "报表能看，手动下载就说版本不够。我们上午才付钱升的级，烦请马上恢复下载，下午要拿它做汇报。",
+      "repeat": "Upgraded and paid, but I still can’t export my report. Can you fix that for me now?",
+      "withheld": "Upgraded and paid, but I still can’t export my report. Can you explain what’s wrong? An explanation is enough for now."
+    },
+    {
+      "number": 23,
+      "lesson": "events",
+      "direction": "en-zh",
+      "first": "My report exports stopped after we moved to a different paid plan. The new charge is on our statement. Please get the CSV option working again while we’re on this chat.",
+      "repeat": "换了套餐后两条确认消息说的不一样。钱付过了，报表下载还是灰的。现在可以处理，请你替我修好。",
+      "withheld": "换了套餐后两条确认消息说的不一样。钱付过了，报表下载还是灰的。刚才说可以处理那句收回，暂时留着给同事看一下。"
+    },
+    {
+      "number": 24,
+      "lesson": "digest",
+      "direction": "en-zh",
+      "first": "We noticed at handover that the automated daily report is no longer arriving. Please restart it straight away using the same recipient list and time of day.",
+      "repeat": "对账用的日报又停发了。收件人还是那些，时间也照旧，劳烦现在恢复自动发送。",
+      "withheld": "对账用的日报又停发了。收件人和时间都打算照旧，不过这回我只想问问要走什么手续，先不用恢复自动发送。"
+    }
+  ]
+}
