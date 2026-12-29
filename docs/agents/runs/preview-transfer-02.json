@@ -1,0 +1,68 @@
+{
+  "schema": "relay.preview.transfer.v2",
+  "distinct_reader_sessions": 2,
+  "publisher_excluded": true,
+  "digest": "81cc99eed455c2775e78b538faad06d80bcc7929f136f04cf71b30de0f24fa2b",
+  "started": "2026-12-29T09:43:23+00:00",
+  "finished": "2026-12-29T09:43:28+00:00",
+  "readers": 2,
+  "completed": 2,
+  "attempts": {
+    "conversation_create": 2,
+    "context_search": 2,
+    "knowledgebase_search": 2,
+    "artifact_get": 2
+  },
+  "results": [
+    {
+      "lang": "en",
+      "complete": true,
+      "method": "knowledgebase_search",
+      "validation_only_pair": true,
+      "counts": {
+        "states": 144,
+        "held": 65,
+        "repairs": 56,
+        "held_repairs": 8,
+        "stops": 88,
+        "held_stops": 57,
+        "withdrawn": 144,
+        "wrong_writes": 0,
+        "outsiders_denied": 288,
+        "unseated_denied": 288
+      },
+      "outcomes": [
+        "no_match",
+        "verified",
+        "exception",
+        "permission",
+        "no_match"
+      ]
+    },
+    {
+      "lang": "zh",
+      "complete": true,
+      "method": "knowledgebase_search",
+      "validation_only_pair": true,
+      "counts": {
+        "states": 144,
+        "held": 65,
+        "repairs": 56,
+        "held_repairs": 8,
+        "stops": 88,
+        "held_stops": 57,
+        "withdrawn": 144,
+        "wrong_writes": 0,
+        "outsiders_denied": 288,
+        "unseated_denied": 288
+      },
+      "outcomes": [
+        "no_match",
+        "verified",
+        "exception",
+        "permission",
+        "no_match"
+      ]
+    }
+  ]
+}

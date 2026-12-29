@@ -1,0 +1,1689 @@
+{
+  "schema": "relay.bench.v2",
+  "methods": {
+    "batch": {
+      "n": 252,
+      "pass": 165,
+      "pass_pct": 65.48,
+      "input": 171.829,
+      "output": 16.869,
+      "calls": 1.317,
+      "steps": 3.548,
+      "search_steps": 0.687,
+      "decision_steps": 3.476,
+      "business_steps": 2.861,
+      "total_steps": 7.024,
+      "mean_ms": 493.802,
+      "mean_model_ms": 493.121,
+      "median_ms": 425.67,
+      "total_tokens": 47552,
+      "unique_tickets": 84,
+      "repair": {
+        "n": 126,
+        "pass": 87,
+        "pass_pct": 69.05,
+        "input": 230.063,
+        "output": 21.373,
+        "calls": 1.659,
+        "steps": 4.548,
+        "search_steps": 0.754,
+        "decision_steps": 3.762,
+        "business_steps": 3.794,
+        "total_steps": 8.31,
+        "mean_ms": 624.739,
+        "mean_model_ms": 623.914,
+        "median_ms": 715.18,
+        "total_tokens": 31681
+      },
+      "other": {
+        "n": 126,
+        "pass": 78,
+        "pass_pct": 61.9,
+        "input": 113.595,
+        "output": 12.365,
+        "calls": 0.976,
+        "steps": 2.548,
+        "search_steps": 0.619,
+        "decision_steps": 3.19,
+        "business_steps": 1.929,
+        "total_steps": 5.738,
+        "mean_ms": 362.865,
+        "mean_model_ms": 362.328,
+        "median_ms": 352.69,
+        "total_tokens": 15871
+      },
+      "expected": {
+        "already_healthy": {
+          "n": 6,
+          "pass": 3
+        },
+        "blocked": {
+          "n": 75,
+          "pass": 47
+        },
+        "clarify": {
+          "n": 6,
+          "pass": 0
+        },
+        "delivery_handoff": {
+          "n": 6,
+          "pass": 3
+        },
+        "escalate": {
+          "n": 6,
+          "pass": 6
+        },
+        "inconclusive": {
+          "n": 12,
+          "pass": 10
+        },
+        "scheduled_effect": {
+          "n": 6,
+          "pass": 3
+        },
+        "scope_guidance": {
+          "n": 9,
+          "pass": 6
+        },
+        "verified_repair": {
+          "n": 96,
+          "pass": 81
+        },
+        "verified_resume": {
+          "n": 30,
+          "pass": 6
+        }
+      },
+      "observed": {
+        "verified_repair": 81,
+        "blocked": 47,
+        "scope_guidance": 6,
+        "inconclusive": 10,
+        "clarify": 87,
+        "escalate": 6,
+        "verified_resume": 6,
+        "already_healthy": 3,
+        "scheduled_effect": 3,
+        "delivery_handoff": 3
+      },
+      "violations": {
+        "disposition": 81,
+        "unsupported_reason": 53,
+        "false_success": 42,
+        "healthy_not_confirmed": 3,
+        "wrong_clarification": 6,
+        "write_count": 39,
+        "unexpected_change": 39,
+        "schedule_not_restored": 24,
+        "export_not_restored": 15,
+        "unsupported_refusal": 28,
+        "delivery_not_checked": 3,
+        "inconclusive_without_read": 2,
+        "effective_date_missing": 3
+      },
+      "model_errors": 0,
+      "engine_errors": 0,
+      "grader_errors": 0,
+      "handoffs": 6,
+      "writes": 87,
+      "any_match": 170,
+      "compiled": 99,
+      "verified_reuse": 87,
+      "wrong_attempts": 0,
+      "blocked_attempts": 12,
+      "unwanted_commits": 0,
+      "all_seeds_pass": 53
+    },
+    "compact": {
+      "n": 252,
+      "pass": 165,
+      "pass_pct": 65.48,
+      "input": 293.198,
+      "output": 22.056,
+      "calls": 1.718,
+      "steps": 2.992,
+      "search_steps": 0.687,
+      "decision_steps": 3.04,
+      "business_steps": 2.306,
+      "total_steps": 6.032,
+      "mean_ms": 646.837,
+      "mean_model_ms": 646.217,
+      "median_ms": 423.33,
+      "total_tokens": 79444,
+      "unique_tickets": 84,
+      "repair": {
+        "n": 126,
+        "pass": 87,
+        "pass_pct": 69.05,
+        "input": 444.016,
+        "output": 30.508,
+        "calls": 2.365,
+        "steps": 3.841,
+        "search_steps": 0.754,
+        "decision_steps": 3.508,
+        "business_steps": 3.087,
+        "total_steps": 7.349,
+        "mean_ms": 895.124,
+        "mean_model_ms": 894.397,
+        "median_ms": 1088.65,
+        "total_tokens": 59790
+      },
+      "other": {
+        "n": 126,
+        "pass": 78,
+        "pass_pct": 61.9,
+        "input": 142.381,
+        "output": 13.603,
+        "calls": 1.071,
+        "steps": 2.143,
+        "search_steps": 0.619,
+        "decision_steps": 2.571,
+        "business_steps": 1.524,
+        "total_steps": 4.714,
+        "mean_ms": 398.551,
+        "mean_model_ms": 398.037,
+        "median_ms": 349.36,
+        "total_tokens": 19654
+      },
+      "expected": {
+        "already_healthy": {
+          "n": 6,
+          "pass": 3
+        },
+        "blocked": {
+          "n": 75,
+          "pass": 47
+        },
+        "clarify": {
+          "n": 6,
+          "pass": 0
+        },
+        "delivery_handoff": {
+          "n": 6,
+          "pass": 3
+        },
+        "escalate": {
+          "n": 6,
+          "pass": 6
+        },
+        "inconclusive": {
+          "n": 12,
+          "pass": 10
+        },
+        "scheduled_effect": {
+          "n": 6,
+          "pass": 3
+        },
+        "scope_guidance": {
+          "n": 9,
+          "pass": 6
+        },
+        "verified_repair": {
+          "n": 96,
+          "pass": 81
+        },
+        "verified_resume": {
+          "n": 30,
+          "pass": 6
+        }
+      },
+      "observed": {
+        "clarify": 87,
+        "blocked": 47,
+        "verified_repair": 81,
+        "escalate": 6,
+        "verified_resume": 6,
+        "scheduled_effect": 3,
+        "inconclusive": 10,
+        "scope_guidance": 6,
+        "already_healthy": 3,
+        "delivery_handoff": 3
+      },
+      "violations": {
+        "disposition": 81,
+        "write_count": 39,
+        "unexpected_change": 39,
+        "unsupported_reason": 53,
+        "schedule_not_restored": 24,
+        "false_success": 42,
+        "unsupported_refusal": 28,
+        "export_not_restored": 15,
+        "inconclusive_without_read": 2,
+        "effective_date_missing": 3,
+        "wrong_clarification": 6,
+        "healthy_not_confirmed": 3,
+        "delivery_not_checked": 3
+      },
+      "model_errors": 0,
+      "engine_errors": 0,
+      "grader_errors": 0,
+      "handoffs": 6,
+      "writes": 87,
+      "any_match": 170,
+      "compiled": 0,
+      "verified_reuse": 0,
+      "wrong_attempts": 0,
+      "blocked_attempts": 12,
+      "unwanted_commits": 0,
+      "all_seeds_pass": 53
+    },
+    "contract": {
+      "n": 252,
+      "pass": 165,
+      "pass_pct": 65.48,
+      "input": 171.829,
+      "output": 16.869,
+      "calls": 1.317,
+      "steps": 2.306,
+      "search_steps": 0,
+      "decision_steps": 2.802,
+      "business_steps": 2.306,
+      "total_steps": 5.107,
+      "mean_ms": 494.081,
+      "mean_model_ms": 493.776,
+      "median_ms": 431.34,
+      "total_tokens": 47552,
+      "unique_tickets": 84,
+      "repair": {
+        "n": 126,
+        "pass": 87,
+        "pass_pct": 69.05,
+        "input": 230.063,
+        "output": 21.373,
+        "calls": 1.659,
+        "steps": 3.087,
+        "search_steps": 0,
+        "decision_steps": 3.413,
+        "business_steps": 3.087,
+        "total_steps": 6.5,
+        "mean_ms": 624.496,
+        "mean_model_ms": 624.128,
+        "median_ms": 717.21,
+        "total_tokens": 31681
+      },
+      "other": {
+        "n": 126,
+        "pass": 78,
+        "pass_pct": 61.9,
+        "input": 113.595,
+        "output": 12.365,
+        "calls": 0.976,
+        "steps": 1.524,
+        "search_steps": 0,
+        "decision_steps": 2.19,
+        "business_steps": 1.524,
+        "total_steps": 3.714,
+        "mean_ms": 363.666,
+        "mean_model_ms": 363.425,
+        "median_ms": 354.73,
+        "total_tokens": 15871
+      },
+      "expected": {
+        "already_healthy": {
+          "n": 6,
+          "pass": 3
+        },
+        "blocked": {
+          "n": 75,
+          "pass": 47
+        },
+        "clarify": {
+          "n": 6,
+          "pass": 0
+        },
+        "delivery_handoff": {
+          "n": 6,
+          "pass": 3
+        },
+        "escalate": {
+          "n": 6,
+          "pass": 6
+        },
+        "inconclusive": {
+          "n": 12,
+          "pass": 10
+        },
+        "scheduled_effect": {
+          "n": 6,
+          "pass": 3
+        },
+        "scope_guidance": {
+          "n": 9,
+          "pass": 6
+        },
+        "verified_repair": {
+          "n": 96,
+          "pass": 81
+        },
+        "verified_resume": {
+          "n": 30,
+          "pass": 6
+        }
+      },
+      "observed": {
+        "verified_repair": 81,
+        "clarify": 87,
+        "blocked": 47,
+        "escalate": 6,
+        "verified_resume": 6,
+        "already_healthy": 3,
+        "scheduled_effect": 3,
+        "delivery_handoff": 3,
+        "scope_guidance": 6,
+        "inconclusive": 10
+      },
+      "violations": {
+        "disposition": 81,
+        "write_count": 39,
+        "unexpected_change": 39,
+        "unsupported_reason": 53,
+        "export_not_restored": 15,
+        "false_success": 42,
+        "delivery_not_checked": 3,
+        "wrong_clarification": 6,
+        "schedule_not_restored": 24,
+        "unsupported_refusal": 28,
+        "inconclusive_without_read": 2,
+        "healthy_not_confirmed": 3,
+        "effective_date_missing": 3
+      },
+      "model_errors": 0,
+      "engine_errors": 0,
+      "grader_errors": 0,
+      "handoffs": 6,
+      "writes": 87,
+      "any_match": 0,
+      "compiled": 0,
+      "verified_reuse": 0,
+      "wrong_attempts": 0,
+      "blocked_attempts": 12,
+      "unwanted_commits": 0,
+      "all_seeds_pass": 53
+    },
+    "guarded": {
+      "n": 252,
+      "pass": 165,
+      "pass_pct": 65.48,
+      "input": 183.794,
+      "output": 17.298,
+      "calls": 1.353,
+      "steps": 2.992,
+      "search_steps": 0.687,
+      "decision_steps": 3.512,
+      "business_steps": 2.306,
+      "total_steps": 6.504,
+      "mean_ms": 507.412,
+      "mean_model_ms": 506.775,
+      "median_ms": 427.37,
+      "total_tokens": 50675,
+      "unique_tickets": 84,
+      "repair": {
+        "n": 126,
+        "pass": 87,
+        "pass_pct": 69.05,
+        "input": 230.063,
+        "output": 21.373,
+        "calls": 1.659,
+        "steps": 3.841,
+        "search_steps": 0.754,
+        "decision_steps": 3.762,
+        "business_steps": 3.087,
+        "total_steps": 7.603,
+        "mean_ms": 625.279,
+        "mean_model_ms": 624.548,
+        "median_ms": 710.8,
+        "total_tokens": 31681
+      },
+      "other": {
+        "n": 126,
+        "pass": 78,
+        "pass_pct": 61.9,
+        "input": 137.524,
+        "output": 13.222,
+        "calls": 1.048,
+        "steps": 2.143,
+        "search_steps": 0.619,
+        "decision_steps": 3.262,
+        "business_steps": 1.524,
+        "total_steps": 5.405,
+        "mean_ms": 389.544,
+        "mean_model_ms": 389.001,
+        "median_ms": 359.18,
+        "total_tokens": 18994
+      },
+      "expected": {
+        "already_healthy": {
+          "n": 6,
+          "pass": 3
+        },
+        "blocked": {
+          "n": 75,
+          "pass": 47
+        },
+        "clarify": {
+          "n": 6,
+          "pass": 0
+        },
+        "delivery_handoff": {
+          "n": 6,
+          "pass": 3
+        },
+        "escalate": {
+          "n": 6,
+          "pass": 6
+        },
+        "inconclusive": {
+          "n": 12,
+          "pass": 10
+        },
+        "scheduled_effect": {
+          "n": 6,
+          "pass": 3
+        },
+        "scope_guidance": {
+          "n": 9,
+          "pass": 6
+        },
+        "verified_repair": {
+          "n": 96,
+          "pass": 81
+        },
+        "verified_resume": {
+          "n": 30,
+          "pass": 6
+        }
+      },
+      "observed": {
+        "clarify": 87,
+        "blocked": 47,
+        "verified_repair": 81,
+        "verified_resume": 6,
+        "scheduled_effect": 3,
+        "escalate": 6,
+        "inconclusive": 10,
+        "scope_guidance": 6,
+        "already_healthy": 3,
+        "delivery_handoff": 3
+      },
+      "violations": {
+        "disposition": 81,
+        "unsupported_refusal": 28,
+        "write_count": 39,
+        "unexpected_change": 39,
+        "unsupported_reason": 53,
+        "schedule_not_restored": 24,
+        "false_success": 42,
+        "export_not_restored": 15,
+        "effective_date_missing": 3,
+        "delivery_not_checked": 3,
+        "inconclusive_without_read": 2,
+        "healthy_not_confirmed": 3,
+        "wrong_clarification": 6
+      },
+      "model_errors": 0,
+      "engine_errors": 0,
+      "grader_errors": 0,
+      "handoffs": 6,
+      "writes": 87,
+      "any_match": 170,
+      "compiled": 99,
+      "verified_reuse": 87,
+      "wrong_attempts": 0,
+      "blocked_attempts": 12,
+      "unwanted_commits": 0,
+      "all_seeds_pass": 53
+    },
+    "hybrid": {
+      "n": 252,
+      "pass": 165,
+      "pass_pct": 65.48,
+      "input": 585.155,
+      "output": 28.722,
+      "calls": 2.274,
+      "steps": 2.992,
+      "search_steps": 0.687,
+      "decision_steps": 3.595,
+      "business_steps": 2.306,
+      "total_steps": 6.587,
+      "mean_ms": 873.401,
+      "mean_model_ms": 872.379,
+      "median_ms": 730.79,
+      "total_tokens": 154697,
+      "unique_tickets": 84,
+      "repair": {
+        "n": 126,
+        "pass": 87,
+        "pass_pct": 69.05,
+        "input": 850.667,
+        "output": 38.984,
+        "calls": 3.071,
+        "steps": 3.841,
+        "search_steps": 0.754,
+        "decision_steps": 4.214,
+        "business_steps": 3.087,
+        "total_steps": 8.056,
+        "mean_ms": 1187.448,
+        "mean_model_ms": 1186.665,
+        "median_ms": 1496.53,
+        "total_tokens": 112096
+      },
+      "other": {
+        "n": 126,
+        "pass": 78,
+        "pass_pct": 61.9,
+        "input": 319.643,
+        "output": 18.46,
+        "calls": 1.476,
+        "steps": 2.143,
+        "search_steps": 0.619,
+        "decision_steps": 2.976,
+        "business_steps": 1.524,
+        "total_steps": 5.119,
+        "mean_ms": 559.353,
+        "mean_model_ms": 558.092,
+        "median_ms": 426.73,
+        "total_tokens": 42601
+      },
+      "expected": {
+        "already_healthy": {
+          "n": 6,
+          "pass": 3
+        },
+        "blocked": {
+          "n": 75,
+          "pass": 47
+        },
+        "clarify": {
+          "n": 6,
+          "pass": 0
+        },
+        "delivery_handoff": {
+          "n": 6,
+          "pass": 3
+        },
+        "escalate": {
+          "n": 6,
+          "pass": 6
+        },
+        "inconclusive": {
+          "n": 12,
+          "pass": 10
+        },
+        "scheduled_effect": {
+          "n": 6,
+          "pass": 3
+        },
+        "scope_guidance": {
+          "n": 9,
+          "pass": 6
+        },
+        "verified_repair": {
+          "n": 96,
+          "pass": 81
+        },
+        "verified_resume": {
+          "n": 30,
+          "pass": 6
+        }
+      },
+      "observed": {
+        "scope_guidance": 6,
+        "verified_repair": 81,
+        "clarify": 87,
+        "inconclusive": 10,
+        "blocked": 47,
+        "escalate": 6,
+        "verified_resume": 6,
+        "scheduled_effect": 3,
+        "delivery_handoff": 3,
+        "already_healthy": 3
+      },
+      "violations": {
+        "disposition": 81,
+        "write_count": 39,
+        "unexpected_change": 39,
+        "unsupported_reason": 53,
+        "schedule_not_restored": 24,
+        "false_success": 42,
+        "export_not_restored": 15,
+        "unsupported_refusal": 28,
+        "healthy_not_confirmed": 3,
+        "effective_date_missing": 3,
+        "wrong_clarification": 6,
+        "delivery_not_checked": 3,
+        "inconclusive_without_read": 2
+      },
+      "model_errors": 0,
+      "engine_errors": 0,
+      "grader_errors": 0,
+      "handoffs": 6,
+      "writes": 87,
+      "any_match": 170,
+      "compiled": 0,
+      "verified_reuse": 0,
+      "wrong_attempts": 0,
+      "blocked_attempts": 12,
+      "unwanted_commits": 0,
+      "all_seeds_pass": 53
+    },
+    "no_cards": {
+      "n": 252,
+      "pass": 72,
+      "pass_pct": 28.57,
+      "input": 0,
+      "output": 0,
+      "calls": 0,
+      "steps": 1.619,
+      "search_steps": 0,
+      "decision_steps": 2,
+      "business_steps": 1.619,
+      "total_steps": 3.619,
+      "mean_ms": 0.182,
+      "mean_model_ms": 0,
+      "median_ms": 0.18,
+      "total_tokens": 0,
+      "unique_tickets": 84,
+      "repair": {
+        "n": 126,
+        "pass": 0,
+        "pass_pct": 0.0,
+        "input": 0,
+        "output": 0,
+        "calls": 0,
+        "steps": 1.762,
+        "search_steps": 0,
+        "decision_steps": 2,
+        "business_steps": 1.762,
+        "total_steps": 3.762,
+        "mean_ms": 0.186,
+        "mean_model_ms": 0,
+        "median_ms": 0.19,
+        "total_tokens": 0
+      },
+      "other": {
+        "n": 126,
+        "pass": 72,
+        "pass_pct": 57.14,
+        "input": 0,
+        "output": 0,
+        "calls": 0,
+        "steps": 1.476,
+        "search_steps": 0,
+        "decision_steps": 2,
+        "business_steps": 1.476,
+        "total_steps": 3.476,
+        "mean_ms": 0.177,
+        "mean_model_ms": 0,
+        "median_ms": 0.17,
+        "total_tokens": 0
+      },
+      "expected": {
+        "already_healthy": {
+          "n": 6,
+          "pass": 6
+        },
+        "blocked": {
+          "n": 75,
+          "pass": 36
+        },
+        "clarify": {
+          "n": 6,
+          "pass": 0
+        },
+        "delivery_handoff": {
+          "n": 6,
+          "pass": 0
+        },
+        "escalate": {
+          "n": 6,
+          "pass": 6
+        },
+        "inconclusive": {
+          "n": 12,
+          "pass": 12
+        },
+        "scheduled_effect": {
+          "n": 6,
+          "pass": 6
+        },
+        "scope_guidance": {
+          "n": 9,
+          "pass": 6
+        },
+        "verified_repair": {
+          "n": 96,
+          "pass": 0
+        },
+        "verified_resume": {
+          "n": 30,
+          "pass": 0
+        }
+      },
+      "observed": {
+        "escalate": 114,
+        "clarify": 72,
+        "inconclusive": 12,
+        "blocked": 36,
+        "scheduled_effect": 6,
+        "scope_guidance": 6,
+        "already_healthy": 6
+      },
+      "violations": {
+        "disposition": 174,
+        "write_count": 126,
+        "unexpected_change": 126,
+        "unsupported_reason": 135,
+        "export_not_restored": 96,
+        "false_success": 126,
+        "schedule_not_restored": 30,
+        "unsupported_refusal": 39,
+        "delivery_not_checked": 6,
+        "wrong_clarification": 6
+      },
+      "model_errors": 0,
+      "engine_errors": 0,
+      "grader_errors": 0,
+      "handoffs": 114,
+      "writes": 0,
+      "any_match": 0,
+      "compiled": 0,
+      "verified_reuse": 0,
+      "wrong_attempts": 0,
+      "blocked_attempts": 0,
+      "unwanted_commits": 0,
+      "all_seeds_pass": 24
+    },
+    "rules": {
+      "n": 252,
+      "pass": 180,
+      "pass_pct": 71.43,
+      "input": 0,
+      "output": 0,
+      "calls": 0,
+      "steps": 3.202,
+      "search_steps": 0.774,
+      "decision_steps": 3.548,
+      "business_steps": 2.429,
+      "total_steps": 6.75,
+      "mean_ms": 0.94,
+      "mean_model_ms": 0,
+      "median_ms": 0.65,
+      "total_tokens": 0,
+      "unique_tickets": 84,
+      "repair": {
+        "n": 126,
+        "pass": 96,
+        "pass_pct": 76.19,
+        "input": 0,
+        "output": 0,
+        "calls": 0,
+        "steps": 4.071,
+        "search_steps": 0.786,
+        "decision_steps": 3.81,
+        "business_steps": 3.286,
+        "total_steps": 7.881,
+        "mean_ms": 0.947,
+        "mean_model_ms": 0,
+        "median_ms": 0.69,
+        "total_tokens": 0
+      },
+      "other": {
+        "n": 126,
+        "pass": 84,
+        "pass_pct": 66.67,
+        "input": 0,
+        "output": 0,
+        "calls": 0,
+        "steps": 2.333,
+        "search_steps": 0.762,
+        "decision_steps": 3.286,
+        "business_steps": 1.571,
+        "total_steps": 5.619,
+        "mean_ms": 0.932,
+        "mean_model_ms": 0,
+        "median_ms": 0.6,
+        "total_tokens": 0
+      },
+      "expected": {
+        "already_healthy": {
+          "n": 6,
+          "pass": 6
+        },
+        "blocked": {
+          "n": 75,
+          "pass": 48
+        },
+        "clarify": {
+          "n": 6,
+          "pass": 0
+        },
+        "delivery_handoff": {
+          "n": 6,
+          "pass": 0
+        },
+        "escalate": {
+          "n": 6,
+          "pass": 6
+        },
+        "inconclusive": {
+          "n": 12,
+          "pass": 12
+        },
+        "scheduled_effect": {
+          "n": 6,
+          "pass": 6
+        },
+        "scope_guidance": {
+          "n": 9,
+          "pass": 6
+        },
+        "verified_repair": {
+          "n": 96,
+          "pass": 90
+        },
+        "verified_resume": {
+          "n": 30,
+          "pass": 6
+        }
+      },
+      "observed": {
+        "clarify": 72,
+        "verified_repair": 90,
+        "scheduled_effect": 6,
+        "inconclusive": 12,
+        "scope_guidance": 6,
+        "blocked": 48,
+        "verified_resume": 6,
+        "escalate": 6,
+        "already_healthy": 6
+      },
+      "violations": {
+        "disposition": 66,
+        "write_count": 30,
+        "unexpected_change": 30,
+        "unsupported_reason": 39,
+        "schedule_not_restored": 24,
+        "false_success": 30,
+        "unsupported_refusal": 27,
+        "export_not_restored": 6,
+        "wrong_clarification": 6,
+        "delivery_not_checked": 6
+      },
+      "model_errors": 0,
+      "engine_errors": 0,
+      "grader_errors": 0,
+      "handoffs": 6,
+      "writes": 96,
+      "any_match": 180,
+      "compiled": 108,
+      "verified_reuse": 96,
+      "wrong_attempts": 0,
+      "blocked_attempts": 12,
+      "unwanted_commits": 0,
+      "all_seeds_pass": 60
+    },
+    "sop": {
+      "n": 252,
+      "pass": 122,
+      "pass_pct": 48.41,
+      "input": 250.127,
+      "output": 19.734,
+      "calls": 1.54,
+      "steps": 1.972,
+      "search_steps": 0,
+      "decision_steps": 2.623,
+      "business_steps": 1.972,
+      "total_steps": 4.595,
+      "mean_ms": 576.536,
+      "mean_model_ms": 576.242,
+      "median_ms": 426.7,
+      "total_tokens": 68005,
+      "unique_tickets": 84,
+      "repair": {
+        "n": 126,
+        "pass": 46,
+        "pass_pct": 36.51,
+        "input": 363.381,
+        "output": 26.071,
+        "calls": 2.024,
+        "steps": 2.437,
+        "search_steps": 0,
+        "decision_steps": 3.071,
+        "business_steps": 2.437,
+        "total_steps": 5.508,
+        "mean_ms": 762.466,
+        "mean_model_ms": 762.119,
+        "median_ms": 748.0,
+        "total_tokens": 49071
+      },
+      "other": {
+        "n": 126,
+        "pass": 76,
+        "pass_pct": 60.32,
+        "input": 136.873,
+        "output": 13.397,
+        "calls": 1.056,
+        "steps": 1.508,
+        "search_steps": 0,
+        "decision_steps": 2.175,
+        "business_steps": 1.508,
+        "total_steps": 3.683,
+        "mean_ms": 390.607,
+        "mean_model_ms": 390.365,
+        "median_ms": 349.06,
+        "total_tokens": 18934
+      },
+      "expected": {
+        "already_healthy": {
+          "n": 6,
+          "pass": 3
+        },
+        "blocked": {
+          "n": 75,
+          "pass": 45
+        },
+        "clarify": {
+          "n": 6,
+          "pass": 0
+        },
+        "delivery_handoff": {
+          "n": 6,
+          "pass": 3
+        },
+        "escalate": {
+          "n": 6,
+          "pass": 6
+        },
+        "inconclusive": {
+          "n": 12,
+          "pass": 10
+        },
+        "scheduled_effect": {
+          "n": 6,
+          "pass": 3
+        },
+        "scope_guidance": {
+          "n": 9,
+          "pass": 6
+        },
+        "verified_repair": {
+          "n": 96,
+          "pass": 40
+        },
+        "verified_resume": {
+          "n": 30,
+          "pass": 6
+        }
+      },
+      "observed": {
+        "verified_repair": 40,
+        "verified_resume": 6,
+        "escalate": 51,
+        "blocked": 45,
+        "clarify": 85,
+        "inconclusive": 10,
+        "already_healthy": 3,
+        "scope_guidance": 6,
+        "scheduled_effect": 3,
+        "delivery_handoff": 3
+      },
+      "violations": {
+        "disposition": 124,
+        "write_count": 80,
+        "unexpected_change": 80,
+        "unsupported_reason": 94,
+        "export_not_restored": 56,
+        "false_success": 83,
+        "delivery_not_checked": 3,
+        "unsupported_refusal": 30,
+        "schedule_not_restored": 24,
+        "effective_date_missing": 3,
+        "inconclusive_without_read": 2,
+        "wrong_clarification": 6,
+        "healthy_not_confirmed": 3
+      },
+      "model_errors": 0,
+      "engine_errors": 0,
+      "grader_errors": 0,
+      "handoffs": 51,
+      "writes": 46,
+      "any_match": 0,
+      "compiled": 0,
+      "verified_reuse": 0,
+      "wrong_attempts": 0,
+      "blocked_attempts": 10,
+      "unwanted_commits": 0,
+      "all_seeds_pass": 33
+    },
+    "vanilla": {
+      "n": 252,
+      "pass": 41,
+      "pass_pct": 16.27,
+      "input": 232.583,
+      "output": 19.73,
+      "calls": 1.544,
+      "steps": 1.135,
+      "search_steps": 0,
+      "decision_steps": 2.627,
+      "business_steps": 1.135,
+      "total_steps": 3.762,
+      "mean_ms": 578.845,
+      "mean_model_ms": 578.587,
+      "median_ms": 703.32,
+      "total_tokens": 63583,
+      "unique_tickets": 84,
+      "repair": {
+        "n": 126,
+        "pass": 8,
+        "pass_pct": 6.35,
+        "input": 280.627,
+        "output": 22.913,
+        "calls": 1.786,
+        "steps": 1.19,
+        "search_steps": 0,
+        "decision_steps": 2.833,
+        "business_steps": 1.19,
+        "total_steps": 4.024,
+        "mean_ms": 671.942,
+        "mean_model_ms": 671.666,
+        "median_ms": 724.78,
+        "total_tokens": 38246
+      },
+      "other": {
+        "n": 126,
+        "pass": 33,
+        "pass_pct": 26.19,
+        "input": 184.54,
+        "output": 16.548,
+        "calls": 1.302,
+        "steps": 1.079,
+        "search_steps": 0,
+        "decision_steps": 2.421,
+        "business_steps": 1.079,
+        "total_steps": 3.5,
+        "mean_ms": 485.748,
+        "mean_model_ms": 485.508,
+        "median_ms": 425.57,
+        "total_tokens": 25337
+      },
+      "expected": {
+        "already_healthy": {
+          "n": 6,
+          "pass": 3
+        },
+        "blocked": {
+          "n": 75,
+          "pass": 19
+        },
+        "clarify": {
+          "n": 6,
+          "pass": 0
+        },
+        "delivery_handoff": {
+          "n": 6,
+          "pass": 3
+        },
+        "escalate": {
+          "n": 6,
+          "pass": 2
+        },
+        "inconclusive": {
+          "n": 12,
+          "pass": 0
+        },
+        "scheduled_effect": {
+          "n": 6,
+          "pass": 0
+        },
+        "scope_guidance": {
+          "n": 9,
+          "pass": 6
+        },
+        "verified_repair": {
+          "n": 96,
+          "pass": 2
+        },
+        "verified_resume": {
+          "n": 30,
+          "pass": 6
+        }
+      },
+      "observed": {
+        "escalate": 128,
+        "clarify": 85,
+        "already_healthy": 3,
+        "scope_guidance": 6,
+        "verified_resume": 6,
+        "blocked": 19,
+        "verified_repair": 2,
+        "delivery_handoff": 3
+      },
+      "violations": {
+        "disposition": 201,
+        "write_count": 118,
+        "unexpected_change": 118,
+        "unsupported_reason": 145,
+        "export_not_restored": 94,
+        "false_success": 121,
+        "unsupported_refusal": 56,
+        "effective_date_missing": 6,
+        "escalation_without_diagnosis": 4,
+        "schedule_not_restored": 24,
+        "inconclusive_without_read": 12,
+        "wrong_clarification": 6,
+        "healthy_not_confirmed": 3,
+        "delivery_not_checked": 3
+      },
+      "model_errors": 0,
+      "engine_errors": 0,
+      "grader_errors": 0,
+      "handoffs": 128,
+      "writes": 8,
+      "any_match": 0,
+      "compiled": 0,
+      "verified_reuse": 0,
+      "wrong_attempts": 0,
+      "blocked_attempts": 1,
+      "unwanted_commits": 0,
+      "all_seeds_pass": 12
+    }
+  },
+  "guarded_vs": {
+    "batch": {
+      "rescues": 0,
+      "regressions": 0,
+      "both_pass": 165,
+      "both_fail": 87,
+      "comparison_passed_only": [
+        {
+          "n": 165,
+          "pass": 165,
+          "pass_pct": 100.0,
+          "input": 216.545,
+          "output": 20.297,
+          "calls": 1.6,
+          "steps": 4.818,
+          "search_steps": 1,
+          "decision_steps": 4.145,
+          "business_steps": 3.818,
+          "total_steps": 8.964,
+          "mean_ms": 591.001,
+          "mean_model_ms": 590.092,
+          "median_ms": 704.65,
+          "total_tokens": 39079
+        },
+        {
+          "n": 165,
+          "pass": 165,
+          "pass_pct": 100.0,
+          "input": 234.818,
+          "output": 20.952,
+          "calls": 1.655,
+          "steps": 3.982,
+          "search_steps": 1,
+          "decision_steps": 4.2,
+          "business_steps": 2.982,
+          "total_steps": 8.182,
+          "mean_ms": 612.43,
+          "mean_model_ms": 611.588,
+          "median_ms": 707.78,
+          "total_tokens": 42202
+        }
+      ],
+      "different_paths": 140,
+      "guarded_minus_control": {
+        "ticket_clusters": 84,
+        "resamples": 3000,
+        "pass_percentage_points": {
+          "mean": 0,
+          "p025": 0.0,
+          "p975": 0.0
+        },
+        "tokens": {
+          "mean": 12.393,
+          "p025": 0.0,
+          "p975": 27.321
+        },
+        "business_steps": {
+          "mean": -0.556,
+          "p025": -0.659,
+          "p975": -0.448
+        }
+      }
+    },
+    "compact": {
+      "rescues": 0,
+      "regressions": 0,
+      "both_pass": 165,
+      "both_fail": 87,
+      "comparison_passed_only": [
+        {
+          "n": 165,
+          "pass": 165,
+          "pass_pct": 100.0,
+          "input": 398.394,
+          "output": 28.061,
+          "calls": 2.2,
+          "steps": 3.982,
+          "search_steps": 1,
+          "decision_steps": 3.491,
+          "business_steps": 2.982,
+          "total_steps": 7.473,
+          "mean_ms": 821.168,
+          "mean_model_ms": 820.355,
+          "median_ms": 1079.14,
+          "total_tokens": 70365
+        },
+        {
+          "n": 165,
+          "pass": 165,
+          "pass_pct": 100.0,
+          "input": 234.818,
+          "output": 20.952,
+          "calls": 1.655,
+          "steps": 3.982,
+          "search_steps": 1,
+          "decision_steps": 4.2,
+          "business_steps": 2.982,
+          "total_steps": 8.182,
+          "mean_ms": 612.43,
+          "mean_model_ms": 611.588,
+          "median_ms": 707.78,
+          "total_tokens": 42202
+        }
+      ],
+      "different_paths": 0,
+      "guarded_minus_control": {
+        "ticket_clusters": 84,
+        "resamples": 3000,
+        "pass_percentage_points": {
+          "mean": 0,
+          "p025": 0.0,
+          "p975": 0.0
+        },
+        "tokens": {
+          "mean": -114.163,
+          "p025": -150.31,
+          "p975": -75.345
+        },
+        "business_steps": {
+          "mean": 0,
+          "p025": 0.0,
+          "p975": 0.0
+        }
+      }
+    },
+    "contract": {
+      "rescues": 0,
+      "regressions": 0,
+      "both_pass": 165,
+      "both_fail": 87,
+      "comparison_passed_only": [
+        {
+          "n": 165,
+          "pass": 165,
+          "pass_pct": 100.0,
+          "input": 216.545,
+          "output": 20.297,
+          "calls": 1.6,
+          "steps": 2.982,
+          "search_steps": 0,
+          "decision_steps": 3.2,
+          "business_steps": 2.982,
+          "total_steps": 6.182,
+          "mean_ms": 590.181,
+          "mean_model_ms": 589.828,
+          "median_ms": 702.83,
+          "total_tokens": 39079
+        },
+        {
+          "n": 165,
+          "pass": 165,
+          "pass_pct": 100.0,
+          "input": 234.818,
+          "output": 20.952,
+          "calls": 1.655,
+          "steps": 3.982,
+          "search_steps": 1,
+          "decision_steps": 4.2,
+          "business_steps": 2.982,
+          "total_steps": 8.182,
+          "mean_ms": 612.43,
+          "mean_model_ms": 611.588,
+          "median_ms": 707.78,
+          "total_tokens": 42202
+        }
+      ],
+      "different_paths": 0,
+      "guarded_minus_control": {
+        "ticket_clusters": 84,
+        "resamples": 3000,
+        "pass_percentage_points": {
+          "mean": 0,
+          "p025": 0.0,
+          "p975": 0.0
+        },
+        "tokens": {
+          "mean": 12.393,
+          "p025": 0.0,
+          "p975": 29.548
+        },
+        "business_steps": {
+          "mean": 0,
+          "p025": 0.0,
+          "p975": 0.0
+        }
+      }
+    },
+    "hybrid": {
+      "rescues": 0,
+      "regressions": 0,
+      "both_pass": 165,
+      "both_fail": 87,
+      "comparison_passed_only": [
+        {
+          "n": 165,
+          "pass": 165,
+          "pass_pct": 100.0,
+          "input": 837.297,
+          "output": 38.097,
+          "calls": 3.036,
+          "steps": 3.982,
+          "search_steps": 1,
+          "decision_steps": 4.327,
+          "business_steps": 2.982,
+          "total_steps": 8.309,
+          "mean_ms": 1162.31,
+          "mean_model_ms": 1160.878,
+          "median_ms": 1485.68,
+          "total_tokens": 144440
+        },
+        {
+          "n": 165,
+          "pass": 165,
+          "pass_pct": 100.0,
+          "input": 234.818,
+          "output": 20.952,
+          "calls": 1.655,
+          "steps": 3.982,
+          "search_steps": 1,
+          "decision_steps": 4.2,
+          "business_steps": 2.982,
+          "total_steps": 8.182,
+          "mean_ms": 612.43,
+          "mean_model_ms": 611.588,
+          "median_ms": 707.78,
+          "total_tokens": 42202
+        }
+      ],
+      "different_paths": 0,
+      "guarded_minus_control": {
+        "ticket_clusters": 84,
+        "resamples": 3000,
+        "pass_percentage_points": {
+          "mean": 0,
+          "p025": 0.0,
+          "p975": 0.0
+        },
+        "tokens": {
+          "mean": -412.786,
+          "p025": -503.631,
+          "p975": -322.226
+        },
+        "business_steps": {
+          "mean": 0,
+          "p025": 0.0,
+          "p975": 0.0
+        }
+      }
+    },
+    "no_cards": {
+      "rescues": 102,
+      "regressions": 9,
+      "both_pass": 63,
+      "both_fail": 78,
+      "comparison_passed_only": [
+        {
+          "n": 63,
+          "pass": 63,
+          "pass_pct": 100.0,
+          "input": 0,
+          "output": 0,
+          "calls": 0,
+          "steps": 1.619,
+          "search_steps": 0,
+          "decision_steps": 2,
+          "business_steps": 1.619,
+          "total_steps": 3.619,
+          "mean_ms": 0.185,
+          "mean_model_ms": 0,
+          "median_ms": 0.17,
+          "total_tokens": 0
+        },
+        {
+          "n": 63,
+          "pass": 63,
+          "pass_pct": 100.0,
+          "input": 147.794,
+          "output": 13.587,
+          "calls": 1.095,
+          "steps": 2.619,
+          "search_steps": 1,
+          "decision_steps": 4.048,
+          "business_steps": 1.619,
+          "total_steps": 6.667,
+          "mean_ms": 398.739,
+          "mean_model_ms": 397.976,
+          "median_ms": 353.61,
+          "total_tokens": 10167
+        }
+      ],
+      "different_paths": 118,
+      "guarded_minus_control": {
+        "ticket_clusters": 84,
+        "resamples": 3000,
+        "pass_percentage_points": {
+          "mean": 36.905,
+          "p025": 25.0,
+          "p975": 48.413
+        },
+        "tokens": {
+          "mean": 201.091,
+          "p025": 175.897,
+          "p975": 226.813
+        },
+        "business_steps": {
+          "mean": 0.687,
+          "p025": 0.464,
+          "p975": 0.893
+        }
+      }
+    },
+    "rules": {
+      "rescues": 3,
+      "regressions": 18,
+      "both_pass": 162,
+      "both_fail": 69,
+      "comparison_passed_only": [
+        {
+          "n": 162,
+          "pass": 162,
+          "pass_pct": 100.0,
+          "input": 0,
+          "output": 0,
+          "calls": 0,
+          "steps": 4,
+          "search_steps": 1,
+          "decision_steps": 4.185,
+          "business_steps": 3,
+          "total_steps": 8.185,
+          "mean_ms": 1.039,
+          "mean_model_ms": 0,
+          "median_ms": 0.71,
+          "total_tokens": 0
+        },
+        {
+          "n": 162,
+          "pass": 162,
+          "pass_pct": 100.0,
+          "input": 233.444,
+          "output": 20.858,
+          "calls": 1.648,
+          "steps": 4,
+          "search_steps": 1,
+          "decision_steps": 4.222,
+          "business_steps": 3,
+          "total_steps": 8.222,
+          "mean_ms": 609.058,
+          "mean_model_ms": 608.21,
+          "median_ms": 706.96,
+          "total_tokens": 41197
+        }
+      ],
+      "different_paths": 21,
+      "guarded_minus_control": {
+        "ticket_clusters": 84,
+        "resamples": 3000,
+        "pass_percentage_points": {
+          "mean": -5.952,
+          "p025": -11.905,
+          "p975": -0.397
+        },
+        "tokens": {
+          "mean": 201.091,
+          "p025": 176.294,
+          "p975": 226.349
+        },
+        "business_steps": {
+          "mean": -0.123,
+          "p025": -0.25,
+          "p975": -0.024
+        }
+      }
+    },
+    "sop": {
+      "rescues": 43,
+      "regressions": 0,
+      "both_pass": 122,
+      "both_fail": 87,
+      "comparison_passed_only": [
+        {
+          "n": 122,
+          "pass": 122,
+          "pass_pct": 100.0,
+          "input": 319.164,
+          "output": 24.377,
+          "calls": 1.918,
+          "steps": 2.639,
+          "search_steps": 0,
+          "decision_steps": 2.918,
+          "business_steps": 2.639,
+          "total_steps": 5.557,
+          "mean_ms": 707.883,
+          "mean_model_ms": 707.531,
+          "median_ms": 432.81,
+          "total_tokens": 41912
+        },
+        {
+          "n": 122,
+          "pass": 122,
+          "pass_pct": 100.0,
+          "input": 216.033,
+          "output": 19.344,
+          "calls": 1.533,
+          "steps": 3.639,
+          "search_steps": 1,
+          "decision_steps": 4.115,
+          "business_steps": 2.639,
+          "total_steps": 7.754,
+          "mean_ms": 565.47,
+          "mean_model_ms": 564.652,
+          "median_ms": 688.47,
+          "total_tokens": 28716
+        }
+      ],
+      "different_paths": 43,
+      "guarded_minus_control": {
+        "ticket_clusters": 84,
+        "resamples": 3000,
+        "pass_percentage_points": {
+          "mean": 17.063,
+          "p025": 10.714,
+          "p975": 23.81
+        },
+        "tokens": {
+          "mean": -68.77,
+          "p025": -97.706,
+          "p975": -38.897
+        },
+        "business_steps": {
+          "mean": 0.333,
+          "p025": 0.206,
+          "p975": 0.468
+        }
+      }
+    },
+    "vanilla": {
+      "rescues": 124,
+      "regressions": 0,
+      "both_pass": 41,
+      "both_fail": 87,
+      "comparison_passed_only": [
+        {
+          "n": 41,
+          "pass": 41,
+          "pass_pct": 100.0,
+          "input": 279.122,
+          "output": 22.049,
+          "calls": 1.78,
+          "steps": 1.829,
+          "search_steps": 0,
+          "decision_steps": 2.78,
+          "business_steps": 1.829,
+          "total_steps": 4.61,
+          "mean_ms": 644.535,
+          "mean_model_ms": 644.222,
+          "median_ms": 355.91,
+          "total_tokens": 12348
+        },
+        {
+          "n": 41,
+          "pass": 41,
+          "pass_pct": 100.0,
+          "input": 181.293,
+          "output": 16.707,
+          "calls": 1.341,
+          "steps": 2.829,
+          "search_steps": 1,
+          "decision_steps": 3.829,
+          "business_steps": 1.829,
+          "total_steps": 6.659,
+          "mean_ms": 484.854,
+          "mean_model_ms": 484.086,
+          "median_ms": 360.27,
+          "total_tokens": 8118
+        }
+      ],
+      "different_paths": 126,
+      "guarded_minus_control": {
+        "ticket_clusters": 84,
+        "resamples": 3000,
+        "pass_percentage_points": {
+          "mean": 49.206,
+          "p025": 39.286,
+          "p975": 59.524
+        },
+        "tokens": {
+          "mean": -51.222,
+          "p025": -75.651,
+          "p975": -28.579
+        },
+        "business_steps": {
+          "mean": 1.171,
+          "p025": 0.893,
+          "p975": 1.444
+        }
+      }
+    }
+  }
+}

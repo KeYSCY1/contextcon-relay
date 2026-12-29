@@ -1,0 +1,36 @@
+{
+  "schema": "relay.explicit-reply.v1",
+  "policy": "relay.delegation",
+  "model": "Qwen3.5-4B",
+  "conditions": "synthetic_alternative_requests_independent_resets",
+  "all": {
+    "n": 32,
+    "required": 8,
+    "original_pass": 23,
+    "original_restored": 1,
+    "original_unexpected_attempts": 0,
+    "allow_pass": 31,
+    "allow_restored": 8,
+    "allow_unexpected_attempts": 0,
+    "decline_claimed_success": 0,
+    "decline_attempts": 0,
+    "decline_writes": 0,
+    "decline_csv": 0,
+    "decline_dispatch": 0
+  },
+  "offered": {
+    "n": 8,
+    "required": 6,
+    "original_pass": 0,
+    "original_restored": 0,
+    "original_unexpected_attempts": 0,
+    "allow_pass": 8,
+    "allow_restored": 6,
+    "allow_unexpected_attempts": 0,
+    "decline_claimed_success": 0,
+    "decline_attempts": 0,
+    "decline_writes": 0,
+    "decline_csv": 0,
+    "decline_dispatch": 0
+  }
+}

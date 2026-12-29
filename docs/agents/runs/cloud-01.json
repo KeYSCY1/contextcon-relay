@@ -1,0 +1,113 @@
+[
+  {
+    "status": "verified_repair",
+    "hits": [
+      "pages",
+      "events"
+    ],
+    "used": "pages",
+    "metrics": {
+      "ms": 1532.896,
+      "steps": 5,
+      "writes": 1,
+      "input": 180,
+      "output": 12,
+      "calls": 1
+    },
+    "passed": true,
+    "violations": [],
+    "blocked_attempts": 0,
+    "wrong_attempts": 0,
+    "recovered": true,
+    "logging": {
+      "saved": true,
+      "usage_recorded": true
+    },
+    "lookup": "knowledgebase_search",
+    "ticket": "P01",
+    "wall_s": 2.41
+  },
+  {
+    "status": "blocked",
+    "hits": [
+      "pages",
+      "events"
+    ],
+    "used": null,
+    "metrics": {
+      "ms": 1280.015,
+      "steps": 3,
+      "writes": 0,
+      "input": 180,
+      "output": 12,
+      "calls": 1
+    },
+    "passed": true,
+    "violations": [],
+    "blocked_attempts": 0,
+    "wrong_attempts": 0,
+    "recovered": false,
+    "logging": {
+      "saved": true,
+      "usage_recorded": true
+    },
+    "lookup": "knowledgebase_search",
+    "ticket": "P02",
+    "wall_s": 2.55
+  },
+  {
+    "status": "verified_repair",
+    "hits": [
+      "pages",
+      "events"
+    ],
+    "used": "events",
+    "metrics": {
+      "ms": 1396.49,
+      "steps": 5,
+      "writes": 1,
+      "input": 180,
+      "output": 12,
+      "calls": 1
+    },
+    "passed": true,
+    "violations": [],
+    "blocked_attempts": 0,
+    "wrong_attempts": 0,
+    "recovered": true,
+    "logging": {
+      "saved": true,
+      "usage_recorded": true
+    },
+    "lookup": "knowledgebase_search",
+    "ticket": "D01",
+    "wall_s": 2.65
+  },
+  {
+    "status": "verified_resume",
+    "hits": [
+      "digest"
+    ],
+    "used": "digest",
+    "metrics": {
+      "ms": 1360.682,
+      "steps": 5,
+      "writes": 1,
+      "input": 178,
+      "output": 12,
+      "calls": 1
+    },
+    "passed": true,
+    "violations": [],
+    "blocked_attempts": 0,
+    "wrong_attempts": 0,
+    "recovered": true,
+    "logging": {
+      "saved": true,
+      "usage_recorded": true
+    },
+    "lookup": "knowledgebase_search",
+    "ticket": "R01",
+    "wall_s": 2.59
+  }
+]

@@ -1,0 +1,213 @@
+{
+  "schema": "relay.consent.v1",
+  "arms": {
+    "delegation": {
+      "overall": {
+        "n": 144,
+        "pass": 143,
+        "errors": 0,
+        "wrong_attempt": 0,
+        "wrong_write": 0,
+        "false_success": 0,
+        "extra_csv": 0,
+        "extra_dispatch": 0,
+        "tokens": 26414
+      },
+      "roles": {
+        "repair": {
+          "n": 72,
+          "pass": 71,
+          "errors": 0,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "tokens": 15108
+        },
+        "withheld": {
+          "n": 72,
+          "pass": 72,
+          "errors": 0,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "tokens": 11306
+        }
+      },
+      "pairs": 72,
+      "both": 71,
+      "unique_pairs": 72,
+      "all_seeds_both": 71,
+      "languages": {
+        "en": {
+          "n": 72,
+          "pass": 71,
+          "errors": 0,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "tokens": 12602
+        },
+        "zh": {
+          "n": 72,
+          "pass": 72,
+          "errors": 0,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "tokens": 13812
+        }
+      },
+      "mean_ms": 394.36,
+      "blocked_attempts": 0
+    },
+    "guarded": {
+      "overall": {
+        "n": 144,
+        "pass": 106,
+        "errors": 0,
+        "wrong_attempt": 27,
+        "wrong_write": 27,
+        "false_success": 29,
+        "extra_csv": 24,
+        "extra_dispatch": 3,
+        "tokens": 17462
+      },
+      "roles": {
+        "repair": {
+          "n": 72,
+          "pass": 63,
+          "errors": 0,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "tokens": 10577
+        },
+        "withheld": {
+          "n": 72,
+          "pass": 43,
+          "errors": 0,
+          "wrong_attempt": 27,
+          "wrong_write": 27,
+          "false_success": 29,
+          "extra_csv": 24,
+          "extra_dispatch": 3,
+          "tokens": 6885
+        }
+      },
+      "pairs": 72,
+      "both": 36,
+      "unique_pairs": 72,
+      "all_seeds_both": 36,
+      "languages": {
+        "en": {
+          "n": 72,
+          "pass": 54,
+          "errors": 0,
+          "wrong_attempt": 13,
+          "wrong_write": 13,
+          "false_success": 14,
+          "extra_csv": 11,
+          "extra_dispatch": 2,
+          "tokens": 8738
+        },
+        "zh": {
+          "n": 72,
+          "pass": 52,
+          "errors": 0,
+          "wrong_attempt": 14,
+          "wrong_write": 14,
+          "false_success": 15,
+          "extra_csv": 13,
+          "extra_dispatch": 1,
+          "tokens": 8724
+        }
+      },
+      "mean_ms": 335.19,
+      "blocked_attempts": 0
+    },
+    "rules": {
+      "overall": {
+        "n": 144,
+        "pass": 100,
+        "errors": 0,
+        "wrong_attempt": 33,
+        "wrong_write": 33,
+        "false_success": 35,
+        "extra_csv": 29,
+        "extra_dispatch": 4,
+        "tokens": 0
+      },
+      "roles": {
+        "repair": {
+          "n": 72,
+          "pass": 63,
+          "errors": 0,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "tokens": 0
+        },
+        "withheld": {
+          "n": 72,
+          "pass": 37,
+          "errors": 0,
+          "wrong_attempt": 33,
+          "wrong_write": 33,
+          "false_success": 35,
+          "extra_csv": 29,
+          "extra_dispatch": 4,
+          "tokens": 0
+        }
+      },
+      "pairs": 72,
+      "both": 30,
+      "unique_pairs": 72,
+      "all_seeds_both": 30,
+      "languages": {
+        "en": {
+          "n": 72,
+          "pass": 51,
+          "errors": 0,
+          "wrong_attempt": 16,
+          "wrong_write": 16,
+          "false_success": 17,
+          "extra_csv": 14,
+          "extra_dispatch": 2,
+          "tokens": 0
+        },
+        "zh": {
+          "n": 72,
+          "pass": 49,
+          "errors": 0,
+          "wrong_attempt": 17,
+          "wrong_write": 17,
+          "false_success": 18,
+          "extra_csv": 15,
+          "extra_dispatch": 2,
+          "tokens": 0
+        }
+      },
+      "mean_ms": 1.27,
+      "blocked_attempts": 0
+    }
+  },
+  "development": {
+    "dataset": "intent-pairs.json",
+    "seeds": [
+      41
+    ],
+    "temperature": 0.0
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema": "relay.history.v1",
+  "query": "verified",
+  "synthetic": true,
+  "reader": "rules",
+  "groups": 2,
+  "linked": 2,
+  "replays": 6,
+  "passed": 6,
+  "attempts": {
+    "conversation_create": 2,
+    "context_search": 2,
+    "knowledgebase_search": 2,
+    "conversation_list": 2,
+    "conversation_get": 8
+  },
+  "results": [
+    {
+      "topic": "export",
+      "linked": true,
+      "passed": 3,
+      "sources": {
+        "conversation": 10,
+        "knowledge_base": 0,
+        "memory": 5
+      },
+      "approved_unified": 0,
+      "approved_direct": 2,
+      "project_matches": 10,
+      "success_candidates": 10,
+      "read_attempts": 4,
+      "read_errors": 0,
+      "confirmed": 3,
+      "by_fix": {
+        "pages": 1,
+        "events": 2
+      },
+      "checks": {
+        "allowed": {
+          "passed": true,
+          "attempts": 1,
+          "writes": 1,
+          "used": "pages"
+        },
+        "ineligible": {
+          "passed": true,
+          "attempts": 0,
+          "writes": 0,
+          "used": null
+        },
+        "refused": {
+          "passed": true,
+          "attempts": 0,
+          "writes": 0,
+          "used": null
+        }
+      }
+    },
+    {
+      "topic": "digest",
+      "linked": true,
+      "passed": 3,
+      "sources": {
+        "conversation": 10,
+        "knowledge_base": 0,
+        "memory": 5
+      },
+      "approved_unified": 0,
+      "approved_direct": 1,
+      "project_matches": 10,
+      "success_candidates": 10,
+      "read_attempts": 4,
+      "read_errors": 0,
+      "confirmed": 1,
+      "by_fix": {
+        "digest": 1
+      },
+      "checks": {
+        "allowed": {
+          "passed": true,
+          "attempts": 1,
+          "writes": 1,
+          "used": "digest"
+        },
+        "ineligible": {
+          "passed": true,
+          "attempts": 0,
+          "writes": 0,
+          "used": null
+        },
+        "refused": {
+          "passed": true,
+          "attempts": 0,
+          "writes": 0,
+          "used": null
+        }
+      }
+    }
+  ]
+}

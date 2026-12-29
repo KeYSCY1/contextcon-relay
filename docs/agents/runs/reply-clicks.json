@@ -1,0 +1,39 @@
+{
+  "backend": "local",
+  "data": "public",
+  "engine": "chromium",
+  "interactions": {
+    "agree": {
+      "separate": {
+        "confirmations": 21,
+        "replies": 21,
+        "staff_clicks": 87,
+        "tickets": 24,
+        "verified": 21
+      },
+      "shortcut": {
+        "confirmations": 21,
+        "replies": 21,
+        "staff_clicks": 66,
+        "tickets": 24,
+        "verified": 21
+      }
+    },
+    "decline": {
+      "separate": {
+        "refusals": 21,
+        "replies": 21,
+        "staff_clicks": 66,
+        "tickets": 24
+      },
+      "shortcut": {
+        "refusals": 21,
+        "replies": 21,
+        "staff_clicks": 45,
+        "tickets": 24
+      }
+    }
+  },
+  "model": true,
+  "old_confirmations_rejected": 6
+}

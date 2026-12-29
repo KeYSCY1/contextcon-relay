@@ -1,0 +1,49 @@
+{
+  "schema": "relay.ticket-inventory.v2",
+  "records": 1244,
+  "development": 564,
+  "handoff": 84,
+  "public": {
+    "groups": {
+      "business": 32,
+      "stress": 48,
+      "field": 80,
+      "scope": 92,
+      "paraphrase": 168,
+      "intents": 144,
+      "early_pairs": 12,
+      "shift": 72
+    },
+    "records": 648,
+    "distinct_texts": 610,
+    "distinct_states": 298,
+    "distinct_inputs": 647
+  },
+  "blind": {
+    "groups": {
+      "holdout": {
+        "tickets": 84,
+        "runs": 2268
+      },
+      "holdout-v2": {
+        "tickets": 104,
+        "runs": 3432
+      },
+      "consent-v1": {
+        "tickets": 120,
+        "runs": 1440
+      },
+      "consent-v2": {
+        "tickets": 192,
+        "runs": 1728
+      },
+      "editor": {
+        "tickets": 96,
+        "workflows": 192
+      }
+    },
+    "records": 596,
+    "runs": 8868,
+    "workflows": 192
+  }
+}

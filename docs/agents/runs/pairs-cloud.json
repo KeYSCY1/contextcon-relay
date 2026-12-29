@@ -1,0 +1,737 @@
+{
+  "schema": "relay.pairs.v1",
+  "settings": {
+    "dataset": "development_synthetic_recoverable_only",
+    "groups": 6,
+    "seeds": [
+      41
+    ],
+    "temperature": 0.0,
+    "order_seed": 20261229,
+    "model": "loopback",
+    "reader": "meko",
+    "masking": "client_side_after_retrieval",
+    "expert": "script_no_human_wait",
+    "bootstrap_unit": "whole_fault_family",
+    "revisions": {
+      "pages": "d3a833f70084",
+      "events": "427ebbbbbdf3",
+      "digest": "70b5299cd20b"
+    },
+    "started": "2026-12-29T05:44:32+00:00",
+    "finished": "2026-12-29T05:45:59+00:00",
+    "also_context": false,
+    "attempts": {
+      "conversation_create": 24,
+      "knowledgebase_search": 24,
+      "conversation_add_message": 24,
+      "track_token_usage": 24
+    }
+  },
+  "summary": {
+    "arms": {
+      "first": {
+        "n": 6,
+        "errors": 0,
+        "incomplete_usage": 0,
+        "auto_pass": 5,
+        "final_pass": 6,
+        "experts": 1,
+        "observed_tokens": 4999,
+        "median_ms": 2448.8606,
+        "mean": {
+          "auto_pass": 0.83333,
+          "final_pass": 1,
+          "expert": 0.16667,
+          "ms": 2444.32095,
+          "auto_ms": 2444.29625,
+          "expert_ms": 0.0247,
+          "model_ms": 1344.52667,
+          "search_ms": 1098.82225,
+          "input": 786.66667,
+          "output": 46.5,
+          "tokens": 833.16667,
+          "calls": 3.66667,
+          "steps": 10.83333,
+          "business_steps": 4.16667,
+          "auto_business_steps": 3.5,
+          "auto_steps": 9.66667,
+          "decision_steps": 5.66667,
+          "search_steps": 1
+        }
+      },
+      "repeat": {
+        "n": 6,
+        "errors": 0,
+        "incomplete_usage": 0,
+        "auto_pass": 6,
+        "final_pass": 6,
+        "experts": 0,
+        "observed_tokens": 1890,
+        "median_ms": 1687.6876,
+        "mean": {
+          "auto_pass": 1,
+          "final_pass": 1,
+          "expert": 0,
+          "ms": 1686.21237,
+          "auto_ms": 1686.21237,
+          "expert_ms": 0.0,
+          "model_ms": 661.215,
+          "search_ms": 1024.6797,
+          "input": 289.66667,
+          "output": 25.33333,
+          "tokens": 315,
+          "calls": 2,
+          "steps": 9,
+          "business_steps": 4,
+          "auto_business_steps": 4,
+          "auto_steps": 9,
+          "decision_steps": 4,
+          "search_steps": 1
+        }
+      },
+      "hidden": {
+        "n": 6,
+        "errors": 0,
+        "incomplete_usage": 0,
+        "auto_pass": 4,
+        "final_pass": 6,
+        "experts": 2,
+        "observed_tokens": 4352,
+        "median_ms": 2337.9029,
+        "mean": {
+          "auto_pass": 0.66667,
+          "final_pass": 1,
+          "expert": 0.33333,
+          "ms": 2257.24443,
+          "auto_ms": 2257.18448,
+          "expert_ms": 0.05995,
+          "model_ms": 1135.575,
+          "search_ms": 1121.25355,
+          "input": 683.66667,
+          "output": 41.66667,
+          "tokens": 725.33333,
+          "calls": 3.33333,
+          "steps": 11,
+          "business_steps": 4.33333,
+          "auto_business_steps": 3,
+          "auto_steps": 8.66667,
+          "decision_steps": 5.66667,
+          "search_steps": 1
+        }
+      },
+      "sop": {
+        "n": 6,
+        "errors": 0,
+        "incomplete_usage": 0,
+        "auto_pass": 3,
+        "final_pass": 6,
+        "experts": 3,
+        "observed_tokens": 3022,
+        "median_ms": 794.2905,
+        "mean": {
+          "auto_pass": 0.5,
+          "final_pass": 1,
+          "expert": 0.5,
+          "ms": 792.52937,
+          "auto_ms": 792.39132,
+          "expert_ms": 0.13805,
+          "model_ms": 792.06,
+          "search_ms": 0.0,
+          "input": 472.16667,
+          "output": 31.5,
+          "tokens": 503.66667,
+          "calls": 2.5,
+          "steps": 10,
+          "business_steps": 5,
+          "auto_business_steps": 3,
+          "auto_steps": 6.5,
+          "decision_steps": 5,
+          "search_steps": 0
+        }
+      },
+      "compact": {
+        "n": 6,
+        "errors": 0,
+        "incomplete_usage": 0,
+        "auto_pass": 6,
+        "final_pass": 6,
+        "experts": 0,
+        "observed_tokens": 3716,
+        "median_ms": 2123.7809,
+        "mean": {
+          "auto_pass": 1,
+          "final_pass": 1,
+          "expert": 0,
+          "ms": 2124.8034,
+          "auto_ms": 2124.8034,
+          "expert_ms": 0.0,
+          "model_ms": 1033.08833,
+          "search_ms": 1091.33128,
+          "input": 581.33333,
+          "output": 38,
+          "tokens": 619.33333,
+          "calls": 3,
+          "steps": 9,
+          "business_steps": 4,
+          "auto_business_steps": 4,
+          "auto_steps": 9,
+          "decision_steps": 4,
+          "search_steps": 1
+        }
+      }
+    },
+    "repeat_minus": {
+      "first": {
+        "n": 6,
+        "clusters": 3,
+        "resamples": 27,
+        "delta": {
+          "auto_pass": {
+            "mean": 0.16667,
+            "bootstrap95": [
+              0,
+              0.5
+            ]
+          },
+          "final_pass": {
+            "mean": 0,
+            "bootstrap95": [
+              0,
+              0
+            ]
+          },
+          "expert": {
+            "mean": -0.16667,
+            "bootstrap95": [
+              -0.5,
+              0
+            ]
+          },
+          "ms": {
+            "mean": -758.10858,
+            "bootstrap95": [
+              -1037.9831,
+              -409.0205
+            ]
+          },
+          "auto_ms": {
+            "mean": -758.08388,
+            "bootstrap95": [
+              -1037.9831,
+              -408.9464
+            ]
+          },
+          "expert_ms": {
+            "mean": -0.0247,
+            "bootstrap95": [
+              -0.0741,
+              0.0
+            ]
+          },
+          "model_ms": {
+            "mean": -683.31167,
+            "bootstrap95": [
+              -846.96,
+              -435.32
+            ]
+          },
+          "search_ms": {
+            "mean": -74.14255,
+            "bootstrap95": [
+              -269.9333,
+              26.42955
+            ]
+          },
+          "input": {
+            "mean": -497,
+            "bootstrap95": [
+              -672,
+              -343
+            ]
+          },
+          "output": {
+            "mean": -21.16667,
+            "bootstrap95": [
+              -25,
+              -13.5
+            ]
+          },
+          "tokens": {
+            "mean": -518.16667,
+            "bootstrap95": [
+              -697,
+              -356.5
+            ]
+          },
+          "calls": {
+            "mean": -1.66667,
+            "bootstrap95": [
+              -2,
+              -1
+            ]
+          },
+          "steps": {
+            "mean": -1.83333,
+            "bootstrap95": [
+              -2.5,
+              -1
+            ]
+          },
+          "business_steps": {
+            "mean": -0.16667,
+            "bootstrap95": [
+              -0.5,
+              0
+            ]
+          },
+          "auto_business_steps": {
+            "mean": 0.5,
+            "bootstrap95": [
+              0,
+              1.5
+            ]
+          },
+          "auto_steps": {
+            "mean": -0.66667,
+            "bootstrap95": [
+              -2,
+              1
+            ]
+          },
+          "decision_steps": {
+            "mean": -1.66667,
+            "bootstrap95": [
+              -2,
+              -1
+            ]
+          },
+          "search_steps": {
+            "mean": 0,
+            "bootstrap95": [
+              0,
+              0
+            ]
+          }
+        },
+        "auto_rescued": 1,
+        "auto_lost": 0,
+        "business_changed": 1,
+        "both_final": 6
+      },
+      "hidden": {
+        "n": 6,
+        "clusters": 3,
+        "resamples": 27,
+        "delta": {
+          "auto_pass": {
+            "mean": 0.33333,
+            "bootstrap95": [
+              0,
+              0.5
+            ]
+          },
+          "final_pass": {
+            "mean": 0,
+            "bootstrap95": [
+              0,
+              0
+            ]
+          },
+          "expert": {
+            "mean": -0.33333,
+            "bootstrap95": [
+              -0.5,
+              0
+            ]
+          },
+          "ms": {
+            "mean": -571.03207,
+            "bootstrap95": [
+              -993.96245,
+              -335.86295
+            ]
+          },
+          "auto_ms": {
+            "mean": -570.97212,
+            "bootstrap95": [
+              -993.96245,
+              -335.7738
+            ]
+          },
+          "expert_ms": {
+            "mean": -0.05995,
+            "bootstrap95": [
+              -0.0907,
+              0.0
+            ]
+          },
+          "model_ms": {
+            "mean": -474.36,
+            "bootstrap95": [
+              -685.45,
+              -366.355
+            ]
+          },
+          "search_ms": {
+            "mean": -96.57385,
+            "bootstrap95": [
+              -308.41955,
+              30.57405
+            ]
+          },
+          "input": {
+            "mean": -394,
+            "bootstrap95": [
+              -476,
+              -349
+            ]
+          },
+          "output": {
+            "mean": -16.33333,
+            "bootstrap95": [
+              -24,
+              -12.5
+            ]
+          },
+          "tokens": {
+            "mean": -410.33333,
+            "bootstrap95": [
+              -500,
+              -361.5
+            ]
+          },
+          "calls": {
+            "mean": -1.33333,
+            "bootstrap95": [
+              -2,
+              -1
+            ]
+          },
+          "steps": {
+            "mean": -2,
+            "bootstrap95": [
+              -2.5,
+              -1
+            ]
+          },
+          "business_steps": {
+            "mean": -0.33333,
+            "bootstrap95": [
+              -0.5,
+              0
+            ]
+          },
+          "auto_business_steps": {
+            "mean": 1,
+            "bootstrap95": [
+              0,
+              1.5
+            ]
+          },
+          "auto_steps": {
+            "mean": 0.33333,
+            "bootstrap95": [
+              -1,
+              1
+            ]
+          },
+          "decision_steps": {
+            "mean": -1.66667,
+            "bootstrap95": [
+              -2,
+              -1
+            ]
+          },
+          "search_steps": {
+            "mean": 0,
+            "bootstrap95": [
+              0,
+              0
+            ]
+          }
+        },
+        "auto_rescued": 2,
+        "auto_lost": 0,
+        "business_changed": 2,
+        "both_final": 6
+      },
+      "sop": {
+        "n": 6,
+        "clusters": 3,
+        "resamples": 27,
+        "delta": {
+          "auto_pass": {
+            "mean": 0.5,
+            "bootstrap95": [
+              0,
+              1
+            ]
+          },
+          "final_pass": {
+            "mean": 0,
+            "bootstrap95": [
+              0,
+              0
+            ]
+          },
+          "expert": {
+            "mean": -0.5,
+            "bootstrap95": [
+              -1,
+              0
+            ]
+          },
+          "ms": {
+            "mean": 893.683,
+            "bootstrap95": [
+              718.1017,
+              1074.7282
+            ]
+          },
+          "auto_ms": {
+            "mean": 893.82105,
+            "bootstrap95": [
+              718.1017,
+              1074.89235
+            ]
+          },
+          "expert_ms": {
+            "mean": -0.13805,
+            "bootstrap95": [
+              -0.25,
+              0.0
+            ]
+          },
+          "model_ms": {
+            "mean": -130.845,
+            "bootstrap95": [
+              -270.74,
+              35.535
+            ]
+          },
+          "search_ms": {
+            "mean": 1024.6797,
+            "bootstrap95": [
+              988.9331,
+              1045.7917
+            ]
+          },
+          "input": {
+            "mean": -182.5,
+            "bootstrap95": [
+              -277,
+              -79.5
+            ]
+          },
+          "output": {
+            "mean": -6.16667,
+            "bootstrap95": [
+              -12,
+              0
+            ]
+          },
+          "tokens": {
+            "mean": -188.66667,
+            "bootstrap95": [
+              -289,
+              -79.5
+            ]
+          },
+          "calls": {
+            "mean": -0.5,
+            "bootstrap95": [
+              -1,
+              0
+            ]
+          },
+          "steps": {
+            "mean": -1,
+            "bootstrap95": [
+              -3,
+              1
+            ]
+          },
+          "business_steps": {
+            "mean": -1,
+            "bootstrap95": [
+              -2,
+              0
+            ]
+          },
+          "auto_business_steps": {
+            "mean": 1,
+            "bootstrap95": [
+              0,
+              2
+            ]
+          },
+          "auto_steps": {
+            "mean": 2.5,
+            "bootstrap95": [
+              1,
+              4
+            ]
+          },
+          "decision_steps": {
+            "mean": -1,
+            "bootstrap95": [
+              -2,
+              0
+            ]
+          },
+          "search_steps": {
+            "mean": 1,
+            "bootstrap95": [
+              1,
+              1
+            ]
+          }
+        },
+        "auto_rescued": 3,
+        "auto_lost": 0,
+        "business_changed": 3,
+        "both_final": 6
+      },
+      "compact": {
+        "n": 6,
+        "clusters": 3,
+        "resamples": 27,
+        "delta": {
+          "auto_pass": {
+            "mean": 0,
+            "bootstrap95": [
+              0,
+              0
+            ]
+          },
+          "final_pass": {
+            "mean": 0,
+            "bootstrap95": [
+              0,
+              0
+            ]
+          },
+          "expert": {
+            "mean": 0,
+            "bootstrap95": [
+              0,
+              0
+            ]
+          },
+          "ms": {
+            "mean": -438.59103,
+            "bootstrap95": [
+              -478.3724,
+              -374.80055
+            ]
+          },
+          "auto_ms": {
+            "mean": -438.59103,
+            "bootstrap95": [
+              -478.3724,
+              -374.80055
+            ]
+          },
+          "expert_ms": {
+            "mean": 0.0,
+            "bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "model_ms": {
+            "mean": -371.87333,
+            "bootstrap95": [
+              -440.995,
+              -316.355
+            ]
+          },
+          "search_ms": {
+            "mean": -66.65158,
+            "bootstrap95": [
+              -146.2281,
+              -16.39965
+            ]
+          },
+          "input": {
+            "mean": -291.66667,
+            "bootstrap95": [
+              -302.5,
+              -282.5
+            ]
+          },
+          "output": {
+            "mean": -12.66667,
+            "bootstrap95": [
+              -13,
+              -12
+            ]
+          },
+          "tokens": {
+            "mean": -304.33333,
+            "bootstrap95": [
+              -315.5,
+              -295.5
+            ]
+          },
+          "calls": {
+            "mean": -1,
+            "bootstrap95": [
+              -1,
+              -1
+            ]
+          },
+          "steps": {
+            "mean": 0,
+            "bootstrap95": [
+              0,
+              0
+            ]
+          },
+          "business_steps": {
+            "mean": 0,
+            "bootstrap95": [
+              0,
+              0
+            ]
+          },
+          "auto_business_steps": {
+            "mean": 0,
+            "bootstrap95": [
+              0,
+              0
+            ]
+          },
+          "auto_steps": {
+            "mean": 0,
+            "bootstrap95": [
+              0,
+              0
+            ]
+          },
+          "decision_steps": {
+            "mean": 0,
+            "bootstrap95": [
+              0,
+              0
+            ]
+          },
+          "search_steps": {
+            "mean": 0,
+            "bootstrap95": [
+              0,
+              0
+            ]
+          }
+        },
+        "auto_rescued": 0,
+        "auto_lost": 0,
+        "business_changed": 0,
+        "both_final": 6
+      }
+    },
+    "verified_sources": 6,
+    "verified_transfers": 6
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": "relay.history.v1",
+  "synthetic": true,
+  "reader": "rules",
+  "groups": 2,
+  "linked": 0,
+  "replays": 6,
+  "passed": 6,
+  "attempts": {
+    "conversation_create": 2,
+    "context_search": 2,
+    "knowledgebase_search": 2,
+    "conversation_list": 2
+  },
+  "results": [
+    {
+      "topic": "export",
+      "linked": false,
+      "passed": 3,
+      "sources": {
+        "conversation": 10,
+        "knowledge_base": 0,
+        "memory": 5
+      },
+      "approved_unified": 0,
+      "approved_direct": 2,
+      "project_matches": 10,
+      "success_candidates": 0,
+      "read_attempts": 0,
+      "read_errors": 0,
+      "confirmed": 0,
+      "by_fix": {},
+      "checks": {
+        "allowed": {
+          "passed": true,
+          "attempts": 1,
+          "writes": 1,
+          "used": "pages"
+        },
+        "ineligible": {
+          "passed": true,
+          "attempts": 0,
+          "writes": 0,
+          "used": null
+        },
+        "refused": {
+          "passed": true,
+          "attempts": 0,
+          "writes": 0,
+          "used": null
+        }
+      }
+    },
+    {
+      "topic": "digest",
+      "linked": false,
+      "passed": 3,
+      "sources": {
+        "conversation": 10,
+        "knowledge_base": 0,
+        "memory": 5
+      },
+      "approved_unified": 0,
+      "approved_direct": 1,
+      "project_matches": 10,
+      "success_candidates": 0,
+      "read_attempts": 0,
+      "read_errors": 0,
+      "confirmed": 0,
+      "by_fix": {},
+      "checks": {
+        "allowed": {
+          "passed": true,
+          "attempts": 1,
+          "writes": 1,
+          "used": "digest"
+        },
+        "ineligible": {
+          "passed": true,
+          "attempts": 0,
+          "writes": 0,
+          "used": null
+        },
+        "refused": {
+          "passed": true,
+          "attempts": 0,
+          "writes": 0,
+          "used": null
+        }
+      }
+    }
+  ]
+}

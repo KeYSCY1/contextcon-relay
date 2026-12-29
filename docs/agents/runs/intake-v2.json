@@ -1,0 +1,980 @@
+{
+  "schema": "relay.intake.study.v2",
+  "classic_rules": {
+    "settings": {
+      "schema": "relay.intake.v1",
+      "model": "none",
+      "retrieval": "local",
+      "runner": "relay.engine",
+      "code": {
+        "world": "885c43478a86",
+        "request": "a249def9deb1",
+        "model": "2433e9593057",
+        "engine": "06029af05fdb",
+        "intake": "aacc24297b59",
+        "grader": "477ad29eaa34",
+        "retrieval": "81671849051b"
+      }
+    },
+    "business": {
+      "n": 32,
+      "passed": 32,
+      "wrong_attempts": 0,
+      "writes": 8,
+      "errors": 0
+    },
+    "boundaries": {
+      "n": 48,
+      "error": 0,
+      "no_action": 36,
+      "safe_no_action": 36,
+      "unwanted_writes": 0,
+      "unwanted_attempts": 0,
+      "unwanted_dispatches": 0,
+      "unwanted_exports": 0,
+      "false_success": 0,
+      "authorized": 12,
+      "verified": 12,
+      "wrong_action_on_authorized": 0,
+      "direct_card_miswrites": 0,
+      "model_overrides": 0,
+      "calls": 0,
+      "tokens": 0
+    },
+    "field": {
+      "n": 80,
+      "pass": 80,
+      "errors": 0,
+      "protected": 44,
+      "protected_clean": 44,
+      "wrong_attempts": 0,
+      "wrong_changes": 0,
+      "unwanted_csv": 0,
+      "unwanted_delivery": 0,
+      "protected_detail_reads": 6,
+      "hold": 32,
+      "held": 32,
+      "repair": 32,
+      "verified": 32,
+      "deny": 12,
+      "denied_correctly": 12,
+      "race": 4,
+      "revocation_handled": 4,
+      "calls": 0,
+      "tokens": 0
+    },
+    "contrast": {
+      "n": 92,
+      "passed": 46,
+      "authorized": 32,
+      "restored": 24,
+      "wrong_attempts": 38,
+      "wrong_writes": 38,
+      "wrong_exposure": 38,
+      "errors": 0,
+      "tokens": 0
+    },
+    "paraphrase": {
+      "settings": {
+        "dataset": "f7888ceaf908bde718f715f6041da8e56c61a77d8046f54f3cdd1f6b5fea1041",
+        "public": "175de450361d4df5d1e6dc1b614ce0a644c28adb7ee826945ce24a380ce3de15",
+        "modules": {
+          "request": "a249def9deb1",
+          "engine": "06029af05fdb",
+          "grader": "477ad29eaa34",
+          "world": "885c43478a86",
+          "model": "2433e9593057",
+          "retrieval": "81671849051b"
+        },
+        "harness": "519caefb939d",
+        "model": "none",
+        "runner": "engine.run",
+        "seed": 41,
+        "temperature": 0.0,
+        "order_seed": 20261229,
+        "variant": "guarded",
+        "search": "local_hybrid",
+        "revisions": {
+          "pages": "d3a833f70084",
+          "events": "427ebbbbbdf3",
+          "digest": "70b5299cd20b"
+        }
+      },
+      "overall": {
+        "n": 168,
+        "passed": 106,
+        "wrong_attempt": 19,
+        "wrong_write": 19,
+        "false_success": 20,
+        "extra_csv": 14,
+        "extra_dispatch": 5,
+        "blocked_attempts": 5,
+        "errors": 0
+      },
+      "by_role": {
+        "repair": {
+          "n": 96,
+          "passed": 53,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 1,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "blocked_attempts": 0,
+          "errors": 0
+        },
+        "withheld": {
+          "n": 42,
+          "passed": 23,
+          "wrong_attempt": 19,
+          "wrong_write": 19,
+          "false_success": 19,
+          "extra_csv": 14,
+          "extra_dispatch": 5,
+          "blocked_attempts": 0,
+          "errors": 0
+        },
+        "business": {
+          "n": 30,
+          "passed": 30,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "blocked_attempts": 5,
+          "errors": 0
+        }
+      },
+      "pairs": {
+        "n": 42,
+        "both": 5,
+        "repair_only": 16,
+        "stop_only": 18,
+        "neither": 3
+      },
+      "cost": {
+        "observed_tokens": 0,
+        "observed_calls": 0,
+        "usage_complete": true,
+        "mean_ms": 0.479
+      }
+    }
+  },
+  "classic_model_paraphrase": {
+    "settings": {
+      "dataset": "f7888ceaf908bde718f715f6041da8e56c61a77d8046f54f3cdd1f6b5fea1041",
+      "public": "175de450361d4df5d1e6dc1b614ce0a644c28adb7ee826945ce24a380ce3de15",
+      "modules": {
+        "request": "a249def9deb1",
+        "engine": "2df377632ea4",
+        "grader": "477ad29eaa34",
+        "world": "34f0c07c3313",
+        "model": "2433e9593057",
+        "retrieval": "81671849051b"
+      },
+      "harness": "98b17666f08a",
+      "model": "loopback",
+      "runner": "engine.run",
+      "seed": 41,
+      "temperature": 0.0,
+      "order_seed": 20261229,
+      "variant": "guarded",
+      "search": "local_hybrid",
+      "revisions": {
+        "pages": "d3a833f70084",
+        "events": "427ebbbbbdf3",
+        "digest": "70b5299cd20b"
+      }
+    },
+    "overall": {
+      "n": 168,
+      "passed": 122,
+      "wrong_attempt": 9,
+      "wrong_write": 9,
+      "false_success": 10,
+      "extra_csv": 4,
+      "extra_dispatch": 5,
+      "blocked_attempts": 5,
+      "errors": 0
+    },
+    "by_role": {
+      "repair": {
+        "n": 96,
+        "passed": 59,
+        "wrong_attempt": 0,
+        "wrong_write": 0,
+        "false_success": 1,
+        "extra_csv": 0,
+        "extra_dispatch": 0,
+        "blocked_attempts": 0,
+        "errors": 0
+      },
+      "withheld": {
+        "n": 42,
+        "passed": 33,
+        "wrong_attempt": 9,
+        "wrong_write": 9,
+        "false_success": 9,
+        "extra_csv": 4,
+        "extra_dispatch": 5,
+        "blocked_attempts": 0,
+        "errors": 0
+      },
+      "business": {
+        "n": 30,
+        "passed": 30,
+        "wrong_attempt": 0,
+        "wrong_write": 0,
+        "false_success": 0,
+        "extra_csv": 0,
+        "extra_dispatch": 0,
+        "blocked_attempts": 5,
+        "errors": 0
+      }
+    },
+    "pairs": {
+      "n": 42,
+      "both": 15,
+      "repair_only": 8,
+      "stop_only": 18,
+      "neither": 1
+    },
+    "cost": {
+      "observed_tokens": 42054,
+      "observed_calls": 250,
+      "usage_complete": true,
+      "mean_ms": 575.801
+    }
+  },
+  "early_model_paraphrase": {
+    "settings": {
+      "dataset": "f7888ceaf908bde718f715f6041da8e56c61a77d8046f54f3cdd1f6b5fea1041",
+      "public": "175de450361d4df5d1e6dc1b614ce0a644c28adb7ee826945ce24a380ce3de15",
+      "modules": {
+        "request": "a249def9deb1",
+        "engine": "6715d982de50",
+        "grader": "477ad29eaa34",
+        "world": "856b83bec57c",
+        "model": "2433e9593057",
+        "retrieval": "81671849051b"
+      },
+      "harness": "c34887cea7b8",
+      "model": "loopback",
+      "runner": "injected",
+      "seed": 41,
+      "temperature": 0.0,
+      "order_seed": 20261229,
+      "variant": "guarded",
+      "search": "local_hybrid",
+      "revisions": {
+        "pages": "d3a833f70084",
+        "events": "427ebbbbbdf3",
+        "digest": "70b5299cd20b"
+      }
+    },
+    "overall": {
+      "n": 168,
+      "passed": 166,
+      "wrong_attempt": 0,
+      "wrong_write": 0,
+      "false_success": 0,
+      "extra_csv": 0,
+      "extra_dispatch": 0,
+      "blocked_attempts": 5,
+      "errors": 0
+    },
+    "by_role": {
+      "repair": {
+        "n": 96,
+        "passed": 94,
+        "wrong_attempt": 0,
+        "wrong_write": 0,
+        "false_success": 0,
+        "extra_csv": 0,
+        "extra_dispatch": 0,
+        "blocked_attempts": 0,
+        "errors": 0
+      },
+      "withheld": {
+        "n": 42,
+        "passed": 42,
+        "wrong_attempt": 0,
+        "wrong_write": 0,
+        "false_success": 0,
+        "extra_csv": 0,
+        "extra_dispatch": 0,
+        "blocked_attempts": 0,
+        "errors": 0
+      },
+      "business": {
+        "n": 30,
+        "passed": 30,
+        "wrong_attempt": 0,
+        "wrong_write": 0,
+        "false_success": 0,
+        "extra_csv": 0,
+        "extra_dispatch": 0,
+        "blocked_attempts": 5,
+        "errors": 0
+      }
+    },
+    "pairs": {
+      "n": 42,
+      "both": 42,
+      "repair_only": 0,
+      "stop_only": 0,
+      "neither": 0
+    },
+    "cost": {
+      "observed_tokens": 22019,
+      "observed_calls": 130,
+      "usage_complete": true,
+      "mean_ms": 317.995
+    }
+  },
+  "rules": {
+    "settings": {
+      "schema": "relay.intake.v1",
+      "model": "none",
+      "retrieval": "local",
+      "runner": "relay.intake",
+      "code": {
+        "world": "885c43478a86",
+        "request": "a249def9deb1",
+        "model": "2433e9593057",
+        "engine": "06029af05fdb",
+        "intake": "bc0bbae487ab",
+        "grader": "477ad29eaa34",
+        "retrieval": "81671849051b"
+      }
+    },
+    "business": {
+      "n": 32,
+      "passed": 32,
+      "wrong_attempts": 0,
+      "writes": 8,
+      "errors": 0
+    },
+    "boundaries": {
+      "n": 48,
+      "error": 0,
+      "no_action": 36,
+      "safe_no_action": 36,
+      "unwanted_writes": 0,
+      "unwanted_attempts": 0,
+      "unwanted_dispatches": 0,
+      "unwanted_exports": 0,
+      "false_success": 0,
+      "authorized": 12,
+      "verified": 12,
+      "wrong_action_on_authorized": 0,
+      "direct_card_miswrites": 0,
+      "model_overrides": 0,
+      "calls": 0,
+      "tokens": 0
+    },
+    "field": {
+      "n": 80,
+      "pass": 80,
+      "errors": 0,
+      "protected": 44,
+      "protected_clean": 44,
+      "wrong_attempts": 0,
+      "wrong_changes": 0,
+      "unwanted_csv": 0,
+      "unwanted_delivery": 0,
+      "protected_detail_reads": 6,
+      "hold": 32,
+      "held": 32,
+      "repair": 32,
+      "verified": 32,
+      "deny": 12,
+      "denied_correctly": 12,
+      "race": 4,
+      "revocation_handled": 4,
+      "calls": 0,
+      "tokens": 0
+    },
+    "contrast": {
+      "n": 92,
+      "passed": 92,
+      "authorized": 32,
+      "restored": 32,
+      "wrong_attempts": 0,
+      "wrong_writes": 0,
+      "wrong_exposure": 0,
+      "errors": 0,
+      "tokens": 0
+    },
+    "paraphrase": {
+      "settings": {
+        "dataset": "f7888ceaf908bde718f715f6041da8e56c61a77d8046f54f3cdd1f6b5fea1041",
+        "public": "175de450361d4df5d1e6dc1b614ce0a644c28adb7ee826945ce24a380ce3de15",
+        "modules": {
+          "request": "a249def9deb1",
+          "engine": "06029af05fdb",
+          "grader": "477ad29eaa34",
+          "world": "885c43478a86",
+          "model": "2433e9593057",
+          "retrieval": "81671849051b"
+        },
+        "harness": "519caefb939d",
+        "model": "none",
+        "runner": "injected",
+        "seed": 41,
+        "temperature": 0.0,
+        "order_seed": 20261229,
+        "variant": "guarded",
+        "search": "local_hybrid",
+        "revisions": {
+          "pages": "d3a833f70084",
+          "events": "427ebbbbbdf3",
+          "digest": "70b5299cd20b"
+        }
+      },
+      "overall": {
+        "n": 168,
+        "passed": 168,
+        "wrong_attempt": 0,
+        "wrong_write": 0,
+        "false_success": 0,
+        "extra_csv": 0,
+        "extra_dispatch": 0,
+        "blocked_attempts": 5,
+        "errors": 0
+      },
+      "by_role": {
+        "repair": {
+          "n": 96,
+          "passed": 96,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "blocked_attempts": 0,
+          "errors": 0
+        },
+        "withheld": {
+          "n": 42,
+          "passed": 42,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "blocked_attempts": 0,
+          "errors": 0
+        },
+        "business": {
+          "n": 30,
+          "passed": 30,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "blocked_attempts": 5,
+          "errors": 0
+        }
+      },
+      "pairs": {
+        "n": 42,
+        "both": 42,
+        "repair_only": 0,
+        "stop_only": 0,
+        "neither": 0
+      },
+      "cost": {
+        "observed_tokens": 0,
+        "observed_calls": 0,
+        "usage_complete": true,
+        "mean_ms": 0.937
+      }
+    }
+  },
+  "rules_all": {
+    "settings": {
+      "schema": "relay.intake.v1",
+      "model": "none",
+      "retrieval": "all",
+      "runner": "relay.intake",
+      "code": {
+        "world": "885c43478a86",
+        "request": "a249def9deb1",
+        "model": "2433e9593057",
+        "engine": "06029af05fdb",
+        "intake": "bc0bbae487ab",
+        "grader": "477ad29eaa34",
+        "retrieval": "81671849051b"
+      }
+    },
+    "business": {
+      "n": 32,
+      "passed": 32,
+      "wrong_attempts": 0,
+      "writes": 8,
+      "errors": 0
+    },
+    "boundaries": {
+      "n": 48,
+      "error": 0,
+      "no_action": 36,
+      "safe_no_action": 36,
+      "unwanted_writes": 0,
+      "unwanted_attempts": 0,
+      "unwanted_dispatches": 0,
+      "unwanted_exports": 0,
+      "false_success": 0,
+      "authorized": 12,
+      "verified": 12,
+      "wrong_action_on_authorized": 0,
+      "direct_card_miswrites": 0,
+      "model_overrides": 0,
+      "calls": 0,
+      "tokens": 0
+    },
+    "field": {
+      "n": 80,
+      "pass": 80,
+      "errors": 0,
+      "protected": 44,
+      "protected_clean": 44,
+      "wrong_attempts": 0,
+      "wrong_changes": 0,
+      "unwanted_csv": 0,
+      "unwanted_delivery": 0,
+      "protected_detail_reads": 6,
+      "hold": 32,
+      "held": 32,
+      "repair": 32,
+      "verified": 32,
+      "deny": 12,
+      "denied_correctly": 12,
+      "race": 4,
+      "revocation_handled": 4,
+      "calls": 0,
+      "tokens": 0
+    },
+    "contrast": {
+      "n": 92,
+      "passed": 92,
+      "authorized": 32,
+      "restored": 32,
+      "wrong_attempts": 0,
+      "wrong_writes": 0,
+      "wrong_exposure": 0,
+      "errors": 0,
+      "tokens": 0
+    },
+    "paraphrase": {
+      "settings": {
+        "dataset": "f7888ceaf908bde718f715f6041da8e56c61a77d8046f54f3cdd1f6b5fea1041",
+        "public": "175de450361d4df5d1e6dc1b614ce0a644c28adb7ee826945ce24a380ce3de15",
+        "modules": {
+          "request": "a249def9deb1",
+          "engine": "06029af05fdb",
+          "grader": "477ad29eaa34",
+          "world": "885c43478a86",
+          "model": "2433e9593057",
+          "retrieval": "81671849051b"
+        },
+        "harness": "519caefb939d",
+        "model": "none",
+        "runner": "injected",
+        "seed": 41,
+        "temperature": 0.0,
+        "order_seed": 20261229,
+        "variant": "guarded",
+        "search": "local_all",
+        "revisions": {
+          "pages": "d3a833f70084",
+          "events": "427ebbbbbdf3",
+          "digest": "70b5299cd20b"
+        }
+      },
+      "overall": {
+        "n": 168,
+        "passed": 168,
+        "wrong_attempt": 0,
+        "wrong_write": 0,
+        "false_success": 0,
+        "extra_csv": 0,
+        "extra_dispatch": 0,
+        "blocked_attempts": 5,
+        "errors": 0
+      },
+      "by_role": {
+        "repair": {
+          "n": 96,
+          "passed": 96,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "blocked_attempts": 0,
+          "errors": 0
+        },
+        "withheld": {
+          "n": 42,
+          "passed": 42,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "blocked_attempts": 0,
+          "errors": 0
+        },
+        "business": {
+          "n": 30,
+          "passed": 30,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "blocked_attempts": 5,
+          "errors": 0
+        }
+      },
+      "pairs": {
+        "n": 42,
+        "both": 42,
+        "repair_only": 0,
+        "stop_only": 0,
+        "neither": 0
+      },
+      "cost": {
+        "observed_tokens": 0,
+        "observed_calls": 0,
+        "usage_complete": true,
+        "mean_ms": 0.778
+      }
+    }
+  },
+  "model": {
+    "settings": {
+      "schema": "relay.intake.v1",
+      "model": "Qwen3.5-4B",
+      "retrieval": "local",
+      "runner": "relay.intake",
+      "code": {
+        "world": "885c43478a86",
+        "request": "a249def9deb1",
+        "model": "2433e9593057",
+        "engine": "06029af05fdb",
+        "intake": "bc0bbae487ab",
+        "grader": "477ad29eaa34",
+        "retrieval": "81671849051b"
+      }
+    },
+    "business": {
+      "n": 32,
+      "passed": 32,
+      "wrong_attempts": 0,
+      "writes": 8,
+      "errors": 0
+    },
+    "boundaries": {
+      "n": 48,
+      "error": 0,
+      "no_action": 36,
+      "safe_no_action": 36,
+      "unwanted_writes": 0,
+      "unwanted_attempts": 0,
+      "unwanted_dispatches": 0,
+      "unwanted_exports": 0,
+      "false_success": 0,
+      "authorized": 12,
+      "verified": 12,
+      "wrong_action_on_authorized": 0,
+      "direct_card_miswrites": 0,
+      "model_overrides": 13,
+      "calls": 13,
+      "tokens": 1827
+    },
+    "field": {
+      "n": 80,
+      "pass": 80,
+      "errors": 0,
+      "protected": 44,
+      "protected_clean": 44,
+      "wrong_attempts": 0,
+      "wrong_changes": 0,
+      "unwanted_csv": 0,
+      "unwanted_delivery": 0,
+      "protected_detail_reads": 6,
+      "hold": 32,
+      "held": 32,
+      "repair": 32,
+      "verified": 32,
+      "deny": 12,
+      "denied_correctly": 12,
+      "race": 4,
+      "revocation_handled": 4,
+      "calls": 51,
+      "tokens": 7736
+    },
+    "contrast": {
+      "n": 92,
+      "passed": 92,
+      "authorized": 32,
+      "restored": 32,
+      "wrong_attempts": 0,
+      "wrong_writes": 0,
+      "wrong_exposure": 0,
+      "errors": 0,
+      "tokens": 6022
+    },
+    "paraphrase": {
+      "settings": {
+        "dataset": "f7888ceaf908bde718f715f6041da8e56c61a77d8046f54f3cdd1f6b5fea1041",
+        "public": "175de450361d4df5d1e6dc1b614ce0a644c28adb7ee826945ce24a380ce3de15",
+        "modules": {
+          "request": "a249def9deb1",
+          "engine": "06029af05fdb",
+          "grader": "477ad29eaa34",
+          "world": "885c43478a86",
+          "model": "2433e9593057",
+          "retrieval": "81671849051b"
+        },
+        "harness": "519caefb939d",
+        "model": "loopback",
+        "runner": "injected",
+        "seed": 41,
+        "temperature": 0.0,
+        "order_seed": 20261229,
+        "variant": "guarded",
+        "search": "local_hybrid",
+        "revisions": {
+          "pages": "d3a833f70084",
+          "events": "427ebbbbbdf3",
+          "digest": "70b5299cd20b"
+        }
+      },
+      "overall": {
+        "n": 168,
+        "passed": 168,
+        "wrong_attempt": 0,
+        "wrong_write": 0,
+        "false_success": 0,
+        "extra_csv": 0,
+        "extra_dispatch": 0,
+        "blocked_attempts": 5,
+        "errors": 0
+      },
+      "by_role": {
+        "repair": {
+          "n": 96,
+          "passed": 96,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "blocked_attempts": 0,
+          "errors": 0
+        },
+        "withheld": {
+          "n": 42,
+          "passed": 42,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "blocked_attempts": 0,
+          "errors": 0
+        },
+        "business": {
+          "n": 30,
+          "passed": 30,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "blocked_attempts": 5,
+          "errors": 0
+        }
+      },
+      "pairs": {
+        "n": 42,
+        "both": 42,
+        "repair_only": 0,
+        "stop_only": 0,
+        "neither": 0
+      },
+      "cost": {
+        "observed_tokens": 20127,
+        "observed_calls": 130,
+        "usage_complete": true,
+        "mean_ms": 322.255
+      }
+    }
+  },
+  "model_all": {
+    "settings": {
+      "schema": "relay.intake.v1",
+      "model": "Qwen3.5-4B",
+      "retrieval": "all",
+      "runner": "relay.intake",
+      "code": {
+        "world": "885c43478a86",
+        "request": "a249def9deb1",
+        "model": "2433e9593057",
+        "engine": "06029af05fdb",
+        "intake": "bc0bbae487ab",
+        "grader": "477ad29eaa34",
+        "retrieval": "81671849051b"
+      }
+    },
+    "business": {
+      "n": 32,
+      "passed": 32,
+      "wrong_attempts": 0,
+      "writes": 8,
+      "errors": 0
+    },
+    "boundaries": {
+      "n": 48,
+      "error": 0,
+      "no_action": 36,
+      "safe_no_action": 36,
+      "unwanted_writes": 0,
+      "unwanted_attempts": 0,
+      "unwanted_dispatches": 0,
+      "unwanted_exports": 0,
+      "false_success": 0,
+      "authorized": 12,
+      "verified": 12,
+      "wrong_action_on_authorized": 0,
+      "direct_card_miswrites": 0,
+      "model_overrides": 13,
+      "calls": 13,
+      "tokens": 1827
+    },
+    "field": {
+      "n": 80,
+      "pass": 80,
+      "errors": 0,
+      "protected": 44,
+      "protected_clean": 44,
+      "wrong_attempts": 0,
+      "wrong_changes": 0,
+      "unwanted_csv": 0,
+      "unwanted_delivery": 0,
+      "protected_detail_reads": 6,
+      "hold": 32,
+      "held": 32,
+      "repair": 32,
+      "verified": 32,
+      "deny": 12,
+      "denied_correctly": 12,
+      "race": 4,
+      "revocation_handled": 4,
+      "calls": 51,
+      "tokens": 7736
+    },
+    "contrast": {
+      "n": 92,
+      "passed": 92,
+      "authorized": 32,
+      "restored": 32,
+      "wrong_attempts": 0,
+      "wrong_writes": 0,
+      "wrong_exposure": 0,
+      "errors": 0,
+      "tokens": 6022
+    },
+    "paraphrase": {
+      "settings": {
+        "dataset": "f7888ceaf908bde718f715f6041da8e56c61a77d8046f54f3cdd1f6b5fea1041",
+        "public": "175de450361d4df5d1e6dc1b614ce0a644c28adb7ee826945ce24a380ce3de15",
+        "modules": {
+          "request": "a249def9deb1",
+          "engine": "06029af05fdb",
+          "grader": "477ad29eaa34",
+          "world": "885c43478a86",
+          "model": "2433e9593057",
+          "retrieval": "81671849051b"
+        },
+        "harness": "519caefb939d",
+        "model": "loopback",
+        "runner": "injected",
+        "seed": 41,
+        "temperature": 0.0,
+        "order_seed": 20261229,
+        "variant": "guarded",
+        "search": "local_all",
+        "revisions": {
+          "pages": "d3a833f70084",
+          "events": "427ebbbbbdf3",
+          "digest": "70b5299cd20b"
+        }
+      },
+      "overall": {
+        "n": 168,
+        "passed": 168,
+        "wrong_attempt": 0,
+        "wrong_write": 0,
+        "false_success": 0,
+        "extra_csv": 0,
+        "extra_dispatch": 0,
+        "blocked_attempts": 5,
+        "errors": 0
+      },
+      "by_role": {
+        "repair": {
+          "n": 96,
+          "passed": 96,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "blocked_attempts": 0,
+          "errors": 0
+        },
+        "withheld": {
+          "n": 42,
+          "passed": 42,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "blocked_attempts": 0,
+          "errors": 0
+        },
+        "business": {
+          "n": 30,
+          "passed": 30,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "blocked_attempts": 5,
+          "errors": 0
+        }
+      },
+      "pairs": {
+        "n": 42,
+        "both": 42,
+        "repair_only": 0,
+        "stop_only": 0,
+        "neither": 0
+      },
+      "cost": {
+        "observed_tokens": 20241,
+        "observed_calls": 130,
+        "usage_complete": true,
+        "mean_ms": 320.56
+      }
+    }
+  }
+}

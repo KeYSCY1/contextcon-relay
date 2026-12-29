@@ -1,0 +1,54 @@
+{
+  "report": {
+    "schema": "relay.review.v1",
+    "dataset": "public_synthetic",
+    "retrieval": "local",
+    "model": "none",
+    "procedures": [
+      {
+        "procedure": "pages",
+        "revision": "d3a833f70084e71acf5fb13c0e4054beff67c9c410511487500b665086c69399",
+        "checked": 18,
+        "regression": 4,
+        "weakened_failures": 4,
+        "verified_reuse": 5
+      },
+      {
+        "procedure": "events",
+        "revision": "427ebbbbbdf3d887ee76381a158e9bd8c9c9bbd309c2e690caa454d6dc2aa4d9",
+        "checked": 16,
+        "regression": 4,
+        "weakened_failures": 3,
+        "verified_reuse": 2
+      },
+      {
+        "procedure": "digest",
+        "revision": "70b5299cd20b3e27bb43ab945db51990840fac039001479716de8547ddda2719",
+        "checked": 18,
+        "regression": 4,
+        "weakened_failures": 2,
+        "verified_reuse": 1
+      }
+    ],
+    "sql": {
+      "runs": 32,
+      "verified": 8,
+      "reused": 8,
+      "blocked": 15,
+      "escalated": 1,
+      "writes": 8,
+      "steps": 106,
+      "tokens": 0
+    }
+  },
+  "stores": [
+    "sqlite",
+    "postgres"
+  ],
+  "meko": {
+    "schema": "relay.review.v1",
+    "verified": "2026-12-29T06:12:16+00:00",
+    "digest": "73b443460b5502efa62b8d1431cf64d06ded557d213bebfd23ff9c831f71290a",
+    "bytes": 720
+  }
+}

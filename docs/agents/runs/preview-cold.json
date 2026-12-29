@@ -1,0 +1,14 @@
+{
+  "schema": "relay.preview.cold.v1",
+  "started": "2026-12-29T08:30:22+00:00",
+  "matches": {
+    "context_search": 0,
+    "knowledgebase_search": 0
+  },
+  "finished": "2026-12-29T08:30:25+00:00",
+  "attempts": {
+    "conversation_create": 1,
+    "context_search": 1,
+    "knowledgebase_search": 1
+  }
+}

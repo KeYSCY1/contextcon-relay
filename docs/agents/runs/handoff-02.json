@@ -1,0 +1,50 @@
+{
+  "schema": "relay.cloud-workshop.v2",
+  "settings": {
+    "groups": 6,
+    "controls": 6,
+    "readback": "exact_session_at_most_twice_plus_one_delayed_read_after_25s",
+    "messages_expected": 12,
+    "model": "Qwen3.5-4B-Q4_K_M",
+    "rehearsal": "scripted_reconstruction_of_reviewed_versions",
+    "retrieval": "Meko Cloud",
+    "started": "2026-12-29T07:08:36+00:00",
+    "finished": "2026-12-29T07:10:06+00:00"
+  },
+  "summary": {
+    "completed": 6,
+    "artifact_matches": 6,
+    "fetched": 6,
+    "control_fetched": 6,
+    "selected": 5,
+    "protected": 5,
+    "recovered": 5,
+    "masked_repaired": 4,
+    "masked_handoffs": 2,
+    "control_writes": 0,
+    "wrong_attempts": 0,
+    "total_tokens": 7435,
+    "messages_saved": 12,
+    "exact_readbacks": 12,
+    "usage_confirmed": 12,
+    "quota_skip_signals": 0,
+    "logging_errors": 0,
+    "readback_rechecks": 8,
+    "read_errors": 0,
+    "delayed_attempts": 0,
+    "final_matches": 12
+  },
+  "methods": {
+    "knowledgebase_search": 12
+  },
+  "attempts": {
+    "conversation_create": 18,
+    "artifact_get": 6,
+    "context_search": 12,
+    "knowledgebase_search": 12,
+    "conversation_add_message": 12,
+    "track_token_usage": 12,
+    "conversation_get": 20
+  },
+  "errors": {}
+}

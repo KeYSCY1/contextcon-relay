@@ -1,0 +1,34 @@
+{
+  "schema": "relay.handoff.window-check.v1",
+  "source": "handoff-01.json",
+  "status": "supplementary_only",
+  "first_read_only_audit_error": "transport",
+  "observation": "2026-12-29T06:57Z",
+  "filter": {
+    "window": "source.settings.started through source.settings.finished",
+    "slack_seconds": 2,
+    "agents": [
+      "relay-willow",
+      "relay-cedar"
+    ],
+    "title": "Relay | Synthetic support case",
+    "limit": 18
+  },
+  "attempts": {
+    "conversation_list": 1,
+    "conversation_get": 18
+  },
+  "counts": {
+    "listed": 18,
+    "title_and_agent_matches": 18,
+    "created_in_window": 11,
+    "messages_in_window": 11,
+    "messages_matching_any_valid_synthetic_template": 11,
+    "planned": 12
+  },
+  "limitations": [
+    "Time-window matching does not establish one-to-one trial attribution.",
+    "All templates were reconstructed offline from the approved cards, permitted procedural outcomes and their possible retrieval orders. No original messages or session identifiers were persisted.",
+    "The original run had one timeout. Counts from incomplete groups were not added to the first report."
+  ]
+}

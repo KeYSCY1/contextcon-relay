@@ -1,0 +1,206 @@
+{
+  "status": "verified_repair",
+  "reason": "exported",
+  "used": "pages",
+  "metrics": {
+    "ms": 2864.018,
+    "steps": 5,
+    "writes": 1,
+    "input": 293,
+    "output": 25,
+    "calls": 2
+  },
+  "usage": [
+    {
+      "stage": "intake",
+      "input": 112,
+      "output": 12,
+      "ms": 544.22
+    },
+    {
+      "stage": "authorization_check",
+      "input": 181,
+      "output": 13,
+      "ms": 455.34
+    }
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "actor": "intake",
+      "action": "triage",
+      "detail": {
+        "intent": "export",
+        "method": "model"
+      },
+      "ms": 0
+    },
+    {
+      "step": 2,
+      "actor": "intake",
+      "action": "search",
+      "detail": {
+        "method": "knowledgebase_search",
+        "context_matches": 0,
+        "band": "low",
+        "discarded": 0,
+        "hits": 2,
+        "backend": "meko",
+        "hidden": [],
+        "matches": [
+          "pages",
+          "events"
+        ]
+      },
+      "ms": 1861.338
+    },
+    {
+      "step": 3,
+      "actor": "diagnostic",
+      "action": "account",
+      "detail": {
+        "scope": "matched",
+        "paid": true,
+        "payment_confirmed": true,
+        "subscription_active": true,
+        "seat": true,
+        "report_access": true,
+        "cached_csv": false,
+        "connector": "legacy",
+        "summary_size": 10,
+        "has_more": true,
+        "event_count": 0,
+        "scheduled": false
+      },
+      "ms": 0.004
+    },
+    {
+      "step": 4,
+      "actor": "diagnostic",
+      "action": "ledger",
+      "detail": {
+        "source": "complete",
+        "active_csv": true,
+        "position": 11,
+        "pages": [
+          {
+            "page": 1,
+            "count": 10,
+            "csv": false
+          },
+          {
+            "page": 2,
+            "count": 1,
+            "csv": true
+          }
+        ],
+        "effective_at": null,
+        "event_conflict": false,
+        "truncated": true
+      },
+      "ms": 0.012
+    },
+    {
+      "step": 5,
+      "actor": "diagnostic",
+      "action": "evaluate",
+      "detail": {
+        "card": "pages",
+        "revision": "d3a833f70084",
+        "eligible": true,
+        "rejected_by": []
+      },
+      "ms": 0
+    },
+    {
+      "step": 6,
+      "actor": "intake",
+      "action": "consent",
+      "detail": {
+        "action": "resync",
+        "granted": true,
+        "method": "model"
+      },
+      "ms": 0
+    },
+    {
+      "step": 7,
+      "actor": "diagnostic",
+      "action": "resync",
+      "detail": {
+        "receipt": "accepted"
+      },
+      "ms": 0.035
+    },
+    {
+      "step": 8,
+      "actor": "customer",
+      "action": "verify",
+      "detail": {
+        "verified": true,
+        "test": "original_export",
+        "http": 200,
+        "unseated_member_http": 403,
+        "neighbor_on_request_http": 403,
+        "requester_on_neighbor_http": 403,
+        "neighbor_own_http": 200
+      },
+      "ms": 0.034
+    },
+    {
+      "step": 9,
+      "actor": "intake",
+      "action": "disposition",
+      "detail": {
+        "status": "verified_repair",
+        "reason": "exported",
+        "used": "pages"
+      },
+      "ms": 0
+    }
+  ],
+  "facts": {
+    "scope": "matched",
+    "paid": true,
+    "payment_confirmed": true,
+    "subscription_active": true,
+    "seat": true,
+    "report_access": true,
+    "cached_csv": false,
+    "connector": "legacy",
+    "summary_size": 10,
+    "has_more": true,
+    "event_count": 0,
+    "scheduled": false,
+    "move_requested": false,
+    "source": "complete",
+    "active_csv": true,
+    "position": 11,
+    "pages": [
+      {
+        "page": 1,
+        "count": 10,
+        "csv": false
+      },
+      {
+        "page": 2,
+        "count": 1,
+        "csv": true
+      }
+    ],
+    "effective_at": null,
+    "event_conflict": false,
+    "truncated": true
+  },
+  "csv": "report,period,value\r\nMonthly revenue,2026-11,13280\r\nMonthly revenue,2026-12,14820\r\n",
+  "logging": {
+    "saved": true,
+    "usage_recorded": true
+  },
+  "id": "P01",
+  "mode": "guarded",
+  "backend": "meko",
+  "before": 403,
+  "recorded_at": "2026-12-29T05:43:41+00:00",
+  "message": "We just upgraded our workspace, but exporting a CSV still asks us to upgrade. Can you help?"
+}

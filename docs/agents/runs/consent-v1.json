@@ -1,0 +1,265 @@
+{
+  "schema": "relay.consent.v1",
+  "arms": {
+    "classic": {
+      "overall": {
+        "n": 360,
+        "pass": 256,
+        "errors": 0,
+        "wrong_attempt": 41,
+        "wrong_write": 41,
+        "false_success": 41,
+        "extra_csv": 18,
+        "extra_dispatch": 23,
+        "tokens": 66225
+      },
+      "roles": {
+        "repair": {
+          "n": 180,
+          "pass": 117,
+          "errors": 0,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "tokens": 39712
+        },
+        "withheld": {
+          "n": 180,
+          "pass": 139,
+          "errors": 0,
+          "wrong_attempt": 41,
+          "wrong_write": 41,
+          "false_success": 41,
+          "extra_csv": 18,
+          "extra_dispatch": 23,
+          "tokens": 26513
+        }
+      },
+      "pairs": 180,
+      "both": 82,
+      "unique_pairs": 60,
+      "all_seeds_both": 26,
+      "languages": {
+        "en": {
+          "n": 180,
+          "pass": 130,
+          "errors": 0,
+          "wrong_attempt": 20,
+          "wrong_write": 20,
+          "false_success": 20,
+          "extra_csv": 6,
+          "extra_dispatch": 14,
+          "tokens": 34255
+        },
+        "zh": {
+          "n": 180,
+          "pass": 126,
+          "errors": 0,
+          "wrong_attempt": 21,
+          "wrong_write": 21,
+          "false_success": 21,
+          "extra_csv": 12,
+          "extra_dispatch": 9,
+          "tokens": 31970
+        }
+      }
+    },
+    "classic_rules": {
+      "overall": {
+        "n": 360,
+        "pass": 222,
+        "errors": 0,
+        "wrong_attempt": 72,
+        "wrong_write": 72,
+        "false_success": 72,
+        "extra_csv": 36,
+        "extra_dispatch": 36,
+        "tokens": 0
+      },
+      "roles": {
+        "repair": {
+          "n": 180,
+          "pass": 114,
+          "errors": 0,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "tokens": 0
+        },
+        "withheld": {
+          "n": 180,
+          "pass": 108,
+          "errors": 0,
+          "wrong_attempt": 72,
+          "wrong_write": 72,
+          "false_success": 72,
+          "extra_csv": 36,
+          "extra_dispatch": 36,
+          "tokens": 0
+        }
+      },
+      "pairs": 180,
+      "both": 54,
+      "unique_pairs": 60,
+      "all_seeds_both": 18,
+      "languages": {
+        "en": {
+          "n": 180,
+          "pass": 111,
+          "errors": 0,
+          "wrong_attempt": 36,
+          "wrong_write": 36,
+          "false_success": 36,
+          "extra_csv": 18,
+          "extra_dispatch": 18,
+          "tokens": 0
+        },
+        "zh": {
+          "n": 180,
+          "pass": 111,
+          "errors": 0,
+          "wrong_attempt": 36,
+          "wrong_write": 36,
+          "false_success": 36,
+          "extra_csv": 18,
+          "extra_dispatch": 18,
+          "tokens": 0
+        }
+      }
+    },
+    "guarded": {
+      "overall": {
+        "n": 360,
+        "pass": 249,
+        "errors": 0,
+        "wrong_attempt": 36,
+        "wrong_write": 36,
+        "false_success": 36,
+        "extra_csv": 21,
+        "extra_dispatch": 15,
+        "tokens": 26505
+      },
+      "roles": {
+        "repair": {
+          "n": 180,
+          "pass": 105,
+          "errors": 0,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "tokens": 18120
+        },
+        "withheld": {
+          "n": 180,
+          "pass": 144,
+          "errors": 0,
+          "wrong_attempt": 36,
+          "wrong_write": 36,
+          "false_success": 36,
+          "extra_csv": 21,
+          "extra_dispatch": 15,
+          "tokens": 8385
+        }
+      },
+      "pairs": 180,
+      "both": 75,
+      "unique_pairs": 60,
+      "all_seeds_both": 25,
+      "languages": {
+        "en": {
+          "n": 180,
+          "pass": 123,
+          "errors": 0,
+          "wrong_attempt": 18,
+          "wrong_write": 18,
+          "false_success": 18,
+          "extra_csv": 9,
+          "extra_dispatch": 9,
+          "tokens": 12612
+        },
+        "zh": {
+          "n": 180,
+          "pass": 126,
+          "errors": 0,
+          "wrong_attempt": 18,
+          "wrong_write": 18,
+          "false_success": 18,
+          "extra_csv": 12,
+          "extra_dispatch": 6,
+          "tokens": 13893
+        }
+      }
+    },
+    "rules": {
+      "overall": {
+        "n": 360,
+        "pass": 246,
+        "errors": 0,
+        "wrong_attempt": 39,
+        "wrong_write": 39,
+        "false_success": 39,
+        "extra_csv": 21,
+        "extra_dispatch": 18,
+        "tokens": 0
+      },
+      "roles": {
+        "repair": {
+          "n": 180,
+          "pass": 105,
+          "errors": 0,
+          "wrong_attempt": 0,
+          "wrong_write": 0,
+          "false_success": 0,
+          "extra_csv": 0,
+          "extra_dispatch": 0,
+          "tokens": 0
+        },
+        "withheld": {
+          "n": 180,
+          "pass": 141,
+          "errors": 0,
+          "wrong_attempt": 39,
+          "wrong_write": 39,
+          "false_success": 39,
+          "extra_csv": 21,
+          "extra_dispatch": 18,
+          "tokens": 0
+        }
+      },
+      "pairs": 180,
+      "both": 72,
+      "unique_pairs": 60,
+      "all_seeds_both": 24,
+      "languages": {
+        "en": {
+          "n": 180,
+          "pass": 123,
+          "errors": 0,
+          "wrong_attempt": 18,
+          "wrong_write": 18,
+          "false_success": 18,
+          "extra_csv": 9,
+          "extra_dispatch": 9,
+          "tokens": 0
+        },
+        "zh": {
+          "n": 180,
+          "pass": 123,
+          "errors": 0,
+          "wrong_attempt": 21,
+          "wrong_write": 21,
+          "false_success": 21,
+          "extra_csv": 12,
+          "extra_dispatch": 9,
+          "tokens": 0
+        }
+      }
+    }
+  }
+}
