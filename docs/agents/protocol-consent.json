@@ -1,0 +1,54 @@
+{
+  "count": 120,
+  "dataset": "4e1273be909a7229f4b4488221e8e7292d3349f0f285471b22728698390fbcb7",
+  "expanded": "651e78978f915f47fae21a90c347b6dd6abdde270fcead7fcd79d3d4239a8003",
+  "settings": {
+    "arms": [
+      "guarded",
+      "classic",
+      "rules",
+      "classic_rules"
+    ],
+    "base": {
+      "guarded": "guarded",
+      "classic": "guarded",
+      "rules": "rules",
+      "classic_rules": "rules"
+    },
+    "seeds": [
+      41,
+      253,
+      912
+    ],
+    "order": 7795,
+    "temperature": 0.2,
+    "model": "Qwen3.5-4B-Q4_K_M",
+    "retrieval": "local",
+    "workers": 1,
+    "inputs": {
+      "definitions": "078296e7914fda2f14c76b98430a799b4dc473707be700a9228d29a394c995b0",
+      "development": "d8bf57c3241a883c8b0b77939c5c17b6336f49044d734bd8ee23c1f709a5cf01",
+      "cards": [
+        "d3a833f70084e71acf5fb13c0e4054beff67c9c410511487500b665086c69399",
+        "427ebbbbbdf3d887ee76381a158e9bd8c9c9bbd309c2e690caa454d6dc2aa4d9",
+        "70b5299cd20b3e27bb43ab945db51990840fac039001479716de8547ddda2719"
+      ],
+      "code": {
+        "bench": "f2dc7a5642444d2dd2ff6c2c7511dfad06f7fa0bf6a1f6142b1f9354e403e53a",
+        "cases": "38b2dfa0c03e21607c9980efb5971eb28383b3776dbe05ca25c48f4bc12d48e8",
+        "engine": "06029af05fdb19231fcc7210ab38b033005e939111e073950aaa7a0f0a20cda7",
+        "controls": "771fc7006bb2218c62f7a26cf67313faa2c4c9a354794f70a0cfa99744bb9313",
+        "experience": "f6e094ba8df6142895ec33877a7894ae72b54c9628a911a7f9eb4009bfd635de",
+        "model": "2433e95930575e2db7de0d689c18a7ad4243a7965df0a0236fd5f9bfffc58a7e",
+        "grader": "477ad29eaa34226e56e8a2b2d09c179205737105ea343988e965b078ef6fc864",
+        "request": "a249def9deb1cd2dbfef7d3d6c6d9d97f103da9998713316ac41bc0031270bc6",
+        "retrieval": "81671849051b328e06bfa41eb9df50aa5c2cf3a989a0c8168e0e2d4fedf4092e",
+        "world": "885c43478a86aef84b70951d6433c713548a11901079fc5556316719ff46adec",
+        "intake": "bc0bbae487ab21258dde16fba9d4627dc08ed1870b272aff1ea415a2235e1edc",
+        "compare_versions": "ff29ec7ae71029aed24c02cc96cef6e61dcdf2daf46b2df7e957b8a4e8ae57fe",
+        "consent_eval": "670b87b2dbc7d2528ff78cafbe949d7cc257ffae13dd09879cdf7e16fe119d84",
+        "paraphrase": "0729cdc8cad86cd5ecf2016f8240a3442c1e5da567b72e8fef256bbd558c26eb"
+      }
+    }
+  }
+}

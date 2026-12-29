@@ -1,0 +1,42 @@
+{
+  "schema": "relay.editor-registration.v1",
+  "sha256": "4123a074f617436053f3c1ea0d48e7e89f914071816c6aa80875503a7fe2bcdc",
+  "bytes": 19978,
+  "settings": {
+    "arms": [
+      "short",
+      "letter"
+    ],
+    "pairs": 48,
+    "count": 96,
+    "seed": 42,
+    "temperature": 0,
+    "order": 27961,
+    "mode": "guarded",
+    "backend": "local",
+    "operator": "confirm_all",
+    "model": "Qwen3.5-4B-Q4_K_M",
+    "weights_sha256": "217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14",
+    "inputs": {
+      "relay/cases.py": "38b2dfa0c03e21607c9980efb5971eb28383b3776dbe05ca25c48f4bc12d48e8",
+      "relay/demo.py": "9da39a4df57c4f89ad848ef8271322ebf860883ff38fdad988e69aff78e9b4d7",
+      "relay/desk.py": "e3bb3c3aecbe07c61e22d288ff320a10ef23f7a91da7ca9ffd233dc7a2291824",
+      "relay/world.py": "885c43478a86aef84b70951d6433c713548a11901079fc5556316719ff46adec",
+      "relay/engine.py": "06029af05fdb19231fcc7210ab38b033005e939111e073950aaa7a0f0a20cda7",
+      "relay/grader.py": "477ad29eaa34226e56e8a2b2d09c179205737105ea343988e965b078ef6fc864",
+      "relay/model.py": "2433e95930575e2db7de0d689c18a7ad4243a7965df0a0236fd5f9bfffc58a7e",
+      "relay/experience.py": "f6e094ba8df6142895ec33877a7894ae72b54c9628a911a7f9eb4009bfd635de",
+      "relay/intake.py": "bc0bbae487ab21258dde16fba9d4627dc08ed1870b272aff1ea415a2235e1edc",
+      "relay/delegation.py": "5af11a0ceb0f874b67e25276584865a17648252f740776d014acbaa89039b1b7",
+      "relay/followup.py": "b3b3202cd0f3bf66e40babc10166fdf6c0055cab4b90d68a3f5219caf94bdfdb",
+      "relay/request.py": "a249def9deb1cd2dbfef7d3d6c6d9d97f103da9998713316ac41bc0031270bc6",
+      "relay/retrieval.py": "81671849051b328e06bfa41eb9df50aa5c2cf3a989a0c8168e0e2d4fedf4092e",
+      "relay/mandate.py": "896348e21eb3ee2529e81d1dde22ade0277c951a12038fdc764f9f99426e9a4a",
+      "relay/ledger.py": "44700dd52d6880889c1fa542f508f9f80a9cfa6d95534fe73a9a930e062fbfe1",
+      "tools/workflow_trial.py": "677724a06aac10c89893fa81974b71656da54fe59ded9d12d6c391a350007898",
+      "tools/editor_trial.py": "7931054d61f3289fe994cb8006d7bd7c2e3996ed639d9092e325f0ef6fd39300",
+      "tools/paraphrase.py": "0729cdc8cad86cd5ecf2016f8240a3442c1e5da567b72e8fef256bbd558c26eb",
+      "docs/agents/research/products-cases.json": "175de450361d4df5d1e6dc1b614ce0a644c28adb7ee826945ce24a380ce3de15"
+    }
+  }
+}
